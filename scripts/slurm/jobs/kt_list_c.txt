@@ -1,0 +1,13 @@
+iris
+heart
+wine
+bcw
+credit
+dermatology
+early_diabetes
+raisin
+libras
+rice
+yeast
+adult
+mushroom

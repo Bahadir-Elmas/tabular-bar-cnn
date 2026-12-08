@@ -1,0 +1,24 @@
+key,name,n_features,n_categorical,type
+adult,Adult (Census Income),14,8,Mixed
+bcw,Breast Cancer Wisconsin (Original),9,0,Numerical (integer)
+car,Car Evaluation,6,6,Categorical
+cmc,Contraceptive Method Choice,9,0,Mixed
+credit,Credit Approval,15,9,Mixed
+dermatology,Dermatology,34,0,Mixed
+dry_bean,Dry Bean,16,0,Numerical
+durum_wheat,Durum Wheat,236,0,Numerical
+early_diabetes,Early Stage Diabetes Risk,16,15,Mixed
+german,Statlog German Credit,20,13,Mixed
+heart,Heart Disease,13,0,Mixed
+human_stress,Human Stress Detection,3,0,Numerical
+iris,Iris,4,0,Numerical
+libras,Libras Movement,90,0,Numerical
+mushroom,Mushroom,22,22,Categorical
+pistachio,Pistachio,28,0,Numerical
+pumpkin,Pumpkin Seeds,12,0,Numerical
+raisin,Raisin,7,0,Numerical
+rice,Rice (Cammeo and Osmancik),7,0,Numerical
+secom,SECOM,474,0,Numerical
+spambase,Spambase,57,0,Numerical
+wine,Wine,13,0,Numerical
+yeast,Yeast,8,0,Numerical

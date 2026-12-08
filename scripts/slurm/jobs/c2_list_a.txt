@@ -1,0 +1,12 @@
+dry_bean
+adult
+spambase
+rice
+cmc
+pistachio
+raisin
+early_diabetes
+libras
+bcw
+wine
+iris

@@ -1,0 +1,1 @@
+--list-file scripts/slurm/jobs/c2_list_a.txt --variant deepinsight --img-dir rival_img64 --out archcv_rakip_deepinsight

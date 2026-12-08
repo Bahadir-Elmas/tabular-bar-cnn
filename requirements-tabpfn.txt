@@ -1,0 +1,6 @@
+# Separate environment for TabPFN (eval_tabpfn.py). Install PyTorch first from https://pytorch.org
+tabpfn==10.3.0
+tabpfn-extensions==0.6.3   # ManyClassClassifier, used for Libras Movement (15 classes)
+numpy
+pandas
+scikit-learn

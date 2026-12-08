@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and the archived release."
+title: "Classifying tabular data as images: bar chart encodings, tree-based methods and a tabular foundation model under nested cross-validation: code, splits and results"
+type: software
+authors:
+  - family-names: Elmas
+    given-names: Bahadır
+    affiliation: "Department of Statistics, Mimar Sinan Fine Arts University, Istanbul, Türkiye"
+    orcid: "https://orcid.org/0000-0002-8732-9997"
+license: MIT
+repository-code: "https://github.com/Bahadir-Elmas/tabular-bar-cnn"
+version: "1.0.0"
+keywords:
+  - tabular data
+  - tabular-to-image conversion
+  - bar chart
+  - convolutional neural networks
+  - nested cross-validation
+  - equivalence testing
+  - TabPFN
+  - gradient-boosted trees
+preferred-citation:
+  type: article
+  status: submitted
+  authors:
+    - family-names: Elmas
+      given-names: Bahadır
+      orcid: "https://orcid.org/0000-0002-8732-9997"
+  title: "Classifying Tabular Data as Images: Comparing Bar Chart Encodings, Tree-Based Methods, and a Tabular Foundation Model Under Nested Cross-Validation"
+  journal: "IEEE Access"
+  year: 2026

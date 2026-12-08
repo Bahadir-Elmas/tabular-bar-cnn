@@ -1,0 +1,1 @@
+--list-file scripts/slurm/jobs/kt_list_b.txt --variant bar_multi --img-dir g2d_img64 --olcek kat --out archcv_g2d_kat

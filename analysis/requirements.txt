@@ -1,0 +1,7 @@
+# Enough to run analysis/reproduce.py on the stored results (no GPU needed).
+numpy
+pandas
+scipy
+scikit-learn
+baycomp==1.0.3
+# optional: torch, for the parameter counts of the selected architectures

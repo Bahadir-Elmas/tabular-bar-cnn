@@ -1,0 +1,210 @@
+
+====================================================================================================
+Table 3 / Fig. 3: CNN ensemble (top 5) vs six tabular methods, 23 data sets, 10 outer folds (cv-r0)
+====================================================================================================
+Method                    Mean   Rank   CNN-m    W/T/L        p  p(Holm)
+CNN ensemble (top 5)     84.19   3.28
+CatBoost                 84.09   3.43   +0.09  9/6/8      0.865    1.000
+XGBoost                  83.39   3.48   +0.80 12/3/8      0.243    0.757
+LightGBM                 83.69   3.91   +0.50 11/4/8      0.708    1.000
+Random forest            83.66   4.11   +0.53 12/4/7      0.189    0.757
+Logistic regression      80.03   4.52   +4.16 14/3/6      0.028    0.138
+MLP                      82.49   5.26   +1.70 15/3/5      0.009    0.055
+TabPFN v2 (reference)    84.94      -   -0.75  3/2/18     0.002   (unadjusted)
+Friedman p = 0.019;  Nemenyi CD = 1.88 ranks (k = 7, N = 23)
+
+====================================================================================================
+Table 4: selection of the CNN by nested cross-validation (mean macro-F1 over 23 data sets)
+====================================================================================================
+  Top 5 (main method)                       84.19
+  Top 3                                     84.15
+  Best single (by inner loss)               84.05
+  All 24                                    84.06
+  Best by test (optimistic upper bound)     85.97
+  Top 5 - All 24:           +0.13  13/6/4  p=0.0232
+  Best single - CatBoost:   -0.04  10/4/9  p=0.973;  TOST(+-1) p = 0.0001
+  Optimism (best by test - best single): 1.92 (95% CI 0.93 to 2.90);  n < 1,000: 3.05 (9 sets), others: 1.19
+  Optimism (best by test - top-5 ensemble): 1.78 (95% CI 0.89 to 2.67);  n < 1,000: 2.72 (9 sets), others: 1.17
+  Best by test - CatBoost: +1.87;  - TabPFN: +1.03
+                  top5    top3    top1   all24  oracle
+key                                                   
+adult            79.85   79.76   79.60   79.43   81.26
+bcw              96.51   96.35   96.35   96.51   97.17
+car             100.00  100.00  100.00   99.73  100.00
+cmc              52.95   53.24   53.11   52.77   56.02
+credit           85.35   85.50   85.80   84.92   87.86
+dermatology      97.81   97.81   98.72   97.50   99.09
+dry_bean         94.22   94.18   94.16   94.15   94.40
+durum_wheat      99.40   99.42   99.31   99.24   99.54
+early_diabetes   95.96   95.78   95.33   95.37   97.98
+german           68.19   67.99   67.93   69.39   73.04
+heart            28.19   27.67   27.46   28.44   37.29
+human_stress     99.95   99.95   99.95   99.95   99.95
+iris             95.97   95.97   95.97   95.97   97.98
+libras           89.16   89.30   86.83   88.55   92.12
+mushroom        100.00  100.00  100.00  100.00  100.00
+pistachio        93.14   93.04   92.77   92.38   93.74
+pumpkin          88.35   88.31   88.22   88.19   89.35
+raisin           86.74   86.41   86.29   86.86   88.43
+rice             92.54   92.59   92.59   92.59   93.37
+secom            48.28   48.28   48.28   48.28   48.28
+spambase         93.81   93.94   93.81   93.61   94.73
+wine             97.74   97.74   97.74   97.74  100.00
+yeast            52.26   52.21   52.98   51.79   55.69
+
+====================================================================================================
+Table 5: four metrics, means over 23 data sets (%)
+====================================================================================================
+                       Accuracy  Balanced acc.  Macro-F1    AUC
+CNN ensemble (top 5)      88.59          84.27     84.19  93.20
+CatBoost                  88.56          84.17     84.09  93.95
+LightGBM                  88.04          83.78     83.69  93.72
+Random forest             88.19          83.72     83.66  93.68
+XGBoost                   88.02          83.53     83.39  93.69
+MLP                       87.11          82.62     82.49  92.44
+Logistic regression       86.13          80.04     80.03  91.89
+TabPFN v2 (reference)     89.36          85.12     84.94  94.28
+
+====================================================================================================
+Selected architectures (top-5 configurations in every outer fold; 23 x 10 x 5 = 1,150 instances)
+====================================================================================================
+  share by number of convolution blocks: {5: 50.5, 4: 29.4, 3: 20.1}
+  parameters: median 394k, quartiles 260k-1.09M, min 24k, max 4.36M
+
+====================================================================================================
+TabPFN v2 vs CNN ensemble (Section IV-A, 5)
+====================================================================================================
+  TabPFN - CNN: +0.75  18/2/3  p=0.0016;  TabPFN - CatBoost: +0.84
+  n < 1,000: +1.14;  others: +0.50;  Spearman with n: rho = -0.38, p = 0.077
+  largest TabPFN advantages: {'yeast': 2.8, 'libras': 2.4, 'early_diabetes': 2.2, 'wine': 1.7, 'spambase': 1.7}
+
+====================================================================================================
+Tables 6-7: six image encodings with the same CNN protocol (64 x 64, top 5 of 24)
+====================================================================================================
+Encoding        Mean   n  Rank21  Bar-enc    W/T/L        p  p(Holm)
+Bar (ours)     84.19  23    2.00
+BarGraph       83.86  23    2.43    +0.33 12/5/6     0.1429   0.1429
+IGTD           80.99  23    3.12    +3.20 13/3/7     0.0101   0.0203
+DeepInsight    77.74  23    4.21    +6.45 17/4/2     0.0001   0.0003
+SuperTML       75.12  21    4.55   +10.05 18/2/1     0.0001   0.0003
+TINTO          73.41  23    4.69   +10.78 18/3/2     0.0000   0.0001
+Friedman p (21 common data sets) = 7.7e-08
+  BarGraph     - CatBoost: -0.24  9/4/10  p=0.609
+  IGTD         - CatBoost: -3.10  8/2/13  p=0.029
+  DeepInsight  - CatBoost: -6.35  4/3/16  p=0.00215
+  SuperTML     - CatBoost: -9.95  0/1/20  p=1.91e-06
+  TINTO        - CatBoost: -10.68  2/2/19  p=9.54e-06
+  joint ranks of 12 methods (21 data sets): {'bar': 4.19, 'catboost': 4.57, 'xgb': 4.76, 'bargraph': 4.95, 'lgbm': 5.12, 'rf': 5.5, 'lr': 6.48, 'igtd': 6.93, 'mlp': 8.0, 'deepinsight': 8.4, 'tinto': 9.4, 'supertml': 9.69}
+                  bar  bargraph   igtd  deepinsight  supertml  tinto
+key                                                                 
+adult            79.9      79.7   78.1         75.5      78.0   72.4
+bcw              96.5      96.2   93.8         92.1      96.0   93.7
+car             100.0     100.0   94.3         38.5      95.9   58.9
+cmc              52.9      52.6   53.7         52.9      50.0   52.5
+credit           85.3      86.0   85.7         85.8      86.4   84.5
+dermatology      97.8      97.8   97.0         97.1      73.7   96.9
+dry_bean         94.2      94.0   94.0         93.5      93.2   93.8
+durum_wheat      99.4      99.6   99.7         99.7       NaN   97.2
+early_diabetes   96.0      94.4   95.3         95.8      96.0   96.4
+german           68.2      68.1   66.1         67.5      54.2   65.4
+heart            28.2      27.5   26.8         25.5      18.7   14.1
+human_stress     99.9      95.1   59.0         59.8      99.8   59.2
+iris             96.0      96.0   79.2         74.5      92.6   52.4
+libras           89.2      89.6   88.5         88.1       5.7   77.1
+mushroom        100.0     100.0  100.0        100.0     100.0  100.0
+pistachio        93.1      92.5   92.0         91.9      85.8   89.6
+pumpkin          88.3      88.6   88.3         88.1      87.8   87.8
+raisin           86.7      86.3   87.0         86.6      83.6   86.8
+rice             92.5      92.7   92.6         92.5      92.3   92.7
+secom            48.3      48.3   48.3         48.3       NaN   48.3
+spambase         93.8      93.7   94.2         92.4      93.6   89.2
+wine             97.7      97.8   96.7         90.1      56.6   30.6
+yeast            52.3      52.1   52.5         51.8      37.6   49.1
+
+====================================================================================================
+Table 8: competing encodings by number of features
+====================================================================================================
+  d <= 6: ['car', 'human_stress', 'iris'];  bar mean 98.6
+  BarGraph     d<=6:  97.0 (diff  +1.63)   d>6:  81.9 diff  +0.14  11/3/6 (n=20)  p(Holm) 0.265
+  IGTD         d<=6:  77.5 (diff +21.11)   d>6:  81.5 diff  +0.51  10/3/7 (n=20)  p(Holm) 0.133
+  DeepInsight  d<=6:  57.6 (diff +41.04)   d>6:  80.8 diff  +1.26  14/4/2 (n=20)  p(Holm) 0.002
+  SuperTML     d<=6:  96.1 (diff  +2.53)   d>6:  71.6 diff +11.31  15/2/1 (n=18)  p(Holm) 0.002
+  TINTO        d<=6:  56.8 (diff +41.83)   d>6:  75.9 diff  +6.12  15/3/2 (n=20)  p(Holm) 0.001
+
+====================================================================================================
+Table 9: practical equivalence (margin +-1 point; TOST and Bayesian signed-rank test)
+====================================================================================================
+             pair set  margin  n    diff  ci90_lo  ci90_hi  tost_t  tost_w  P_ours_better  P_equivalent  P_comparator_better
+   cnn - catboost  23     1.0 23  0.0943  -0.4079   0.5965  0.0026  0.0004         0.0014        0.9985               0.0001
+       cnn - lgbm  23     1.0 23  0.5014  -0.4301   1.4330  0.1840  0.0010         0.0013        0.9987               0.0000
+         cnn - rf  23     1.0 23  0.5338  -0.1451   1.2126  0.1254  0.0223         0.0359        0.9639               0.0002
+        cnn - xgb  23     1.0 23  0.8017  -0.1978   1.8012  0.3683  0.0303         0.0398        0.9601               0.0000
+        cnn - mlp  23     1.0 23  1.6955   0.6075   2.7835  0.8579  0.4703         0.4358        0.5642               0.0000
+         cnn - lr  23     1.0 23  4.1625  -0.9236   9.2485  0.8514  0.3770         0.4445        0.5554               0.0001
+     cnn - tabpfn  23     1.0 23 -0.7470  -1.1520  -0.3419  0.1475  0.1501         0.0000        0.8638               0.1362
+   bar - bargraph  23     1.0 23  0.3312  -0.0580   0.7203  0.0037  0.0004         0.0005        0.9995               0.0000
+       bar - igtd  23     1.0 23  3.1950  -0.0197   6.4098  0.8732  0.2517         0.2351        0.7649               0.0000
+bar - deepinsight  23     1.0 23  6.4472   1.0449  11.8495  0.9513  0.6310         0.5973        0.4027               0.0000
+   bar - supertml  23     1.0 21 10.0542   2.6625  17.4458  0.9763  0.9912         0.9931        0.0069               0.0000
+      bar - tinto  23     1.0 23 10.7789   4.1431  17.4147  0.9905  0.9937         0.9955        0.0045               0.0000
+
+sensitivity (margin 0.5, and without SECOM and Mushroom):
+             pair                   set  margin  n    diff  ci90_lo  ci90_hi  tost_t  tost_w  P_ours_better  P_equivalent  P_comparator_better
+   cnn - catboost                    23     0.5 23  0.0943  -0.4079   0.5965  0.0896  0.0261         0.0564        0.8498               0.0938
+   cnn - catboost excl. SECOM, Mushroom     1.0 21  0.1032  -0.4503   0.6568  0.0056  0.0012         0.0029        0.9969               0.0002
+       cnn - lgbm                    23     0.5 23  0.5014  -0.4301   1.4330  0.5010  0.0472         0.1258        0.8430               0.0313
+       cnn - lgbm excl. SECOM, Mushroom     1.0 21  0.5476  -0.4777   1.5728  0.2277  0.0016         0.0025        0.9975               0.0000
+         cnn - rf                    23     0.5 23  0.5338  -0.1451   1.2126  0.5336  0.2327         0.4759        0.4810               0.0431
+         cnn - rf excl. SECOM, Mushroom     1.0 21  0.5846  -0.1609   1.3301  0.1740  0.0444         0.0613        0.9383               0.0004
+        cnn - xgb                    23     0.5 23  0.8017  -0.1978   1.8012  0.6953  0.2050         0.4046        0.5749               0.0205
+        cnn - xgb excl. SECOM, Mushroom     1.0 21  0.8780  -0.2193   1.9754  0.4250  0.0516         0.0624        0.9376               0.0000
+        cnn - mlp                    23     0.5 23  1.6955   0.6075   2.7835  0.9638  0.8353         0.8310        0.1690               0.0000
+        cnn - mlp excl. SECOM, Mushroom     1.0 21  1.8896   0.7182   3.0609  0.8974  0.5942         0.5492        0.4508               0.0000
+         cnn - lr                    23     0.5 23  4.1625  -0.9236   9.2485  0.8853  0.7774         0.9277        0.0651               0.0072
+         cnn - lr excl. SECOM, Mushroom     1.0 21  4.3997  -1.1954   9.9948  0.8464  0.3166         0.3806        0.6191               0.0003
+     cnn - tabpfn                    23     0.5 23 -0.7470  -1.1520  -0.3419  0.8467  0.8353         0.0012        0.0972               0.9016
+     cnn - tabpfn excl. SECOM, Mushroom     1.0 21 -0.8181  -1.2549  -0.3813  0.2405  0.2696         0.0000        0.7496               0.2504
+   bar - bargraph                    23     0.5 23  0.3312  -0.0580   0.7203  0.2321  0.0041         0.0052        0.9948               0.0000
+   bar - bargraph excl. SECOM, Mushroom     1.0 21  0.3627  -0.0643   0.7897  0.0091  0.0004         0.0010        0.9990               0.0000
+       bar - igtd                    23     0.5 23  3.1950  -0.0197   6.4098  0.9180  0.7765         0.7836        0.2164               0.0000
+       bar - igtd excl. SECOM, Mushroom     1.0 21  3.4993  -0.0224   7.0210  0.8824  0.3796         0.3403        0.6597               0.0000
+bar - deepinsight                    23     0.5 23  6.4472   1.0449  11.8495  0.9640  0.9396         0.9387        0.0613               0.0000
+bar - deepinsight excl. SECOM, Mushroom     1.0 21  7.0612   1.1598  12.9626  0.9541  0.7526         0.7167        0.2833               0.0000
+   bar - supertml                    23     0.5 21 10.0542   2.6625  17.4458  0.9813  0.9976         0.9990        0.0010               0.0000
+   bar - supertml excl. SECOM, Mushroom     1.0 20 10.5569   2.8198  18.2939  0.9770  0.9947         0.9973        0.0027               0.0000
+      bar - tinto                    23     0.5 23 10.7789   4.1431  17.4147  0.9928  0.9977         0.9991        0.0009               0.0000
+      bar - tinto excl. SECOM, Mushroom     1.0 21 11.8054   4.6140  18.9969  0.9913  0.9979         0.9984        0.0016               0.0000
+
+====================================================================================================
+Section IV-D / Fig. 4: differences vs data set characteristics (22 data sets, SECOM excluded)
+====================================================================================================
+  cnn_minus_catboost: n rho=-0.23 (p=0.301), d rho=-0.05 (p=0.818), d_over_n rho=+0.21 (p=0.349), K rho=+0.32 (p=0.145), n_per_class rho=-0.26 (p=0.236), imbalance rho=-0.25 (p=0.258), cat_share rho=-0.25 (p=0.261);  smallest Holm-adjusted p = 1.0000
+  cnn_minus_best_tree: n rho=-0.05 (p=0.832), d rho=-0.07 (p=0.749), d_over_n rho=-0.03 (p=0.895), K rho=+0.31 (p=0.155), n_per_class rho=-0.09 (p=0.702), imbalance rho=-0.15 (p=0.503), cat_share rho=-0.14 (p=0.540);  smallest Holm-adjusted p = 1.0000
+  tabpfn_minus_cnn: n rho=-0.39 (p=0.076), d rho=+0.24 (p=0.291), d_over_n rho=+0.51 (p=0.014), K rho=+0.11 (p=0.619), n_per_class rho=-0.44 (p=0.042), imbalance rho=-0.23 (p=0.301), cat_share rho=-0.23 (p=0.312);  smallest Holm-adjusted p = 0.1002
+  CNN - CatBoost: categorical/mixed (9) -0.22, numerical (13) +0.32, Mann-Whitney p = 0.42
+  CNN - CatBoost, largest and smallest: {'yeast': -2.2, 'spambase': -1.7, 'credit': -1.7, 'early_diabetes': -1.6, 'german': -0.9, 'bcw': -0.2, 'human_stress': -0.1, 'adult': -0.1, 'cmc': -0.0, 'durum_wheat': -0.0, 'mushroom': 0.0, 'dermatology': 0.0, 'rice': 0.0, 'dry_bean': 0.1, 'pumpkin': 0.1, 'raisin': 0.4, 'wine': 0.5, 'iris': 0.7, 'car': 0.7, 'heart': 1.6, 'pistachio': 1.6, 'libras': 4.8}
+
+====================================================================================================
+Preprocessing sensitivity: fold-wise (train-only) scaling, imputation and category codes
+====================================================================================================
+  fold-wise 84.23 vs main 84.19: +0.04  5/8/10  p=0.609;  TOST(+-1) p = 1.8e-09
+
+====================================================================================================
+Table 10: tuning budget of the tabular methods (10 SSS splits)
+====================================================================================================
+  CatBoost             narrow  84.14  extended  84.03  diff -0.11  gain/loss 9/12  p = 0.85
+  XGBoost              narrow  83.47  extended  83.51  diff +0.04  gain/loss 11/10  p = 0.96
+  LightGBM             narrow  83.41  extended  83.30  diff -0.11  gain/loss 11/10  p = 0.96
+  MLP                  narrow  82.28  extended  82.27  diff -0.01  gain/loss 13/10  p = 0.66
+  Logistic regression  narrow  79.32  extended  79.43  diff +0.12  gain/loss 14/7  p = 0.07
+
+====================================================================================================
+Table 11: chart type and resolution (three fixed architectures, selection by validation loss, 5 SSS splits)
+====================================================================================================
+  Multicolor bar 64:  83.61
+  Lollipop 64         83.33  -0.27  7/3/13  p=0.304
+  Polar bar 64        81.18  -2.42  7/2/14  p=0.0175
+  Polar bar 128       81.83  -1.78  6/3/14  p=0.0195
+  Bar 128 (6 sets)                   75.83 vs bar 76.81  p = 0.22
+  Correlation-ordered bar (6 sets)   76.83 vs bar 76.81  p = 0.44
+  Bars wrapped into rows (7 sets): mean diff -1.68; {'dermatology': 0.0, 'durum_wheat': 0.4, 'libras': -9.5, 'mushroom': 0.0, 'pistachio': -1.2, 'secom': 0.0, 'spambase': -1.4}
