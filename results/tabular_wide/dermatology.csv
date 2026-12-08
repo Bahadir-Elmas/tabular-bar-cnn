@@ -1,0 +1,51 @@
+key,split_id,protocol,method,n_test,acc,macro_f1,bal_acc,auc,best_cfg,seconds
+dermatology,sss-r0,sss,lr,37,0.9459459459459459,0.938888888888889,0.938888888888889,0.9980622759856631,{'C': np.float64(1.8233480008684424)},0.95
+dermatology,sss-r0,sss,xgb,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9980622759856631,"{'learning_rate': 0.3, 'max_depth': 3, 'subsample': 0.85, 'colsample_bytree': 0.5, 'min_child_weight': 1, 'reg_lambda': 20.0}",9.66
+dermatology,sss-r0,sss,lgbm,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9980622759856631,"{'learning_rate': 0.3, 'num_leaves': 31, 'min_child_samples': 5, 'subsample': 0.7, 'subsample_freq': 1, 'colsample_bytree': 0.3, 'reg_lambda': 20.0}",11.14
+dermatology,sss-r0,sss,mlp,37,0.9459459459459459,0.938888888888889,0.938888888888889,0.9980622759856631,"{'hidden_layer_sizes': (256, 128), 'alpha': 0.0001, 'learning_rate_init': 0.01}",10.24
+dermatology,sss-r1,sss,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(0.9047357242349302)},0.98
+dermatology,sss-r1,sss,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 3, 'subsample': 0.85, 'colsample_bytree': 0.5, 'min_child_weight': 1, 'reg_lambda': 20.0}",10.2
+dermatology,sss-r1,sss,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'num_leaves': 31, 'min_child_samples': 3, 'subsample': 0.5, 'subsample_freq': 1, 'colsample_bytree': 0.7, 'reg_lambda': 5.0}",11.1
+dermatology,sss-r1,sss,mlp,37,0.972972972972973,0.9686609686609687,0.9666666666666667,1.0,"{'hidden_layer_sizes': (256, 128), 'alpha': 0.0001, 'learning_rate_init': 0.01}",10.18
+dermatology,sss-r2,sss,lr,37,0.972972972972973,0.9686609686609687,0.9666666666666667,1.0,{'C': np.float64(0.9047357242349302)},1.09
+dermatology,sss-r2,sss,xgb,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,"{'learning_rate': 0.3, 'max_depth': 3, 'subsample': 0.85, 'colsample_bytree': 0.5, 'min_child_weight': 1, 'reg_lambda': 20.0}",10.12
+dermatology,sss-r2,sss,lgbm,37,0.9459459459459459,0.947037037037037,0.938888888888889,0.9982078853046595,"{'learning_rate': 0.3, 'num_leaves': 31, 'min_child_samples': 5, 'subsample': 0.7, 'subsample_freq': 1, 'colsample_bytree': 0.3, 'reg_lambda': 20.0}",10.83
+dermatology,sss-r2,sss,mlp,37,0.918918918918919,0.9145454545454546,0.9111111111111111,0.9952284946236559,"{'hidden_layer_sizes': (256, 128), 'alpha': 0.0001, 'learning_rate_init': 0.01}",10.18
+dermatology,sss-r3,sss,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(1.8233480008684424)},1.11
+dermatology,sss-r3,sss,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 3, 'subsample': 0.85, 'colsample_bytree': 0.5, 'min_child_weight': 1, 'reg_lambda': 20.0}",10.01
+dermatology,sss-r3,sss,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'num_leaves': 31, 'min_child_samples': 3, 'subsample': 0.5, 'subsample_freq': 1, 'colsample_bytree': 0.7, 'reg_lambda': 5.0}",10.92
+dermatology,sss-r3,sss,mlp,37,0.972972972972973,0.9696969696969697,0.9722222222222223,0.9970206093189965,"{'hidden_layer_sizes': (64, 32), 'alpha': 0.01, 'learning_rate_init': 0.01}",9.49
+dermatology,sss-r4,sss,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(1.8233480008684424)},1.07
+dermatology,sss-r4,sss,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 3, 'subsample': 0.85, 'colsample_bytree': 0.5, 'min_child_weight': 1, 'reg_lambda': 20.0}",10.0
+dermatology,sss-r4,sss,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.2, 'num_leaves': 63, 'min_child_samples': 5, 'subsample': 0.85, 'subsample_freq': 1, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",10.85
+dermatology,sss-r4,sss,mlp,37,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (64, 32), 'alpha': 0.01, 'learning_rate_init': 0.01}",9.34
+dermatology,sss-r5,sss,lr,37,0.972972972972973,0.9720279720279721,0.9761904761904763,0.9989583333333334,{'C': np.float64(1.8233480008684424)},1.04
+dermatology,sss-r5,sss,xgb,37,0.918918918918919,0.9109168609168609,0.915079365079365,0.9991039426523297,"{'learning_rate': 0.3, 'max_depth': 3, 'subsample': 0.85, 'colsample_bytree': 0.5, 'min_child_weight': 1, 'reg_lambda': 20.0}",10.18
+dermatology,sss-r5,sss,lgbm,37,0.918918918918919,0.9109168609168609,0.915079365079365,0.9964749743983615,"{'learning_rate': 0.3, 'num_leaves': 31, 'min_child_samples': 3, 'subsample': 0.5, 'subsample_freq': 1, 'colsample_bytree': 0.7, 'reg_lambda': 5.0}",10.91
+dermatology,sss-r5,sss,mlp,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,"{'hidden_layer_sizes': (256, 128), 'alpha': 0.0001, 'learning_rate_init': 0.01}",10.05
+dermatology,sss-r6,sss,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(1.8233480008684424)},1.13
+dermatology,sss-r6,sss,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 3, 'subsample': 0.85, 'colsample_bytree': 0.5, 'min_child_weight': 1, 'reg_lambda': 20.0}",9.91
+dermatology,sss-r6,sss,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'num_leaves': 31, 'min_child_samples': 3, 'subsample': 0.5, 'subsample_freq': 1, 'colsample_bytree': 0.7, 'reg_lambda': 5.0}",10.61
+dermatology,sss-r6,sss,mlp,37,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (64, 32), 'alpha': 0.01, 'learning_rate_init': 0.01}",9.71
+dermatology,sss-r7,sss,lr,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,{'C': np.float64(1.8233480008684424)},1.02
+dermatology,sss-r7,sss,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 3, 'subsample': 0.85, 'colsample_bytree': 0.5, 'min_child_weight': 1, 'reg_lambda': 20.0}",10.1
+dermatology,sss-r7,sss,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.2, 'num_leaves': 63, 'min_child_samples': 5, 'subsample': 0.85, 'subsample_freq': 1, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",11.04
+dermatology,sss-r7,sss,mlp,37,0.9459459459459459,0.9388888888888888,0.9444444444444443,1.0,"{'hidden_layer_sizes': (256, 128), 'alpha': 0.0001, 'learning_rate_init': 0.01}",9.58
+dermatology,sss-r8,sss,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(0.9047357242349302)},1.11
+dermatology,sss-r8,sss,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 3, 'subsample': 0.85, 'colsample_bytree': 0.5, 'min_child_weight': 1, 'reg_lambda': 20.0}",10.05
+dermatology,sss-r8,sss,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.2, 'num_leaves': 63, 'min_child_samples': 5, 'subsample': 0.85, 'subsample_freq': 1, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",10.85
+dermatology,sss-r8,sss,mlp,37,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (64, 32), 'alpha': 0.01, 'learning_rate_init': 0.01}",9.53
+dermatology,sss-r9,sss,lr,37,0.9459459459459459,0.9388888888888888,0.9444444444444443,1.0,{'C': np.float64(1.8233480008684424)},1.1
+dermatology,sss-r9,sss,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 3, 'subsample': 0.85, 'colsample_bytree': 0.5, 'min_child_weight': 1, 'reg_lambda': 20.0}",9.99
+dermatology,sss-r9,sss,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'num_leaves': 31, 'min_child_samples': 3, 'subsample': 0.5, 'subsample_freq': 1, 'colsample_bytree': 0.7, 'reg_lambda': 5.0}",10.68
+dermatology,sss-r9,sss,mlp,37,0.9459459459459459,0.938888888888889,0.938888888888889,0.9971662186379927,"{'hidden_layer_sizes': (256, 128), 'alpha': 0.0001, 'learning_rate_init': 0.01}",9.48
+dermatology,sss-r0,sss,catboost,37,0.9459459459459459,0.938888888888889,0.938888888888889,0.9980622759856631,"{'depth': 4, 'learning_rate': 0.2, 'l2_leaf_reg': 3.0}",84.93
+dermatology,sss-r1,sss,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 4, 'learning_rate': 0.2, 'l2_leaf_reg': 3.0}",85.65
+dermatology,sss-r2,sss,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 4, 'learning_rate': 0.2, 'l2_leaf_reg': 3.0}",84.77
+dermatology,sss-r3,sss,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 4, 'learning_rate': 0.2, 'l2_leaf_reg': 3.0}",85.35
+dermatology,sss-r4,sss,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 5, 'learning_rate': 0.2, 'l2_leaf_reg': 1.0}",84.93
+dermatology,sss-r5,sss,catboost,37,0.9459459459459459,0.9410256410256411,0.942857142857143,0.9970206093189965,"{'depth': 5, 'learning_rate': 0.2, 'l2_leaf_reg': 1.0}",85.46
+dermatology,sss-r6,sss,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 5, 'learning_rate': 0.2, 'l2_leaf_reg': 1.0}",85.35
+dermatology,sss-r7,sss,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 5, 'learning_rate': 0.2, 'l2_leaf_reg': 1.0}",85.2
+dermatology,sss-r8,sss,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 3, 'learning_rate': 0.2, 'l2_leaf_reg': 5.0}",84.64
+dermatology,sss-r9,sss,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 5, 'learning_rate': 0.2, 'l2_leaf_reg': 1.0}",85.5

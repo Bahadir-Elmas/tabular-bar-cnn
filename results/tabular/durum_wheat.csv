@@ -1,0 +1,661 @@
+key,split_id,protocol,method,n_test,acc,macro_f1,bal_acc,auc,best_cfg,seconds
+durum_wheat,sss-r0,sss,lr,900,0.9822222222222222,0.9821997459820908,0.9822222222222222,0.9976203703703703,{'C': np.float64(3.7275937203149416)},7.07
+durum_wheat,sss-r0,sss,rf,900,0.9833333333333333,0.9833016176269688,0.9833333333333334,0.9973111111111111,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",761.78
+durum_wheat,sss-r0,sss,xgb,900,0.9911111111111112,0.9910877457504214,0.9911111111111112,0.9992851851851853,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",110.02
+durum_wheat,sss-r0,sss,lgbm,900,0.9933333333333333,0.9933235445260857,0.9933333333333333,0.9990055555555556,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",40.44
+durum_wheat,sss-r0,sss,catboost,900,0.9922222222222222,0.9922070536726396,0.9922222222222222,0.9982148148148148,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",377.09
+durum_wheat,sss-r0,sss,mlp,900,0.9866666666666667,0.986652307417878,0.9866666666666667,0.9988314814814815,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",16.37
+durum_wheat,sss-r1,sss,lr,900,0.9844444444444445,0.9844395653199163,0.9844444444444446,0.9990518518518519,{'C': np.float64(3.7275937203149416)},7.14
+durum_wheat,sss-r1,sss,rf,900,0.9866666666666667,0.9866590303451309,0.9866666666666667,0.9992777777777778,"{'max_features': 'log2', 'min_samples_leaf': 5, 'max_depth': 16}",372.32
+durum_wheat,sss-r1,sss,xgb,900,0.9944444444444445,0.9944444290123028,0.9944444444444445,0.9997333333333334,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",108.43
+durum_wheat,sss-r1,sss,lgbm,900,0.9944444444444445,0.9944444290123028,0.9944444444444445,0.9999111111111111,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",37.48
+durum_wheat,sss-r1,sss,catboost,900,0.9888888888888889,0.9888831446412332,0.9888888888888889,0.9995574074074073,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",385.75
+durum_wheat,sss-r1,sss,mlp,900,0.9911111111111112,0.9911110895061128,0.9911111111111112,0.9994018518518518,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",18.96
+durum_wheat,sss-r2,sss,lr,900,0.9844444444444445,0.9844406606063631,0.9844444444444443,0.9990333333333333,{'C': np.float64(19.306977288832496)},7.04
+durum_wheat,sss-r2,sss,rf,900,0.9877777777777778,0.9877954661812053,0.9877777777777778,0.9992648148148149,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",779.4
+durum_wheat,sss-r2,sss,xgb,900,0.9955555555555555,0.9955518209153454,0.9955555555555556,0.9998981481481483,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",115.77
+durum_wheat,sss-r2,sss,lgbm,900,0.9944444444444445,0.9944407314711676,0.9944444444444445,0.9999259259259259,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",41.59
+durum_wheat,sss-r2,sss,catboost,900,0.9944444444444445,0.9944407314711676,0.9944444444444445,0.999862962962963,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",372.99
+durum_wheat,sss-r2,sss,mlp,900,0.9966666666666667,0.9966666574073817,0.9966666666666666,0.9999037037037036,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",17.35
+durum_wheat,sss-r3,sss,lr,900,0.9922222222222222,0.992233216478904,0.9922222222222222,0.9994796296296297,{'C': np.float64(19.306977288832496)},7.95
+durum_wheat,sss-r3,sss,rf,900,0.9944444444444445,0.9944425585748019,0.9944444444444445,0.999674074074074,"{'max_features': 'log2', 'min_samples_leaf': 5, 'max_depth': None}",377.99
+durum_wheat,sss-r3,sss,xgb,900,0.9955555555555555,0.9955555061722908,0.9955555555555554,0.9999555555555556,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",110.6
+durum_wheat,sss-r3,sss,lgbm,900,0.9955555555555555,0.9955555061722908,0.9955555555555554,0.9999592592592593,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",37.06
+durum_wheat,sss-r3,sss,catboost,900,0.9955555555555555,0.9955518209153454,0.9955555555555554,0.9998962962962962,"{'depth': 6, 'learning_rate': 0.3, 'l2_leaf_reg': 10.0}",445.1
+durum_wheat,sss-r3,sss,mlp,900,0.9955555555555555,0.9955518209153454,0.9955555555555554,0.9991462962962961,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",17.63
+durum_wheat,sss-r4,sss,lr,900,0.9888888888888889,0.9888886388826389,0.9888888888888889,0.9997370370370371,{'C': np.float64(19.306977288832496)},6.92
+durum_wheat,sss-r4,sss,rf,900,0.9911111111111112,0.9911073919649777,0.9911111111111112,0.9998166666666667,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",790.94
+durum_wheat,sss-r4,sss,xgb,900,0.9966666666666667,0.9966629072416104,0.9966666666666667,0.9999907407407407,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",112.87
+durum_wheat,sss-r4,sss,lgbm,900,0.9977777777777778,0.9977759104576727,0.9977777777777778,0.9999833333333333,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",41.2
+durum_wheat,sss-r4,sss,catboost,900,0.9977777777777778,0.9977777530861455,0.9977777777777778,0.9999888888888888,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",373.19
+durum_wheat,sss-r4,sss,mlp,900,0.9966666666666667,0.9966666574073817,0.9966666666666666,0.9999703703703705,"{'hidden_layer_sizes': (128,), 'alpha': 0.0001, 'learning_rate_init': 0.003}",18.03
+durum_wheat,sss-r5,sss,lr,900,0.9833333333333333,0.9833108605492914,0.9833333333333334,0.9984759259259258,{'C': np.float64(19.306977288832496)},7.23
+durum_wheat,sss-r5,sss,rf,900,0.9844444444444445,0.9844295306984892,0.9844444444444443,0.9969824074074074,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",775.56
+durum_wheat,sss-r5,sss,xgb,900,0.9888888888888889,0.9888756717442022,0.9888888888888889,0.9995259259259259,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",109.46
+durum_wheat,sss-r5,sss,lgbm,900,0.99,0.9899903777315623,0.9899999999999999,0.999674074074074,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",42.02
+durum_wheat,sss-r5,sss,catboost,900,0.9888888888888889,0.9888792453213394,0.9888888888888889,0.9991148148148148,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",376.76
+durum_wheat,sss-r5,sss,mlp,900,0.9922222222222222,0.9922203303031815,0.9922222222222222,0.9992018518518518,"{'hidden_layer_sizes': (128, 64), 'alpha': 1e-05, 'learning_rate_init': 0.01}",19.17
+durum_wheat,sss-r6,sss,lr,900,0.9855555555555555,0.9855683247232433,0.9855555555555555,0.9994259259259258,{'C': np.float64(19.306977288832496)},7.24
+durum_wheat,sss-r6,sss,rf,900,0.9855555555555555,0.9855399391081708,0.9855555555555556,0.9986407407407407,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",801.01
+durum_wheat,sss-r6,sss,xgb,900,0.9955555555555555,0.9955555555555554,0.9955555555555554,0.9997981481481482,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",112.44
+durum_wheat,sss-r6,sss,lgbm,900,0.9955555555555555,0.9955555555555554,0.9955555555555554,0.999962962962963,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",39.39
+durum_wheat,sss-r6,sss,catboost,900,0.9944444444444445,0.9944444290123028,0.9944444444444445,0.9995407407407408,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",375.86
+durum_wheat,sss-r6,sss,mlp,900,0.9944444444444445,0.9944444290123028,0.9944444444444445,0.9999055555555555,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",16.86
+durum_wheat,sss-r7,sss,lr,900,0.99,0.9899943794901475,0.9900000000000001,0.9995222222222223,{'C': np.float64(3.7275937203149416)},6.67
+durum_wheat,sss-r7,sss,rf,900,0.99,0.9900018271655693,0.9900000000000001,0.9997074074074074,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",791.13
+durum_wheat,sss-r7,sss,xgb,900,0.9933333333333333,0.9933277500152524,0.9933333333333333,0.9999518518518519,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",112.63
+durum_wheat,sss-r7,sss,lgbm,900,0.9944444444444445,0.9944407036621395,0.9944444444444445,0.999937037037037,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",40.64
+durum_wheat,sss-r7,sss,catboost,900,0.9933333333333333,0.9933295925510283,0.9933333333333333,0.9998351851851851,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",375.92
+durum_wheat,sss-r7,sss,mlp,900,0.9966666666666667,0.9966666419750343,0.9966666666666666,0.9991861111111112,"{'hidden_layer_sizes': (128, 64), 'alpha': 1e-05, 'learning_rate_init': 0.01}",20.87
+durum_wheat,sss-r8,sss,lr,900,0.9922222222222222,0.9922166543055212,0.9922222222222222,0.9994185185185186,{'C': np.float64(19.306977288832496)},7.2
+durum_wheat,sss-r8,sss,rf,900,0.9855555555555555,0.9855413054989509,0.9855555555555556,0.9991981481481481,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",796.42
+durum_wheat,sss-r8,sss,xgb,900,0.9977777777777778,0.9977759104576727,0.9977777777777778,0.9999777777777777,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",116.86
+durum_wheat,sss-r8,sss,lgbm,900,0.9966666666666667,0.9966629072416104,0.9966666666666667,0.9999462962962963,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",39.34
+durum_wheat,sss-r8,sss,catboost,900,0.9966666666666667,0.9966666574073817,0.9966666666666666,0.999674074074074,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",374.7
+durum_wheat,sss-r8,sss,mlp,900,0.9977777777777778,0.9977777777777778,0.9977777777777778,0.9999481481481481,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",17.98
+durum_wheat,sss-r9,sss,lr,900,0.9888888888888889,0.9888884938096014,0.9888888888888889,0.9994185185185186,{'C': np.float64(3.7275937203149416)},7.01
+durum_wheat,sss-r9,sss,rf,900,0.9888888888888889,0.988884588226096,0.9888888888888889,0.9990777777777778,"{'max_features': 'log2', 'min_samples_leaf': 5, 'max_depth': 16}",366.94
+durum_wheat,sss-r9,sss,xgb,900,0.9966666666666667,0.9966648086368141,0.9966666666666666,0.9999666666666668,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",103.36
+durum_wheat,sss-r9,sss,lgbm,900,0.9944444444444445,0.9944444444444445,0.9944444444444445,0.9999759259259259,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",37.84
+durum_wheat,sss-r9,sss,catboost,900,0.9966666666666667,0.9966666481171291,0.9966666666666666,0.9996851851851852,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",385.49
+durum_wheat,sss-r9,sss,mlp,900,0.9955555555555555,0.9955554877764617,0.9955555555555556,0.9999425925925927,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",21.39
+durum_wheat,cv-r0-f0,cv,lr,900,0.9877777777777778,0.9877684999742283,0.9877777777777778,0.9996277777777777,{'C': np.float64(3.7275937203149416)},6.79
+durum_wheat,cv-r0-f0,cv,rf,900,0.9944444444444445,0.9944425585748019,0.9944444444444445,0.998211111111111,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",783.44
+durum_wheat,cv-r0-f0,cv,xgb,900,0.9966666666666667,0.9966648086368141,0.9966666666666666,0.999787037037037,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",117.29
+durum_wheat,cv-r0-f0,cv,lgbm,900,0.9988888888888889,0.9988888858024606,0.9988888888888888,0.9999333333333333,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",40.99
+durum_wheat,cv-r0-f0,cv,catboost,900,0.9955555555555555,0.9955554875295395,0.9955555555555556,0.9997666666666666,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",375.51
+durum_wheat,cv-r0-f0,cv,mlp,900,0.9988888888888889,0.9988888858024606,0.9988888888888888,1.0,"{'hidden_layer_sizes': (128, 64), 'alpha': 1e-05, 'learning_rate_init': 0.01}",22.87
+durum_wheat,cv-r0-f1,cv,lr,900,0.9922222222222222,0.9922238276504771,0.9922222222222222,0.9994555555555555,{'C': np.float64(3.7275937203149416)},7.11
+durum_wheat,cv-r0-f1,cv,rf,900,0.99,0.9899883409854779,0.9899999999999999,0.9995574074074075,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",776.04
+durum_wheat,cv-r0-f1,cv,xgb,900,0.9944444444444445,0.9944330850470466,0.9944444444444445,0.9999444444444444,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",108.47
+durum_wheat,cv-r0-f1,cv,lgbm,900,0.9944444444444445,0.9944367428627853,0.9944444444444445,0.9998574074074074,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",41.78
+durum_wheat,cv-r0-f1,cv,catboost,900,0.9933333333333333,0.9933277313730183,0.9933333333333333,0.9995981481481482,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",374.46
+durum_wheat,cv-r0-f1,cv,mlp,900,0.9933333333333333,0.9933350773795425,0.9933333333333333,0.9998407407407407,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",14.95
+durum_wheat,cv-r0-f2,cv,lr,900,0.99,0.9899887040687502,0.9900000000000001,0.9987166666666667,{'C': np.float64(19.306977288832496)},8.09
+durum_wheat,cv-r0-f2,cv,rf,900,0.9866666666666667,0.9866554199050822,0.9866666666666667,0.998774074074074,"{'max_features': 'log2', 'min_samples_leaf': 5, 'max_depth': None}",347.45
+durum_wheat,cv-r0-f2,cv,xgb,900,0.9955555555555555,0.9955536449010669,0.9955555555555556,0.9995111111111111,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",96.8
+durum_wheat,cv-r0-f2,cv,lgbm,900,0.9955555555555555,0.9955536449010669,0.9955555555555556,0.9997851851851852,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",38.65
+durum_wheat,cv-r0-f2,cv,catboost,900,0.9877777777777778,0.9877609440236007,0.9877777777777778,0.9994907407407406,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",401.06
+durum_wheat,cv-r0-f2,cv,mlp,900,0.9933333333333333,0.9933276665249965,0.9933333333333333,0.9991777777777777,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",17.1
+durum_wheat,cv-r0-f3,cv,lr,900,0.9877777777777778,0.9877772839286685,0.9877777777777778,0.9992796296296297,{'C': np.float64(19.306977288832496)},8.02
+durum_wheat,cv-r0-f3,cv,rf,900,0.9811111111111112,0.9810914338187064,0.9811111111111112,0.9984851851851851,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",807.93
+durum_wheat,cv-r0-f3,cv,xgb,900,0.9944444444444445,0.9944443055520833,0.9944444444444445,0.9999296296296296,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",115.18
+durum_wheat,cv-r0-f3,cv,lgbm,900,0.9944444444444445,0.9944443055520833,0.9944444444444445,0.9998925925925927,"{'learning_rate': 0.3, 'num_leaves': 31, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",41.96
+durum_wheat,cv-r0-f3,cv,catboost,900,0.9955555555555555,0.9955518209153454,0.9955555555555556,0.9998203703703704,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",430.12
+durum_wheat,cv-r0-f3,cv,mlp,900,0.9911111111111112,0.9911107160318237,0.991111111111111,0.9998870370370371,"{'hidden_layer_sizes': (128, 64), 'alpha': 1e-05, 'learning_rate_init': 0.01}",22.49
+durum_wheat,cv-r0-f4,cv,lr,900,0.9944444444444445,0.9944444290123028,0.9944444444444445,0.9997333333333334,{'C': np.float64(3.7275937203149416)},6.17
+durum_wheat,cv-r0-f4,cv,rf,900,0.9855555555555555,0.9855535892385353,0.9855555555555556,0.999625925925926,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",813.57
+durum_wheat,cv-r0-f4,cv,xgb,900,0.9977777777777778,0.9977777777777778,0.9977777777777778,0.9999592592592593,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",120.92
+durum_wheat,cv-r0-f4,cv,lgbm,900,0.9966666666666667,0.9966666574073817,0.9966666666666666,0.9999814814814815,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",40.96
+durum_wheat,cv-r0-f4,cv,catboost,900,0.9966666666666667,0.9966666574073817,0.9966666666666666,0.9997611111111112,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",432.83
+durum_wheat,cv-r0-f4,cv,mlp,900,0.9944444444444445,0.9944443055520833,0.9944444444444445,0.9999592592592593,"{'hidden_layer_sizes': (128,), 'alpha': 0.0001, 'learning_rate_init': 0.003}",12.96
+durum_wheat,cv-r0-f5,cv,lr,900,0.9822222222222222,0.9822314506429185,0.9822222222222222,0.9981722222222222,{'C': np.float64(19.306977288832496)},6.45
+durum_wheat,cv-r0-f5,cv,rf,900,0.9755555555555555,0.9755052209638574,0.9755555555555556,0.9982611111111112,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",872.45
+durum_wheat,cv-r0-f5,cv,xgb,900,0.9966666666666667,0.9966666574073817,0.9966666666666666,0.999937037037037,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",128.76
+durum_wheat,cv-r0-f5,cv,lgbm,900,0.9977777777777778,0.9977777777777778,0.9977777777777778,0.9999444444444444,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",44.93
+durum_wheat,cv-r0-f5,cv,catboost,900,0.9977777777777778,0.9977777530861455,0.9977777777777778,0.9998611111111111,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",420.58
+durum_wheat,cv-r0-f5,cv,mlp,900,0.9977777777777778,0.9977777777777778,0.9977777777777778,0.9999425925925927,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",41.05
+durum_wheat,cv-r0-f6,cv,lr,900,0.9866666666666667,0.9866791802042689,0.9866666666666667,0.9992981481481481,{'C': np.float64(19.306977288832496)},7.0
+durum_wheat,cv-r0-f6,cv,rf,900,0.9911111111111112,0.9911073209455413,0.991111111111111,0.9994870370370371,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",874.22
+durum_wheat,cv-r0-f6,cv,xgb,900,0.9966666666666667,0.9966666574073817,0.9966666666666666,0.9999685185185186,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",124.5
+durum_wheat,cv-r0-f6,cv,lgbm,900,0.9955555555555555,0.9955555061722908,0.9955555555555556,0.9999759259259259,"{'learning_rate': 0.1, 'num_leaves': 31, 'min_child_samples': 50, 'subsample': 1.0, 'colsample_bytree': 0.5}",49.67
+durum_wheat,cv-r0-f6,cv,catboost,900,0.9933333333333333,0.993325706143903,0.9933333333333333,0.9999166666666666,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",428.58
+durum_wheat,cv-r0-f6,cv,mlp,900,0.9944444444444445,0.9944443055520833,0.9944444444444445,0.9996648148148148,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",40.89
+durum_wheat,cv-r0-f7,cv,lr,900,0.9933333333333333,0.9933296203600565,0.9933333333333333,0.999738888888889,{'C': np.float64(3.7275937203149416)},5.37
+durum_wheat,cv-r0-f7,cv,rf,900,0.9855555555555555,0.9855293952616152,0.9855555555555555,0.9993074074074073,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",863.83
+durum_wheat,cv-r0-f7,cv,xgb,900,0.9955555555555555,0.9955518209153454,0.9955555555555556,0.9999111111111111,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",125.34
+durum_wheat,cv-r0-f7,cv,lgbm,900,0.9966666666666667,0.9966648086368141,0.9966666666666666,0.9998999999999999,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",44.77
+durum_wheat,cv-r0-f7,cv,catboost,900,0.9966666666666667,0.9966666481171291,0.9966666666666666,0.9999037037037036,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",427.49
+durum_wheat,cv-r0-f7,cv,mlp,900,0.9955555555555555,0.995553697525703,0.9955555555555554,0.9997203703703703,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",35.25
+durum_wheat,cv-r0-f8,cv,lr,900,0.9888888888888889,0.988884588226096,0.9888888888888889,0.9984537037037038,{'C': np.float64(3.7275937203149416)},6.06
+durum_wheat,cv-r0-f8,cv,rf,900,0.9833333333333333,0.9833240493569272,0.9833333333333334,0.9987648148148148,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",841.19
+durum_wheat,cv-r0-f8,cv,xgb,900,0.9922222222222222,0.9922125419241316,0.9922222222222222,0.9996870370370371,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",121.44
+durum_wheat,cv-r0-f8,cv,lgbm,900,0.9944444444444445,0.9944387929455084,0.9944444444444445,0.9992222222222221,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",44.82
+durum_wheat,cv-r0-f8,cv,catboost,900,0.99,0.9899882314277303,0.9899999999999999,0.9985722222222222,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",423.0
+durum_wheat,cv-r0-f8,cv,mlp,900,0.9922222222222222,0.992222200617224,0.9922222222222222,0.9982351851851852,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",57.83
+durum_wheat,cv-r0-f9,cv,lr,900,0.9833333333333333,0.9833535400539636,0.9833333333333334,0.9994722222222222,{'C': np.float64(3.7275937203149416)},5.51
+durum_wheat,cv-r0-f9,cv,rf,900,0.9944444444444445,0.9944443950611798,0.9944444444444445,0.9998018518518519,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",849.07
+durum_wheat,cv-r0-f9,cv,xgb,900,0.9988888888888889,0.9988888858024606,0.9988888888888888,1.0,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",128.48
+durum_wheat,cv-r0-f9,cv,lgbm,900,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",44.68
+durum_wheat,cv-r0-f9,cv,catboost,900,0.9944444444444445,0.9944443950611798,0.9944444444444445,0.9999407407407407,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",426.19
+durum_wheat,cv-r0-f9,cv,mlp,900,0.9966666666666667,0.9966665833312499,0.9966666666666667,0.999962962962963,"{'hidden_layer_sizes': (128, 64), 'alpha': 1e-05, 'learning_rate_init': 0.01}",34.07
+durum_wheat,cv-r1-f0,cv,lr,900,0.9888888888888889,0.9888887342562481,0.9888888888888889,0.9997833333333334,{'C': np.float64(3.7275937203149416)},5.58
+durum_wheat,cv-r1-f0,cv,rf,900,0.9877777777777778,0.9877655501807471,0.9877777777777778,0.9996425925925925,"{'max_features': 'log2', 'min_samples_leaf': 5, 'max_depth': None}",373.51
+durum_wheat,cv-r1-f0,cv,xgb,900,0.9955555555555555,0.9955554722201388,0.9955555555555556,0.9999777777777777,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",117.57
+durum_wheat,cv-r1-f0,cv,lgbm,900,0.9966666666666667,0.9966666419750343,0.9966666666666666,0.9998425925925926,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",42.46
+durum_wheat,cv-r1-f0,cv,catboost,900,0.9944444444444445,0.9944480035233862,0.9944444444444445,0.9997185185185185,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",432.47
+durum_wheat,cv-r1-f0,cv,mlp,900,0.9966666666666667,0.9966666481171291,0.9966666666666666,0.999537037037037,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",21.38
+durum_wheat,cv-r1-f1,cv,lr,900,0.9855555555555555,0.9855521974068768,0.9855555555555556,0.9982425925925925,{'C': np.float64(19.306977288832496)},6.39
+durum_wheat,cv-r1-f1,cv,rf,900,0.99,0.9899882314277303,0.9899999999999999,0.997075,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",846.16
+durum_wheat,cv-r1-f1,cv,xgb,900,0.9977777777777778,0.9977796142333938,0.9977777777777778,0.9995055555555558,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",123.87
+durum_wheat,cv-r1-f1,cv,lgbm,900,0.9977777777777778,0.9977796142333938,0.9977777777777778,0.9995166666666667,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",44.75
+durum_wheat,cv-r1-f1,cv,catboost,900,0.9933333333333333,0.9933276879764921,0.9933333333333333,0.9992000000000001,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",427.81
+durum_wheat,cv-r1-f1,cv,mlp,900,0.9944444444444445,0.9944387929455084,0.9944444444444445,0.9992981481481481,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",42.11
+durum_wheat,cv-r1-f2,cv,lr,900,0.9811111111111112,0.9811496669548538,0.9811111111111112,0.9990814814814813,{'C': np.float64(0.7196856730011522)},5.31
+durum_wheat,cv-r1-f2,cv,rf,900,0.9844444444444445,0.9844405802039776,0.9844444444444446,0.9995740740740741,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",856.82
+durum_wheat,cv-r1-f2,cv,xgb,900,0.9966666666666667,0.9966665833312499,0.9966666666666667,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",123.48
+durum_wheat,cv-r1-f2,cv,lgbm,900,0.9977777777777778,0.9977777530861455,0.9977777777777778,1.0,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",43.45
+durum_wheat,cv-r1-f2,cv,catboost,900,0.9955555555555555,0.9955553580159119,0.9955555555555556,0.9996351851851851,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",425.54
+durum_wheat,cv-r1-f2,cv,mlp,900,0.9922222222222222,0.9922184690324748,0.9922222222222222,0.9998055555555555,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",50.18
+durum_wheat,cv-r1-f3,cv,lr,900,0.9944444444444445,0.9944443055520833,0.9944444444444445,0.9998703703703704,{'C': np.float64(19.306977288832496)},6.17
+durum_wheat,cv-r1-f3,cv,rf,900,0.99,0.989999305507327,0.9899999999999999,0.9995962962962963,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",866.84
+durum_wheat,cv-r1-f3,cv,xgb,900,0.9977777777777778,0.9977777777777778,0.9977777777777778,0.9999962962962963,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",126.17
+durum_wheat,cv-r1-f3,cv,lgbm,900,0.9966666666666667,0.9966666574073817,0.9966666666666666,0.9999925925925925,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",41.45
+durum_wheat,cv-r1-f3,cv,catboost,900,0.9966666666666667,0.9966666574073817,0.9966666666666666,0.9999537037037037,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",443.97
+durum_wheat,cv-r1-f3,cv,mlp,900,0.9966666666666667,0.9966666574073817,0.9966666666666666,0.9999185185185185,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",35.82
+durum_wheat,cv-r1-f4,cv,lr,900,0.99,0.989999305507327,0.9899999999999999,0.999774074074074,{'C': np.float64(19.306977288832496)},7.5
+durum_wheat,cv-r1-f4,cv,rf,900,0.99,0.9899869352092883,0.9900000000000001,0.9990703703703704,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",842.38
+durum_wheat,cv-r1-f4,cv,xgb,900,0.9955555555555555,0.995553697525703,0.9955555555555554,0.9997981481481482,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",158.52
+durum_wheat,cv-r1-f4,cv,lgbm,900,0.9966666666666667,0.9966666574073817,0.9966666666666666,0.9999407407407407,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",56.62
+durum_wheat,cv-r1-f4,cv,catboost,900,0.9966666666666667,0.9966648086368141,0.9966666666666666,0.9997629629629629,"{'depth': 6, 'learning_rate': 0.3, 'l2_leaf_reg': 10.0}",476.85
+durum_wheat,cv-r1-f4,cv,mlp,900,0.9966666666666667,0.9966665833312499,0.9966666666666667,1.0,"{'hidden_layer_sizes': (128,), 'alpha': 1e-05, 'learning_rate_init': 0.01}",21.02
+durum_wheat,cv-r1-f5,cv,lr,900,0.9922222222222222,0.992222200617224,0.9922222222222222,0.9994074074074074,{'C': np.float64(0.7196856730011522)},7.2
+durum_wheat,cv-r1-f5,cv,rf,900,0.9888888888888889,0.9888850740316868,0.9888888888888889,0.9995537037037036,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",889.7
+durum_wheat,cv-r1-f5,cv,xgb,900,0.9955555555555555,0.9955553580159119,0.9955555555555556,0.9998740740740741,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",116.3
+durum_wheat,cv-r1-f5,cv,lgbm,900,0.9955555555555555,0.9955554877764617,0.9955555555555556,0.9999870370370371,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",42.17
+durum_wheat,cv-r1-f5,cv,catboost,900,0.9955555555555555,0.9955554877764617,0.9955555555555556,0.999862962962963,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",432.25
+durum_wheat,cv-r1-f5,cv,mlp,900,0.9966666666666667,0.9966665833312499,0.9966666666666667,0.9999518518518519,"{'hidden_layer_sizes': (128, 64), 'alpha': 1e-05, 'learning_rate_init': 0.01}",23.39
+durum_wheat,cv-r1-f6,cv,lr,900,0.9877777777777778,0.9877664500572019,0.9877777777777778,0.9993759259259258,{'C': np.float64(19.306977288832496)},6.97
+durum_wheat,cv-r1-f6,cv,rf,900,0.9888888888888889,0.9888980711669689,0.9888888888888889,0.9992388888888888,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",872.01
+durum_wheat,cv-r1-f6,cv,xgb,900,0.9933333333333333,0.9933296203600565,0.9933333333333333,0.999937037037037,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",117.19
+durum_wheat,cv-r1-f6,cv,lgbm,900,0.9966666666666667,0.9966648086368141,0.9966666666666666,0.9999092592592592,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",42.42
+durum_wheat,cv-r1-f6,cv,catboost,900,0.9944444444444445,0.9944407314711676,0.9944444444444445,0.9998407407407407,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",429.34
+durum_wheat,cv-r1-f6,cv,mlp,900,0.9977777777777778,0.9977777777777778,0.9977777777777778,0.9999907407407407,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",18.64
+durum_wheat,cv-r1-f7,cv,lr,900,0.9888888888888889,0.9888875356075966,0.9888888888888889,0.9984907407407407,{'C': np.float64(0.7196856730011522)},5.24
+durum_wheat,cv-r1-f7,cv,rf,900,0.9855555555555555,0.9855701858704916,0.9855555555555555,0.998748148148148,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",883.48
+durum_wheat,cv-r1-f7,cv,xgb,900,0.9955555555555555,0.9955553580159119,0.9955555555555556,0.9999425925925927,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",115.92
+durum_wheat,cv-r1-f7,cv,lgbm,900,0.9977777777777778,0.9977777530861455,0.9977777777777778,0.9999666666666668,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",40.94
+durum_wheat,cv-r1-f7,cv,catboost,900,0.9955555555555555,0.9955553580159119,0.9955555555555556,0.9997518518518519,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",431.13
+durum_wheat,cv-r1-f7,cv,mlp,900,0.9955555555555555,0.9955553580159119,0.9955555555555556,0.9998277777777779,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",16.79
+durum_wheat,cv-r1-f8,cv,lr,900,0.9844444444444445,0.9844330734205563,0.9844444444444446,0.9982481481481481,{'C': np.float64(3.7275937203149416)},13.83
+durum_wheat,cv-r1-f8,cv,rf,900,0.9855555555555555,0.9855488276604598,0.9855555555555555,0.999024074074074,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",881.95
+durum_wheat,cv-r1-f8,cv,xgb,900,0.9922222222222222,0.992222200617224,0.9922222222222222,0.9997074074074074,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",122.8
+durum_wheat,cv-r1-f8,cv,lgbm,900,0.9944444444444445,0.9944444290123028,0.9944444444444445,0.999075925925926,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",43.0
+durum_wheat,cv-r1-f8,cv,catboost,900,0.9911111111111112,0.9911018179061818,0.9911111111111112,0.9990092592592593,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",399.55
+durum_wheat,cv-r1-f8,cv,mlp,900,0.9922222222222222,0.9922258766456461,0.9922222222222222,0.9993277777777778,"{'hidden_layer_sizes': (128,), 'alpha': 1e-05, 'learning_rate_init': 0.01}",21.46
+durum_wheat,cv-r1-f9,cv,lr,900,0.99,0.9900052774130886,0.9899999999999999,0.998561111111111,{'C': np.float64(19.306977288832496)},16.46
+durum_wheat,cv-r1-f9,cv,rf,900,0.9833333333333333,0.9833108605492916,0.9833333333333334,0.9990833333333334,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",872.85
+durum_wheat,cv-r1-f9,cv,xgb,900,0.9955555555555555,0.9955536449010669,0.9955555555555554,0.999961111111111,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",128.79
+durum_wheat,cv-r1-f9,cv,lgbm,900,0.9966666666666667,0.9966629072416104,0.9966666666666667,0.9999611111111112,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",42.35
+durum_wheat,cv-r1-f9,cv,catboost,900,0.9933333333333333,0.9933256653349759,0.9933333333333333,0.9999259259259259,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",396.79
+durum_wheat,cv-r1-f9,cv,mlp,900,0.9955555555555555,0.9955555555555554,0.9955555555555554,0.9995814814814814,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",17.27
+durum_wheat,cv-r2-f0,cv,lr,900,0.9866666666666667,0.9866827465254383,0.9866666666666667,0.9984666666666667,{'C': np.float64(3.7275937203149416)},14.57
+durum_wheat,cv-r2-f0,cv,rf,900,0.9877777777777778,0.987755647434755,0.9877777777777778,0.998887037037037,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",866.21
+durum_wheat,cv-r2-f0,cv,xgb,900,0.9933333333333333,0.9933235445260857,0.9933333333333333,0.9996592592592592,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",126.28
+durum_wheat,cv-r2-f0,cv,lgbm,900,0.9966666666666667,0.9966665833312499,0.9966666666666667,0.9998648148148148,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",43.15
+durum_wheat,cv-r2-f0,cv,catboost,900,0.9933333333333333,0.9933330370238677,0.9933333333333333,0.9992259259259259,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",397.41
+durum_wheat,cv-r2-f0,cv,mlp,900,0.9922222222222222,0.9922258766456461,0.9922222222222222,0.9999370370370371,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",19.13
+durum_wheat,cv-r2-f1,cv,lr,900,0.9922222222222222,0.9922166543055212,0.9922222222222222,0.9996944444444443,{'C': np.float64(3.7275937203149416)},12.54
+durum_wheat,cv-r2-f1,cv,rf,900,0.9911111111111112,0.9911072589373352,0.9911111111111112,0.9993166666666666,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",881.73
+durum_wheat,cv-r2-f1,cv,xgb,900,0.9966666666666667,0.9966629072416104,0.9966666666666667,0.9999888888888888,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",123.13
+durum_wheat,cv-r2-f1,cv,lgbm,900,0.9966666666666667,0.9966665833312499,0.9966666666666667,1.0,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",42.53
+durum_wheat,cv-r2-f1,cv,catboost,900,0.9933333333333333,0.9933277313730183,0.9933333333333333,0.9998314814814814,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",398.85
+durum_wheat,cv-r2-f1,cv,mlp,900,0.9977777777777778,0.9977777777777778,0.9977777777777778,0.9999185185185185,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",18.49
+durum_wheat,cv-r2-f2,cv,lr,900,0.99,0.9899849340847457,0.9899999999999999,0.9990851851851853,{'C': np.float64(3.7275937203149416)},15.58
+durum_wheat,cv-r2-f2,cv,rf,900,0.9844444444444445,0.9844290962254499,0.9844444444444443,0.9977398148148149,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",845.74
+durum_wheat,cv-r2-f2,cv,xgb,900,0.9933333333333333,0.9933256786721385,0.9933333333333333,0.9996537037037037,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",122.93
+durum_wheat,cv-r2-f2,cv,lgbm,900,0.9933333333333333,0.9933256786721385,0.9933333333333333,0.9993777777777778,"{'learning_rate': 0.3, 'num_leaves': 31, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",43.16
+durum_wheat,cv-r2-f2,cv,catboost,900,0.9944444444444445,0.9944442469048007,0.9944444444444445,0.9992462962962962,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",401.75
+durum_wheat,cv-r2-f2,cv,mlp,900,0.9911111111111112,0.991103502317408,0.9911111111111112,0.9993759259259258,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",19.2
+durum_wheat,cv-r2-f3,cv,lr,900,0.99,0.9899943794901475,0.9900000000000001,0.9989518518518518,{'C': np.float64(3.7275937203149416)},13.48
+durum_wheat,cv-r2-f3,cv,rf,900,0.99,0.9900018271655693,0.9900000000000001,0.9996814814814815,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",880.45
+durum_wheat,cv-r2-f3,cv,xgb,900,0.9977777777777778,0.9977777530861455,0.9977777777777778,0.9996981481481481,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",128.63
+durum_wheat,cv-r2-f3,cv,lgbm,900,0.9977777777777778,0.9977777530861455,0.9977777777777778,0.9991407407407408,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",41.79
+durum_wheat,cv-r2-f3,cv,catboost,900,0.9944444444444445,0.9944440586151817,0.9944444444444445,0.9988703703703704,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",395.94
+durum_wheat,cv-r2-f3,cv,mlp,900,0.9944444444444445,0.9944440586151817,0.9944444444444445,0.9985740740740741,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",19.08
+durum_wheat,cv-r2-f4,cv,lr,900,0.9933333333333333,0.9933333179011917,0.9933333333333333,0.9995314814814815,{'C': np.float64(3.7275937203149416)},11.96
+durum_wheat,cv-r2-f4,cv,rf,900,0.99,0.9899876357394203,0.9900000000000001,0.9997314814814815,"{'max_features': 'log2', 'min_samples_leaf': 5, 'max_depth': 16}",412.15
+durum_wheat,cv-r2-f4,cv,xgb,900,0.9966666666666667,0.9966666481171291,0.9966666666666666,0.9999962962962963,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",122.24
+durum_wheat,cv-r2-f4,cv,lgbm,900,0.9977777777777778,0.9977777530861455,0.9977777777777778,0.9999925925925925,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",41.2
+durum_wheat,cv-r2-f4,cv,catboost,900,0.9955555555555555,0.9955555061722908,0.9955555555555556,0.9999277777777777,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",430.86
+durum_wheat,cv-r2-f4,cv,mlp,900,0.9977777777777778,0.9977777530861455,0.9977777777777778,0.9999703703703705,"{'hidden_layer_sizes': (128,), 'alpha': 0.01, 'learning_rate_init': 0.003}",22.84
+durum_wheat,cv-r2-f5,cv,lr,900,0.99,0.9899925771398749,0.9900000000000001,0.9997907407407407,{'C': np.float64(3.7275937203149416)},14.2
+durum_wheat,cv-r2-f5,cv,rf,900,0.9955555555555555,0.995553697525703,0.9955555555555554,0.9987787037037036,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",866.82
+durum_wheat,cv-r2-f5,cv,xgb,900,0.9955555555555555,0.9955536449010669,0.9955555555555554,0.999987037037037,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",123.76
+durum_wheat,cv-r2-f5,cv,lgbm,900,0.9966666666666667,0.9966666419750343,0.9966666666666666,0.9999962962962963,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",41.23
+durum_wheat,cv-r2-f5,cv,catboost,900,0.9955555555555555,0.995553682124323,0.9955555555555554,0.9998962962962962,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",398.42
+durum_wheat,cv-r2-f5,cv,mlp,900,0.9988888888888889,0.9988888858024606,0.9988888888888888,0.9998314814814814,"{'hidden_layer_sizes': (128, 64), 'alpha': 1e-05, 'learning_rate_init': 0.01}",25.1
+durum_wheat,cv-r2-f6,cv,lr,900,0.9877777777777778,0.9877777438270662,0.9877777777777778,0.9990203703703703,{'C': np.float64(3.7275937203149416)},6.08
+durum_wheat,cv-r2-f6,cv,rf,900,0.9922222222222222,0.9922166543055212,0.9922222222222222,0.9997333333333333,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",846.15
+durum_wheat,cv-r2-f6,cv,xgb,900,0.9966666666666667,0.9966648086368141,0.9966666666666666,0.9999481481481481,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",109.41
+durum_wheat,cv-r2-f6,cv,lgbm,900,0.9977777777777778,0.9977777777777778,0.9977777777777778,0.9999833333333333,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",41.95
+durum_wheat,cv-r2-f6,cv,catboost,900,0.9966666666666667,0.9966629072416104,0.9966666666666667,0.9999333333333333,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",428.81
+durum_wheat,cv-r2-f6,cv,mlp,900,0.9977777777777778,0.9977777530861455,0.9977777777777778,0.9999944444444444,"{'hidden_layer_sizes': (128,), 'alpha': 0.01, 'learning_rate_init': 0.003}",21.01
+durum_wheat,cv-r2-f7,cv,lr,900,0.9855555555555555,0.9855804063098733,0.9855555555555555,0.9993888888888889,{'C': np.float64(3.7275937203149416)},6.94
+durum_wheat,cv-r2-f7,cv,rf,900,0.9822222222222222,0.9822194706216377,0.9822222222222222,0.9980944444444445,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",858.69
+durum_wheat,cv-r2-f7,cv,xgb,900,0.9944444444444445,0.9944440586151817,0.9944444444444445,0.9997518518518519,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",117.36
+durum_wheat,cv-r2-f7,cv,lgbm,900,0.9944444444444445,0.9944443055520833,0.9944444444444445,0.9998888888888887,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",42.56
+durum_wheat,cv-r2-f7,cv,catboost,900,0.9944444444444445,0.9944440586151817,0.9944444444444445,0.9997944444444444,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",382.08
+durum_wheat,cv-r2-f7,cv,mlp,900,0.9955555555555555,0.995553697525703,0.9955555555555554,0.9998796296296296,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",15.81
+durum_wheat,cv-r2-f8,cv,lr,900,0.9811111111111112,0.981110638877083,0.9811111111111112,0.9992166666666668,{'C': np.float64(3.7275937203149416)},6.5
+durum_wheat,cv-r2-f8,cv,rf,900,0.9866666666666667,0.9866638281502397,0.9866666666666667,0.9995462962962963,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",849.15
+durum_wheat,cv-r2-f8,cv,xgb,900,0.9966666666666667,0.9966665833312499,0.9966666666666667,0.9999888888888888,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",123.18
+durum_wheat,cv-r2-f8,cv,lgbm,900,0.9988888888888889,0.9988888858024606,0.9988888888888888,0.9999925925925925,"{'learning_rate': 0.3, 'num_leaves': 7, 'min_child_samples': 50, 'subsample': 0.7, 'colsample_bytree': 0.5}",42.04
+durum_wheat,cv-r2-f8,cv,catboost,900,0.9944444444444445,0.9944443055520833,0.9944444444444445,0.9997703703703703,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",383.33
+durum_wheat,cv-r2-f8,cv,mlp,900,0.9977777777777778,0.9977777530861455,0.9977777777777778,0.9999944444444444,"{'hidden_layer_sizes': (128, 64), 'alpha': 1e-05, 'learning_rate_init': 0.01}",17.25
+durum_wheat,cv-r2-f9,cv,lr,900,0.9855555555555555,0.9855552499923608,0.9855555555555555,0.997487037037037,{'C': np.float64(19.306977288832496)},7.85
+durum_wheat,cv-r2-f9,cv,rf,900,0.9722222222222222,0.972185799770176,0.9722222222222223,0.9985444444444443,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",845.28
+durum_wheat,cv-r2-f9,cv,xgb,900,0.9933333333333333,0.9933313732334375,0.9933333333333333,0.9999592592592593,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",117.76
+durum_wheat,cv-r2-f9,cv,lgbm,900,0.9922222222222222,0.9922221481473251,0.9922222222222222,0.9999388888888889,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",40.43
+durum_wheat,cv-r2-f9,cv,catboost,900,0.99,0.9899918193412138,0.9899999999999999,0.9997166666666667,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",377.97
+durum_wheat,cv-r2-f9,cv,mlp,900,0.9955555555555555,0.9955518209153454,0.9955555555555554,0.9993018518518518,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",16.86
+durum_wheat,cv-r3-f0,cv,lr,900,0.9888888888888889,0.9888999383943772,0.9888888888888889,0.9997388888888888,{'C': np.float64(3.7275937203149416)},6.1
+durum_wheat,cv-r3-f0,cv,rf,900,0.9911111111111112,0.9911110123445815,0.9911111111111112,0.999738888888889,"{'max_features': 'log2', 'min_samples_leaf': 5, 'max_depth': 16}",385.27
+durum_wheat,cv-r3-f0,cv,xgb,900,0.9977777777777778,0.9977777530861452,0.9977777777777778,0.9999722222222222,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",117.92
+durum_wheat,cv-r3-f0,cv,lgbm,900,0.9977777777777778,0.9977777530861452,0.9977777777777778,0.9999796296296296,"{'learning_rate': 0.3, 'num_leaves': 31, 'min_child_samples': 50, 'subsample': 1.0, 'colsample_bytree': 0.5}",42.12
+durum_wheat,cv-r3-f0,cv,catboost,900,0.9966666666666667,0.9966666574073817,0.9966666666666666,0.9999518518518519,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",428.41
+durum_wheat,cv-r3-f0,cv,mlp,900,0.9988888888888889,0.9988888858024606,0.9988888888888888,0.9999944444444444,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",18.5
+durum_wheat,cv-r3-f1,cv,lr,900,0.9955555555555555,0.995553682124323,0.9955555555555554,0.9989907407407408,{'C': np.float64(19.306977288832496)},7.4
+durum_wheat,cv-r3-f1,cv,rf,900,0.9877777777777778,0.987762888723455,0.9877777777777778,0.9984018518518519,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",835.23
+durum_wheat,cv-r3-f1,cv,xgb,900,0.9955555555555555,0.995553697525703,0.9955555555555554,0.9994870370370371,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",100.15
+durum_wheat,cv-r3-f1,cv,lgbm,900,0.9966666666666667,0.9966666481171291,0.9966666666666666,0.9996944444444443,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",37.59
+durum_wheat,cv-r3-f1,cv,catboost,900,0.9966666666666667,0.9966648086368141,0.9966666666666666,0.9995333333333333,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",370.01
+durum_wheat,cv-r3-f1,cv,mlp,900,0.9944444444444445,0.9944444290123028,0.9944444444444445,0.9993611111111113,"{'hidden_layer_sizes': (128, 64), 'alpha': 1e-05, 'learning_rate_init': 0.01}",20.15
+durum_wheat,cv-r3-f2,cv,lr,900,0.9844444444444445,0.9844257029066655,0.9844444444444446,0.9980685185185186,{'C': np.float64(3.7275937203149416)},5.44
+durum_wheat,cv-r3-f2,cv,rf,900,0.9933333333333333,0.9933295925510283,0.9933333333333333,0.9996351851851853,"{'max_features': 'log2', 'min_samples_leaf': 5, 'max_depth': None}",414.81
+durum_wheat,cv-r3-f2,cv,xgb,900,0.9944444444444445,0.9944406043984629,0.9944444444444445,0.9999351851851852,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",122.34
+durum_wheat,cv-r3-f2,cv,lgbm,900,0.9955555555555555,0.9955498575717007,0.9955555555555556,0.9999833333333333,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",42.27
+durum_wheat,cv-r3-f2,cv,catboost,900,0.9944444444444445,0.9944443611090277,0.9944444444444445,0.9998611111111111,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",379.16
+durum_wheat,cv-r3-f2,cv,mlp,900,0.9966666666666667,0.9966665833312499,0.9966666666666667,0.9997037037037036,"{'hidden_layer_sizes': (64,), 'alpha': 0.01, 'learning_rate_init': 0.01}",15.45
+durum_wheat,cv-r3-f3,cv,lr,900,0.9888888888888889,0.9888658969720625,0.9888888888888889,0.9997407407407407,{'C': np.float64(3.7275937203149416)},6.92
+durum_wheat,cv-r3-f3,cv,rf,900,0.9855555555555555,0.9855425339759695,0.9855555555555555,0.9979361111111111,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",830.08
+durum_wheat,cv-r3-f3,cv,xgb,900,0.9955555555555555,0.9955554875295395,0.9955555555555556,0.9999092592592592,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",104.54
+durum_wheat,cv-r3-f3,cv,lgbm,900,0.9966666666666667,0.9966666481788584,0.9966666666666666,0.9998999999999999,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",37.3
+durum_wheat,cv-r3-f3,cv,catboost,900,0.9955555555555555,0.9955555308639231,0.9955555555555554,0.9996777777777778,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",367.55
+durum_wheat,cv-r3-f3,cv,mlp,900,0.9922222222222222,0.9922184256359485,0.9922222222222222,0.99955,"{'hidden_layer_sizes': (128,), 'alpha': 1e-05, 'learning_rate_init': 0.003}",12.96
+durum_wheat,cv-r3-f4,cv,lr,900,0.9911111111111112,0.9911107160318237,0.991111111111111,0.9989703703703703,{'C': np.float64(19.306977288832496)},7.58
+durum_wheat,cv-r3-f4,cv,rf,900,0.9855555555555555,0.9855476686653747,0.9855555555555555,0.9989351851851852,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",866.05
+durum_wheat,cv-r3-f4,cv,xgb,900,0.9933333333333333,0.9933276879764921,0.9933333333333333,0.9998,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",103.65
+durum_wheat,cv-r3-f4,cv,lgbm,900,0.9955555555555555,0.9955555555555554,0.9955555555555554,0.9998796296296296,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",36.91
+durum_wheat,cv-r3-f4,cv,catboost,900,0.9922222222222222,0.9922146164537299,0.9922222222222222,0.9996333333333333,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",368.25
+durum_wheat,cv-r3-f4,cv,mlp,900,0.9911111111111112,0.9911055431944101,0.9911111111111112,0.9990722222222223,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",13.05
+durum_wheat,cv-r3-f5,cv,lr,900,0.9822222222222222,0.9822220493807956,0.9822222222222221,0.9980611111111112,{'C': np.float64(3.7275937203149416)},6.47
+durum_wheat,cv-r3-f5,cv,rf,900,0.9866666666666667,0.9866665185168725,0.9866666666666667,0.9994925925925925,"{'max_features': 'log2', 'min_samples_leaf': 5, 'max_depth': None}",418.62
+durum_wheat,cv-r3-f5,cv,xgb,900,0.9955555555555555,0.9955518209153454,0.9955555555555556,0.9997092592592592,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",117.42
+durum_wheat,cv-r3-f5,cv,lgbm,900,0.9955555555555555,0.9955518209153454,0.9955555555555556,0.9991796296296297,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",40.8
+durum_wheat,cv-r3-f5,cv,catboost,900,0.9933333333333333,0.9933333333333333,0.9933333333333333,0.9991925925925926,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",381.45
+durum_wheat,cv-r3-f5,cv,mlp,900,0.9933333333333333,0.9933388054769252,0.9933333333333333,0.9985925925925926,"{'hidden_layer_sizes': (128,), 'alpha': 0.01, 'learning_rate_init': 0.003}",15.5
+durum_wheat,cv-r3-f6,cv,lr,900,0.9877777777777778,0.9877829329636508,0.9877777777777778,0.9993018518518518,{'C': np.float64(3.7275937203149416)},6.6
+durum_wheat,cv-r3-f6,cv,rf,900,0.9822222222222222,0.9822020510170345,0.9822222222222221,0.9992462962962962,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",847.61
+durum_wheat,cv-r3-f6,cv,xgb,900,0.9955555555555555,0.9955498575717007,0.9955555555555556,0.9998870370370371,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",103.28
+durum_wheat,cv-r3-f6,cv,lgbm,900,0.9933333333333333,0.9933326665999934,0.9933333333333333,0.9999333333333332,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",37.61
+durum_wheat,cv-r3-f6,cv,catboost,900,0.99,0.9899882314277303,0.9899999999999999,0.99905,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",365.71
+durum_wheat,cv-r3-f6,cv,mlp,900,0.9944444444444445,0.9944443055520833,0.9944444444444445,0.9997629629629631,"{'hidden_layer_sizes': (128,), 'alpha': 1e-05, 'learning_rate_init': 0.01}",21.94
+durum_wheat,cv-r3-f7,cv,lr,900,0.9888888888888889,0.9888869132290186,0.9888888888888889,0.9997259259259259,{'C': np.float64(100.0)},7.31
+durum_wheat,cv-r3-f7,cv,rf,900,0.9911111111111112,0.991103641830691,0.9911111111111112,0.9990203703703705,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",850.27
+durum_wheat,cv-r3-f7,cv,xgb,900,0.9922222222222222,0.9922125419241316,0.9922222222222222,0.9999314814814815,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",104.51
+durum_wheat,cv-r3-f7,cv,lgbm,900,0.9955555555555555,0.9955498575717007,0.9955555555555556,0.9999870370370371,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",36.32
+durum_wheat,cv-r3-f7,cv,catboost,900,0.9944444444444445,0.9944387929455084,0.9944444444444445,0.9996907407407406,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",371.77
+durum_wheat,cv-r3-f7,cv,mlp,900,0.9966666666666667,0.9966665833312499,0.9966666666666667,0.9999925925925925,"{'hidden_layer_sizes': (128,), 'alpha': 1e-05, 'learning_rate_init': 0.003}",16.42
+durum_wheat,cv-r3-f8,cv,lr,900,0.9922222222222222,0.9922240617335047,0.9922222222222222,0.9993185185185185,{'C': np.float64(19.306977288832496)},7.94
+durum_wheat,cv-r3-f8,cv,rf,900,0.99,0.9900118397760909,0.9900000000000001,0.9995685185185185,"{'max_features': 'log2', 'min_samples_leaf': 5, 'max_depth': None}",384.43
+durum_wheat,cv-r3-f8,cv,xgb,900,0.9988888888888889,0.9988888858024606,0.9988888888888888,0.9999944444444444,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",103.87
+durum_wheat,cv-r3-f8,cv,lgbm,900,0.9988888888888889,0.9988888858024606,0.9988888888888888,0.9999962962962963,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",35.72
+durum_wheat,cv-r3-f8,cv,catboost,900,0.9966666666666667,0.9966666574073817,0.9966666666666666,0.999987037037037,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",370.4
+durum_wheat,cv-r3-f8,cv,mlp,900,0.9944444444444445,0.9944517657285746,0.9944444444444445,0.9999777777777777,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",17.18
+durum_wheat,cv-r3-f9,cv,lr,900,0.9911111111111112,0.9911055431944101,0.9911111111111112,0.9996666666666667,{'C': np.float64(100.0)},6.4
+durum_wheat,cv-r3-f9,cv,rf,900,0.99,0.9899961792159365,0.9900000000000001,0.999212962962963,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",757.31
+durum_wheat,cv-r3-f9,cv,xgb,900,0.9955555555555555,0.995553697525703,0.9955555555555554,0.9999796296296296,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",101.49
+durum_wheat,cv-r3-f9,cv,lgbm,900,0.9966666666666667,0.9966666574073817,0.9966666666666666,0.9999277777777777,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",36.3
+durum_wheat,cv-r3-f9,cv,catboost,900,0.9977777777777778,0.9977759104576727,0.9977777777777778,0.9999981481481481,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",372.47
+durum_wheat,cv-r3-f9,cv,mlp,900,0.9955555555555555,0.9955574012396947,0.9955555555555556,0.9999888888888889,"{'hidden_layer_sizes': (128,), 'alpha': 1e-05, 'learning_rate_init': 0.01}",15.93
+durum_wheat,cv-r4-f0,cv,lr,900,0.99,0.9899997499937498,0.9899999999999999,0.9989092592592593,{'C': np.float64(3.7275937203149416)},5.99
+durum_wheat,cv-r4-f0,cv,rf,900,0.9866666666666667,0.9866480615216712,0.9866666666666667,0.9991796296296296,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",778.14
+durum_wheat,cv-r4-f0,cv,xgb,900,0.9911111111111112,0.9911017624110721,0.9911111111111112,0.9998296296296295,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",103.38
+durum_wheat,cv-r4-f0,cv,lgbm,900,0.9922222222222222,0.992214783960717,0.9922222222222222,0.9998444444444444,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",36.6
+durum_wheat,cv-r4-f0,cv,catboost,900,0.9933333333333333,0.9933258764603558,0.9933333333333333,0.9996277777777779,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",370.15
+durum_wheat,cv-r4-f0,cv,mlp,900,0.9911111111111112,0.991101762411072,0.9911111111111112,0.9994611111111111,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",17.69
+durum_wheat,cv-r4-f1,cv,lr,900,0.9844444444444445,0.9844480677874298,0.9844444444444443,0.9995870370370371,{'C': np.float64(19.306977288832496)},6.54
+durum_wheat,cv-r4-f1,cv,rf,900,0.9888888888888889,0.9888699295522908,0.9888888888888889,0.9996981481481483,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",769.32
+durum_wheat,cv-r4-f1,cv,xgb,900,0.9988888888888889,0.9988888858024606,0.9988888888888888,1.0,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",107.57
+durum_wheat,cv-r4-f1,cv,lgbm,900,0.9966666666666667,0.9966665833312499,0.9966666666666667,0.9999888888888888,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",36.82
+durum_wheat,cv-r4-f1,cv,catboost,900,0.9966666666666667,0.9966648086368141,0.9966666666666666,0.9999796296296296,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",372.86
+durum_wheat,cv-r4-f1,cv,mlp,900,0.9966666666666667,0.9966629072416104,0.9966666666666667,0.9995518518518519,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",19.44
+durum_wheat,cv-r4-f2,cv,lr,900,0.9888888888888889,0.9888792453213394,0.9888888888888889,0.9979425925925925,{'C': np.float64(19.306977288832496)},6.35
+durum_wheat,cv-r4-f2,cv,rf,900,0.9811111111111112,0.9810846767300646,0.9811111111111112,0.9982907407407406,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': 8}",491.48
+durum_wheat,cv-r4-f2,cv,xgb,900,0.9955555555555555,0.9955573489237102,0.9955555555555554,0.9994314814814814,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",97.37
+durum_wheat,cv-r4-f2,cv,lgbm,900,0.9955555555555555,0.995553682124323,0.9955555555555554,0.9994888888888888,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",35.54
+durum_wheat,cv-r4-f2,cv,catboost,900,0.9944444444444445,0.9944425217219264,0.9944444444444445,0.9993592592592592,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",370.36
+durum_wheat,cv-r4-f2,cv,mlp,900,0.9966666666666667,0.9966666481788584,0.9966666666666666,0.9990555555555556,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",14.74
+durum_wheat,cv-r4-f3,cv,lr,900,0.9855555555555555,0.985559173003363,0.9855555555555555,0.9992814814814815,{'C': np.float64(3.7275937203149416)},5.16
+durum_wheat,cv-r4-f3,cv,rf,900,0.9811111111111112,0.981084756574046,0.9811111111111112,0.999187037037037,"{'max_features': 'log2', 'min_samples_leaf': 5, 'max_depth': 16}",362.57
+durum_wheat,cv-r4-f3,cv,xgb,900,0.9933333333333333,0.9933326665999934,0.9933333333333333,0.9997148148148148,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",100.0
+durum_wheat,cv-r4-f3,cv,lgbm,900,0.9933333333333333,0.9933330370238677,0.9933333333333333,0.9998555555555555,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",37.25
+durum_wheat,cv-r4-f3,cv,catboost,900,0.9911111111111112,0.9911015547161055,0.991111111111111,0.9994574074074074,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",374.92
+durum_wheat,cv-r4-f3,cv,mlp,900,0.9955555555555555,0.9955555555555554,0.9955555555555554,0.9996814814814815,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",17.18
+durum_wheat,cv-r4-f4,cv,lr,900,0.99,0.9899999445365754,0.9899999999999999,0.9984796296296296,{'C': np.float64(19.306977288832496)},6.2
+durum_wheat,cv-r4-f4,cv,rf,900,0.9877777777777778,0.9877805019317325,0.9877777777777778,0.999587037037037,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",766.09
+durum_wheat,cv-r4-f4,cv,xgb,900,0.9977777777777778,0.9977777530861455,0.9977777777777778,0.9999833333333333,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",103.32
+durum_wheat,cv-r4-f4,cv,lgbm,900,0.9966666666666667,0.9966629072416104,0.9966666666666667,0.9999944444444444,"{'learning_rate': 0.3, 'num_leaves': 7, 'min_child_samples': 50, 'subsample': 0.7, 'colsample_bytree': 0.5}",35.37
+durum_wheat,cv-r4-f4,cv,catboost,900,0.9933333333333333,0.9933180714021619,0.9933333333333333,0.9999814814814815,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",370.84
+durum_wheat,cv-r4-f4,cv,mlp,900,0.9966666666666667,0.9966666419750343,0.9966666666666667,0.9994740740740741,"{'hidden_layer_sizes': (128,), 'alpha': 1e-05, 'learning_rate_init': 0.01}",22.18
+durum_wheat,cv-r4-f5,cv,lr,900,0.9888888888888889,0.9889032368663727,0.9888888888888889,0.9998296296296295,{'C': np.float64(19.306977288832496)},5.72
+durum_wheat,cv-r4-f5,cv,rf,900,0.9822222222222222,0.9822305561342994,0.9822222222222222,0.9987703703703703,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",780.18
+durum_wheat,cv-r4-f5,cv,xgb,900,0.9944444444444445,0.9944442743765652,0.9944444444444445,0.9999851851851851,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",102.83
+durum_wheat,cv-r4-f5,cv,lgbm,900,0.9977777777777778,0.9977777530861455,0.9977777777777778,0.9999925925925925,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",37.39
+durum_wheat,cv-r4-f5,cv,catboost,900,0.9933333333333333,0.9933313732334375,0.9933333333333333,0.9996333333333333,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",371.8
+durum_wheat,cv-r4-f5,cv,mlp,900,0.9977777777777778,0.9977777530861455,0.9977777777777778,0.9999111111111111,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",13.31
+durum_wheat,cv-r4-f6,cv,lr,900,0.9866666666666667,0.9866869166906093,0.9866666666666667,0.9992666666666666,{'C': np.float64(3.7275937203149416)},4.68
+durum_wheat,cv-r4-f6,cv,rf,900,0.9911111111111112,0.9911107160318237,0.991111111111111,0.9998518518518518,"{'max_features': 'log2', 'min_samples_leaf': 5, 'max_depth': None}",364.61
+durum_wheat,cv-r4-f6,cv,xgb,900,0.9966666666666667,0.9966666574073817,0.9966666666666666,0.9999888888888888,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",99.59
+durum_wheat,cv-r4-f6,cv,lgbm,900,0.9966666666666667,0.9966665833312499,0.9966666666666667,0.9999888888888888,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",35.9
+durum_wheat,cv-r4-f6,cv,catboost,900,0.9966666666666667,0.9966665833312499,0.9966666666666667,0.9999185185185185,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",369.82
+durum_wheat,cv-r4-f6,cv,mlp,900,0.9966666666666667,0.9966666574073817,0.9966666666666666,0.9999685185185186,"{'hidden_layer_sizes': (128, 64), 'alpha': 1e-05, 'learning_rate_init': 0.01}",21.71
+durum_wheat,cv-r4-f7,cv,lr,900,0.9855555555555555,0.9855331226187364,0.9855555555555556,0.9991666666666666,{'C': np.float64(19.306977288832496)},6.79
+durum_wheat,cv-r4-f7,cv,rf,900,0.9844444444444445,0.9844240215789698,0.9844444444444443,0.998237037037037,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",764.52
+durum_wheat,cv-r4-f7,cv,xgb,900,0.9933333333333333,0.993325706143903,0.9933333333333333,0.9999722222222222,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",100.93
+durum_wheat,cv-r4-f7,cv,lgbm,900,0.9944444444444445,0.9944387929455084,0.9944444444444445,0.9999685185185184,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",37.42
+durum_wheat,cv-r4-f7,cv,catboost,900,0.9933333333333333,0.9933276665249965,0.9933333333333333,0.9997592592592593,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",371.9
+durum_wheat,cv-r4-f7,cv,mlp,900,0.9944444444444445,0.9944444290123028,0.9944444444444445,0.9997962962962963,"{'hidden_layer_sizes': (128,), 'alpha': 1e-05, 'learning_rate_init': 0.003}",14.01
+durum_wheat,cv-r4-f8,cv,lr,900,0.9888888888888889,0.988888765430727,0.9888888888888889,0.9996592592592592,{'C': np.float64(3.7275937203149416)},4.94
+durum_wheat,cv-r4-f8,cv,rf,900,0.9888888888888889,0.9888850740316868,0.9888888888888889,0.9995351851851852,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",752.75
+durum_wheat,cv-r4-f8,cv,xgb,900,0.9944444444444445,0.9944407314711676,0.9944444444444445,0.9999814814814815,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",99.87
+durum_wheat,cv-r4-f8,cv,lgbm,900,0.9966666666666667,0.9966629072416104,0.9966666666666667,0.9999944444444444,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",37.26
+durum_wheat,cv-r4-f8,cv,catboost,900,0.9977777777777778,0.9977777530861455,0.9977777777777778,0.9998962962962964,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",368.89
+durum_wheat,cv-r4-f8,cv,mlp,900,0.9988888888888889,0.9988888858024606,0.9988888888888888,0.9999740740740742,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",15.16
+durum_wheat,cv-r4-f9,cv,lr,900,0.9866666666666667,0.9866658178422885,0.9866666666666667,0.9984851851851851,{'C': np.float64(19.306977288832496)},6.13
+durum_wheat,cv-r4-f9,cv,rf,900,0.9766666666666667,0.9766327170046402,0.9766666666666667,0.9966814814814815,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': 8}",504.08
+durum_wheat,cv-r4-f9,cv,xgb,900,0.9933333333333333,0.9933235445260857,0.9933333333333333,0.9996574074074074,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",97.39
+durum_wheat,cv-r4-f9,cv,lgbm,900,0.9955555555555555,0.9955553580159119,0.9955555555555556,0.9991666666666666,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",34.96
+durum_wheat,cv-r4-f9,cv,catboost,900,0.9944444444444445,0.9944440586151817,0.9944444444444445,0.9993055555555556,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",377.89
+durum_wheat,cv-r4-f9,cv,mlp,900,0.9933333333333333,0.9933329913381067,0.9933333333333333,0.9988685185185185,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",18.45
+durum_wheat,cv-r5-f0,cv,lr,900,0.9911111111111112,0.9910998608298541,0.991111111111111,0.9991407407407408,{'C': np.float64(19.306977288832496)},6.15
+durum_wheat,cv-r5-f0,cv,rf,900,0.9877777777777778,0.9877590496651827,0.9877777777777778,0.9991351851851852,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",759.26
+durum_wheat,cv-r5-f0,cv,xgb,900,0.9955555555555555,0.995553682124323,0.9955555555555554,0.9996462962962962,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",107.99
+durum_wheat,cv-r5-f0,cv,lgbm,900,0.9977777777777778,0.9977777777777778,0.9977777777777778,0.9993314814814814,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",36.21
+durum_wheat,cv-r5-f0,cv,catboost,900,0.9944444444444445,0.9944442743765652,0.9944444444444445,0.9993574074074075,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",368.48
+durum_wheat,cv-r5-f0,cv,mlp,900,0.9944444444444445,0.9944387929455084,0.9944444444444445,0.99975,"{'hidden_layer_sizes': (64,), 'alpha': 0.01, 'learning_rate_init': 0.01}",15.1
+durum_wheat,cv-r5-f1,cv,lr,900,0.9888888888888889,0.9888700602763346,0.9888888888888889,0.9993666666666666,{'C': np.float64(3.7275937203149416)},6.14
+durum_wheat,cv-r5-f1,cv,rf,900,0.9877777777777778,0.9877715798113808,0.9877777777777778,0.999062962962963,"{'max_features': 'log2', 'min_samples_leaf': 5, 'max_depth': 16}",350.56
+durum_wheat,cv-r5-f1,cv,xgb,900,0.9955555555555555,0.9955518147732505,0.9955555555555554,0.9999518518518519,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",106.37
+durum_wheat,cv-r5-f1,cv,lgbm,900,0.9966666666666667,0.9966648086368141,0.9966666666666666,0.9999851851851851,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",35.75
+durum_wheat,cv-r5-f1,cv,catboost,900,0.9933333333333333,0.9933331846863922,0.9933333333333333,0.9997777777777778,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",369.2
+durum_wheat,cv-r5-f1,cv,mlp,900,0.9988888888888889,0.9988888858024606,0.9988888888888888,0.9999907407407407,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",17.1
+durum_wheat,cv-r5-f2,cv,lr,900,0.9888888888888889,0.9888883950397794,0.9888888888888889,0.9992907407407406,{'C': np.float64(3.7275937203149416)},4.53
+durum_wheat,cv-r5-f2,cv,rf,900,0.9822222222222222,0.9822348865421953,0.9822222222222221,0.998948148148148,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': 8}",495.44
+durum_wheat,cv-r5-f2,cv,xgb,900,0.9966666666666667,0.9966665833312499,0.9966666666666667,0.9999925925925925,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",101.49
+durum_wheat,cv-r5-f2,cv,lgbm,900,0.9955555555555555,0.9955553580159119,0.9955555555555556,1.0,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",34.39
+durum_wheat,cv-r5-f2,cv,catboost,900,0.9955555555555555,0.9955553580159119,0.9955555555555556,0.9995018518518518,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",370.21
+durum_wheat,cv-r5-f2,cv,mlp,900,0.9944444444444445,0.9944440586151817,0.9944444444444445,0.999924074074074,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",14.62
+durum_wheat,cv-r5-f3,cv,lr,900,0.9877777777777778,0.9877922729923881,0.9877777777777776,0.9992777777777778,{'C': np.float64(3.7275937203149416)},5.12
+durum_wheat,cv-r5-f3,cv,rf,900,0.99,0.9900018271655693,0.9900000000000001,0.9996222222222221,"{'max_features': 'log2', 'min_samples_leaf': 5, 'max_depth': None}",357.82
+durum_wheat,cv-r5-f3,cv,xgb,900,0.9955555555555555,0.9955555061722908,0.9955555555555554,0.9999444444444444,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",97.1
+durum_wheat,cv-r5-f3,cv,lgbm,900,0.9955555555555555,0.9955518209153454,0.9955555555555554,0.9999351851851852,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",34.54
+durum_wheat,cv-r5-f3,cv,catboost,900,0.9933333333333333,0.9933330370238677,0.9933333333333333,0.99985,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",366.75
+durum_wheat,cv-r5-f3,cv,mlp,900,0.99,0.9899942220777742,0.9899999999999999,0.9998037037037037,"{'hidden_layer_sizes': (128,), 'alpha': 0.0001, 'learning_rate_init': 0.003}",16.08
+durum_wheat,cv-r5-f4,cv,lr,900,0.9866666666666667,0.9866738461887851,0.9866666666666667,0.9989037037037036,{'C': np.float64(3.7275937203149416)},5.47
+durum_wheat,cv-r5-f4,cv,rf,900,0.9855555555555555,0.9855351634651658,0.9855555555555556,0.9997351851851852,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",765.03
+durum_wheat,cv-r5-f4,cv,xgb,900,0.9955555555555555,0.9955553580159119,0.9955555555555556,0.9999425925925925,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",107.75
+durum_wheat,cv-r5-f4,cv,lgbm,900,0.9944444444444445,0.9944443055520833,0.9944444444444445,0.9999703703703705,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",38.14
+durum_wheat,cv-r5-f4,cv,catboost,900,0.9966666666666667,0.9966665833312499,0.9966666666666667,0.9998999999999999,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",368.02
+durum_wheat,cv-r5-f4,cv,mlp,900,0.9933333333333333,0.9933329913381067,0.9933333333333333,0.9994870370370371,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",17.12
+durum_wheat,cv-r5-f5,cv,lr,900,0.9822222222222222,0.9821990676422462,0.9822222222222222,0.9983,{'C': np.float64(3.7275937203149416)},5.42
+durum_wheat,cv-r5-f5,cv,rf,900,0.9822222222222222,0.98218334228268,0.9822222222222222,0.9979814814814815,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",741.01
+durum_wheat,cv-r5-f5,cv,xgb,900,0.9911111111111112,0.9911010361480789,0.991111111111111,0.9995296296296297,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",106.07
+durum_wheat,cv-r5-f5,cv,lgbm,900,0.9922222222222222,0.9922127646579515,0.9922222222222222,0.999574074074074,"{'learning_rate': 0.1, 'num_leaves': 31, 'min_child_samples': 50, 'subsample': 1.0, 'colsample_bytree': 0.5}",41.11
+durum_wheat,cv-r5-f5,cv,catboost,900,0.9922222222222222,0.9922106516900909,0.9922222222222222,0.9993666666666666,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",365.79
+durum_wheat,cv-r5-f5,cv,mlp,900,0.9933333333333333,0.9933276879764921,0.9933333333333333,0.9988907407407407,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",16.92
+durum_wheat,cv-r5-f6,cv,lr,900,0.9911111111111112,0.9911073209455413,0.991111111111111,0.9984703703703705,{'C': np.float64(3.7275937203149416)},5.53
+durum_wheat,cv-r5-f6,cv,rf,900,0.9877777777777778,0.9877549909238251,0.9877777777777778,0.9987314814814815,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",756.58
+durum_wheat,cv-r5-f6,cv,xgb,900,0.9933333333333333,0.9933180714021619,0.9933333333333333,0.9997277777777778,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",103.5
+durum_wheat,cv-r5-f6,cv,lgbm,900,0.9933333333333333,0.9933235445260857,0.9933333333333333,0.999912962962963,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",37.8
+durum_wheat,cv-r5-f6,cv,catboost,900,0.9933333333333333,0.993325706143903,0.9933333333333333,0.9996666666666666,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",369.67
+durum_wheat,cv-r5-f6,cv,mlp,900,0.9955555555555555,0.9955498575717007,0.9955555555555556,0.9997722222222222,"{'hidden_layer_sizes': (128,), 'alpha': 0.01, 'learning_rate_init': 0.003}",12.84
+durum_wheat,cv-r5-f7,cv,lr,900,0.9944444444444445,0.9944444290123028,0.9944444444444445,0.9999277777777777,{'C': np.float64(19.306977288832496)},6.4
+durum_wheat,cv-r5-f7,cv,rf,900,0.9844444444444445,0.9844363947039622,0.9844444444444446,0.9989962962962964,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",786.57
+durum_wheat,cv-r5-f7,cv,xgb,900,0.9988888888888889,0.9988888858024606,0.9988888888888888,0.9999722222222222,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",104.74
+durum_wheat,cv-r5-f7,cv,lgbm,900,0.9977777777777778,0.9977796142333938,0.9977777777777778,0.999987037037037,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",35.7
+durum_wheat,cv-r5-f7,cv,catboost,900,0.9966666666666667,0.9966648086368141,0.9966666666666666,0.9999462962962963,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",367.73
+durum_wheat,cv-r5-f7,cv,mlp,900,0.9966666666666667,0.9966703149782455,0.9966666666666666,0.9998,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",15.57
+durum_wheat,cv-r5-f8,cv,lr,900,0.9811111111111112,0.9811097992916175,0.9811111111111112,0.9987759259259259,{'C': np.float64(0.7196856730011522)},5.17
+durum_wheat,cv-r5-f8,cv,rf,900,0.9866666666666667,0.9866666666666667,0.9866666666666667,0.9994944444444444,"{'max_features': 'log2', 'min_samples_leaf': 5, 'max_depth': 16}",348.44
+durum_wheat,cv-r5-f8,cv,xgb,900,0.9966666666666667,0.9966666574073817,0.9966666666666666,0.9999018518518518,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",98.63
+durum_wheat,cv-r5-f8,cv,lgbm,900,0.9966666666666667,0.9966666574073817,0.9966666666666666,0.9999481481481481,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",36.07
+durum_wheat,cv-r5-f8,cv,catboost,900,0.9944444444444445,0.9944407314711676,0.9944444444444445,0.9997611111111112,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",377.6
+durum_wheat,cv-r5-f8,cv,mlp,900,0.9944444444444445,0.9944444290123028,0.9944444444444445,0.9998888888888887,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",15.37
+durum_wheat,cv-r5-f9,cv,lr,900,0.99,0.9900110184552946,0.9899999999999999,0.9997796296296295,{'C': np.float64(19.306977288832496)},6.44
+durum_wheat,cv-r5-f9,cv,rf,900,0.9922222222222222,0.9922313553316555,0.9922222222222222,0.9997962962962963,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",778.85
+durum_wheat,cv-r5-f9,cv,xgb,900,0.9988888888888889,0.9988888858024606,0.9988888888888888,0.9999981481481481,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",98.25
+durum_wheat,cv-r5-f9,cv,lgbm,900,0.9977777777777778,0.9977777777777778,0.9977777777777778,0.9999962962962963,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",36.86
+durum_wheat,cv-r5-f9,cv,catboost,900,0.9977777777777778,0.9977777777777778,0.9977777777777778,0.9999777777777777,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",372.03
+durum_wheat,cv-r5-f9,cv,mlp,900,0.9977777777777778,0.9977777777777778,0.9977777777777778,0.9999851851851851,"{'hidden_layer_sizes': (128,), 'alpha': 1e-05, 'learning_rate_init': 0.01}",17.85
+durum_wheat,cv-r6-f0,cv,lr,900,0.9877777777777778,0.9877985516334106,0.9877777777777778,0.9983851851851852,{'C': np.float64(3.7275937203149416)},4.98
+durum_wheat,cv-r6-f0,cv,rf,900,0.9922222222222222,0.9922146164537299,0.9922222222222222,0.9985175925925925,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",756.5
+durum_wheat,cv-r6-f0,cv,xgb,900,0.9977777777777778,0.9977759104576727,0.9977777777777778,0.9999703703703703,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",103.03
+durum_wheat,cv-r6-f0,cv,lgbm,900,0.9988888888888889,0.9988888858024606,0.9988888888888888,0.9999962962962963,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",36.62
+durum_wheat,cv-r6-f0,cv,catboost,900,0.9966666666666667,0.9966648086368141,0.9966666666666666,0.999774074074074,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",369.88
+durum_wheat,cv-r6-f0,cv,mlp,900,0.9977777777777778,0.9977777530861452,0.9977777777777778,1.0,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",17.04
+durum_wheat,cv-r6-f1,cv,lr,900,0.99,0.9899999722221451,0.9900000000000001,0.9996185185185186,{'C': np.float64(3.7275937203149416)},4.92
+durum_wheat,cv-r6-f1,cv,rf,900,0.9922222222222222,0.9922220277729165,0.9922222222222222,0.9997000000000001,"{'max_features': 'log2', 'min_samples_leaf': 5, 'max_depth': None}",367.3
+durum_wheat,cv-r6-f1,cv,xgb,900,0.9988888888888889,0.9988888858024606,0.9988888888888888,0.9999962962962963,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",103.7
+durum_wheat,cv-r6-f1,cv,lgbm,900,0.9977777777777778,0.9977777746913494,0.9977777777777778,0.9999981481481481,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",35.86
+durum_wheat,cv-r6-f1,cv,catboost,900,1.0,1.0,1.0,1.0,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",367.64
+durum_wheat,cv-r6-f1,cv,mlp,900,0.9966666666666667,0.9966666481788584,0.9966666666666666,0.9999907407407407,"{'hidden_layer_sizes': (128, 64), 'alpha': 1e-05, 'learning_rate_init': 0.01}",17.64
+durum_wheat,cv-r6-f2,cv,lr,900,0.9833333333333333,0.983346271640878,0.9833333333333334,0.9992833333333334,{'C': np.float64(0.7196856730011522)},4.47
+durum_wheat,cv-r6-f2,cv,rf,900,0.9933333333333333,0.9933333333333333,0.9933333333333333,0.9998296296296297,"{'max_features': 'log2', 'min_samples_leaf': 5, 'max_depth': None}",379.25
+durum_wheat,cv-r6-f2,cv,xgb,900,0.9977777777777778,0.9977777530861452,0.9977777777777778,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",101.22
+durum_wheat,cv-r6-f2,cv,lgbm,900,0.9977777777777778,0.9977777530861452,0.9977777777777778,0.9999962962962963,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",34.5
+durum_wheat,cv-r6-f2,cv,catboost,900,0.9944444444444445,0.9944443055520833,0.9944444444444445,0.9998814814814816,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",372.34
+durum_wheat,cv-r6-f2,cv,mlp,900,0.9977777777777778,0.9977777530861452,0.9977777777777778,0.9999518518518519,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",13.29
+durum_wheat,cv-r6-f3,cv,lr,900,0.9888888888888889,0.9888775830506873,0.9888888888888889,0.9984907407407407,{'C': np.float64(19.306977288832496)},6.12
+durum_wheat,cv-r6-f3,cv,rf,900,0.9688888888888889,0.9687720111292067,0.9688888888888889,0.9977759259259259,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",780.75
+durum_wheat,cv-r6-f3,cv,xgb,900,0.99,0.9899883409854779,0.9899999999999999,0.999424074074074,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",104.8
+durum_wheat,cv-r6-f3,cv,lgbm,900,0.99,0.9899882314277303,0.9899999999999999,0.9988148148148147,"{'learning_rate': 0.3, 'num_leaves': 7, 'min_child_samples': 50, 'subsample': 0.7, 'colsample_bytree': 0.5}",35.6
+durum_wheat,cv-r6-f3,cv,catboost,900,0.9888888888888889,0.988863931375834,0.9888888888888889,0.9987277777777778,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",371.43
+durum_wheat,cv-r6-f3,cv,mlp,900,0.9922222222222222,0.9922220277729165,0.9922222222222222,0.998624074074074,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",17.72
+durum_wheat,cv-r6-f4,cv,lr,900,0.9844444444444445,0.9844416785206258,0.9844444444444443,0.9978351851851852,{'C': np.float64(3.7275937203149416)},4.89
+durum_wheat,cv-r6-f4,cv,rf,900,0.9866666666666667,0.9866629619338706,0.9866666666666667,0.9987888888888888,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",764.01
+durum_wheat,cv-r6-f4,cv,xgb,900,0.9922222222222222,0.9922211634361343,0.9922222222222222,0.9994333333333333,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",99.85
+durum_wheat,cv-r6-f4,cv,lgbm,900,0.9933333333333333,0.9933326665999934,0.9933333333333333,0.999312962962963,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",35.52
+durum_wheat,cv-r6-f4,cv,catboost,900,0.9888888888888889,0.9888858016115588,0.9888888888888889,0.9991148148148148,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",368.48
+durum_wheat,cv-r6-f4,cv,mlp,900,0.9922222222222222,0.9922216820612543,0.9922222222222222,0.9994277777777777,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",13.02
+durum_wheat,cv-r6-f5,cv,lr,900,0.9833333333333333,0.983312467265831,0.9833333333333334,0.9986685185185186,{'C': np.float64(3.7275937203149416)},5.06
+durum_wheat,cv-r6-f5,cv,rf,900,0.9888888888888889,0.9888814073242789,0.9888888888888889,0.9984425925925926,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",754.28
+durum_wheat,cv-r6-f5,cv,xgb,900,0.9944444444444445,0.9944442469048007,0.9944444444444445,0.9994092592592594,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",97.4
+durum_wheat,cv-r6-f5,cv,lgbm,900,0.9933333333333333,0.9933369628484524,0.9933333333333333,0.99925,"{'learning_rate': 0.03, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 1.0}",41.68
+durum_wheat,cv-r6-f5,cv,catboost,900,0.9911111111111112,0.9910977700024265,0.991111111111111,0.9995851851851851,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",369.09
+durum_wheat,cv-r6-f5,cv,mlp,900,0.99,0.9899827462016516,0.9899999999999999,0.9987092592592592,"{'hidden_layer_sizes': (128,), 'alpha': 1e-05, 'learning_rate_init': 0.01}",18.44
+durum_wheat,cv-r6-f6,cv,lr,900,0.9911111111111112,0.9911200748910952,0.991111111111111,0.9998296296296295,{'C': np.float64(19.306977288832496)},5.85
+durum_wheat,cv-r6-f6,cv,rf,900,0.9911111111111112,0.9911111111111112,0.9911111111111112,0.9996222222222223,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",766.35
+durum_wheat,cv-r6-f6,cv,xgb,900,0.9988888888888889,0.9988888858024606,0.9988888888888888,0.9999925925925925,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",105.22
+durum_wheat,cv-r6-f6,cv,lgbm,900,0.9988888888888889,0.9988888858024606,0.9988888888888888,0.9999962962962963,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",36.04
+durum_wheat,cv-r6-f6,cv,catboost,900,0.9944444444444445,0.9944443055520833,0.9944444444444445,0.9998462962962962,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",375.94
+durum_wheat,cv-r6-f6,cv,mlp,900,0.9977777777777778,0.9977777777777778,0.9977777777777778,0.9999240740740741,"{'hidden_layer_sizes': (128,), 'alpha': 0.01, 'learning_rate_init': 0.003}",14.06
+durum_wheat,cv-r6-f7,cv,lr,900,0.9844444444444445,0.9844518240945731,0.9844444444444443,0.9993092592592593,{'C': np.float64(3.7275937203149416)},4.89
+durum_wheat,cv-r6-f7,cv,rf,900,0.9811111111111112,0.981109209871262,0.9811111111111112,0.99905,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': 8}",513.88
+durum_wheat,cv-r6-f7,cv,xgb,900,0.9977777777777778,0.9977777530861455,0.9977777777777778,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",100.78
+durum_wheat,cv-r6-f7,cv,lgbm,900,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",37.63
+durum_wheat,cv-r6-f7,cv,catboost,900,0.9944444444444445,0.9944443055520833,0.9944444444444445,0.9999611111111112,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",373.4
+durum_wheat,cv-r6-f7,cv,mlp,900,0.9955555555555555,0.9955609695779216,0.9955555555555554,0.9999814814814814,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",15.28
+durum_wheat,cv-r6-f8,cv,lr,900,0.9888888888888889,0.98889602575177,0.9888888888888888,0.9996722222222223,{'C': np.float64(3.7275937203149416)},6.53
+durum_wheat,cv-r6-f8,cv,rf,900,0.9866666666666667,0.9866777221909971,0.9866666666666667,0.9986722222222223,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",775.89
+durum_wheat,cv-r6-f8,cv,xgb,900,0.9966666666666667,0.9966665833312499,0.9966666666666667,0.9999814814814815,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",106.45
+durum_wheat,cv-r6-f8,cv,lgbm,900,0.9955555555555555,0.9955553580159119,0.9955555555555556,0.9999888888888888,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",37.64
+durum_wheat,cv-r6-f8,cv,catboost,900,0.9922222222222222,0.99221431864278,0.9922222222222222,0.9998351851851851,"{'depth': 6, 'learning_rate': 0.3, 'l2_leaf_reg': 10.0}",423.61
+durum_wheat,cv-r6-f8,cv,mlp,900,0.9966666666666667,0.9966666481171291,0.9966666666666666,0.9997333333333334,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",17.48
+durum_wheat,cv-r6-f9,cv,lr,900,0.9888888888888889,0.9888750188654388,0.9888888888888889,0.999325925925926,{'C': np.float64(3.7275937203149416)},5.47
+durum_wheat,cv-r6-f9,cv,rf,900,0.9811111111111112,0.9811034942039569,0.9811111111111112,0.9980472222222222,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",772.81
+durum_wheat,cv-r6-f9,cv,xgb,900,0.9944444444444445,0.9944407036621393,0.9944444444444445,0.9999814814814815,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",100.8
+durum_wheat,cv-r6-f9,cv,lgbm,900,0.9955555555555555,0.9955480241105339,0.9955555555555556,0.9999833333333333,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",37.33
+durum_wheat,cv-r6-f9,cv,catboost,900,0.9944444444444445,0.9944407036621393,0.9944444444444445,0.9997907407407407,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",372.12
+durum_wheat,cv-r6-f9,cv,mlp,900,0.9955555555555555,0.9955553580159119,0.9955555555555556,0.9999518518518519,"{'hidden_layer_sizes': (128, 64), 'alpha': 1e-05, 'learning_rate_init': 0.01}",17.39
+durum_wheat,cv-r7-f0,cv,lr,900,0.9877777777777778,0.9877776543196161,0.9877777777777778,0.9981166666666668,{'C': np.float64(19.306977288832496)},5.77
+durum_wheat,cv-r7-f0,cv,rf,900,0.9922222222222222,0.9922220277729165,0.9922222222222222,0.9998129629629631,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",770.48
+durum_wheat,cv-r7-f0,cv,xgb,900,0.9977777777777778,0.9977777777777778,0.9977777777777778,0.9998907407407408,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",103.0
+durum_wheat,cv-r7-f0,cv,lgbm,900,0.9977777777777778,0.9977777777777778,0.9977777777777778,0.9999518518518519,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",35.94
+durum_wheat,cv-r7-f0,cv,catboost,900,0.9966666666666667,0.9966665833312499,0.9966666666666667,0.99975,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",370.37
+durum_wheat,cv-r7-f0,cv,mlp,900,0.9977777777777778,0.9977777777777778,0.9977777777777778,0.9999333333333333,"{'hidden_layer_sizes': (128,), 'alpha': 0.0001, 'learning_rate_init': 0.003}",12.8
+durum_wheat,cv-r7-f1,cv,lr,900,0.9877777777777778,0.9877961179795623,0.9877777777777778,0.9985833333333334,{'C': np.float64(19.306977288832496)},6.02
+durum_wheat,cv-r7-f1,cv,rf,900,0.9877777777777778,0.9877681409477642,0.9877777777777778,0.9996,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",776.82
+durum_wheat,cv-r7-f1,cv,xgb,900,0.9944444444444445,0.9944367428627853,0.9944444444444445,0.99995,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",102.43
+durum_wheat,cv-r7-f1,cv,lgbm,900,0.9966666666666667,0.9966665833312499,0.9966666666666667,0.9999666666666668,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",35.14
+durum_wheat,cv-r7-f1,cv,catboost,900,0.9933333333333333,0.993325706143903,0.9933333333333333,0.9996444444444444,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",369.41
+durum_wheat,cv-r7-f1,cv,mlp,900,0.9955555555555555,0.9955555308639231,0.9955555555555554,0.9998685185185185,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",22.39
+durum_wheat,cv-r7-f2,cv,lr,900,0.9944444444444445,0.9944444290123028,0.9944444444444445,0.9995296296296297,{'C': np.float64(3.7275937203149416)},5.28
+durum_wheat,cv-r7-f2,cv,rf,900,0.9855555555555555,0.9855255295297075,0.9855555555555555,0.9987166666666667,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",777.65
+durum_wheat,cv-r7-f2,cv,xgb,900,0.9944444444444445,0.9944406043984629,0.9944444444444445,0.9999333333333333,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",100.99
+durum_wheat,cv-r7-f2,cv,lgbm,900,0.9966666666666667,0.9966629072416104,0.9966666666666667,0.9999851851851852,"{'learning_rate': 0.1, 'num_leaves': 31, 'min_child_samples': 50, 'subsample': 1.0, 'colsample_bytree': 0.5}",37.82
+durum_wheat,cv-r7-f2,cv,catboost,900,0.9944444444444445,0.9944406043984629,0.9944444444444445,0.9996685185185186,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",371.42
+durum_wheat,cv-r7-f2,cv,mlp,900,0.9922222222222222,0.9922216820612543,0.9922222222222222,0.9999111111111111,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",15.39
+durum_wheat,cv-r7-f3,cv,lr,900,0.9866666666666667,0.9866517776123439,0.9866666666666667,0.9985037037037037,{'C': np.float64(19.306977288832496)},5.32
+durum_wheat,cv-r7-f3,cv,rf,900,0.9888888888888889,0.9888851171496039,0.9888888888888889,0.9978787037037037,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",756.12
+durum_wheat,cv-r7-f3,cv,xgb,900,0.9922222222222222,0.9922184256359485,0.9922222222222222,0.9997814814814815,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",100.08
+durum_wheat,cv-r7-f3,cv,lgbm,900,0.9922222222222222,0.992214783960717,0.9922222222222222,0.9994518518518518,"{'learning_rate': 0.1, 'num_leaves': 31, 'min_child_samples': 50, 'subsample': 1.0, 'colsample_bytree': 0.5}",37.98
+durum_wheat,cv-r7-f3,cv,catboost,900,0.9922222222222222,0.9922184256359485,0.9922222222222222,0.9986074074074075,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",368.62
+durum_wheat,cv-r7-f3,cv,mlp,900,0.9944444444444445,0.9944444290123028,0.9944444444444445,0.9999388888888889,"{'hidden_layer_sizes': (128, 64), 'alpha': 1e-05, 'learning_rate_init': 0.01}",16.52
+durum_wheat,cv-r7-f4,cv,lr,900,0.9877777777777778,0.9877770643891172,0.9877777777777778,0.9995407407407407,{'C': np.float64(19.306977288832496)},6.68
+durum_wheat,cv-r7-f4,cv,rf,900,0.9911111111111112,0.9910999381474609,0.9911111111111112,0.9994666666666667,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",770.29
+durum_wheat,cv-r7-f4,cv,xgb,900,0.9977777777777778,0.9977777530861452,0.9977777777777778,0.9999870370370371,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",98.7
+durum_wheat,cv-r7-f4,cv,lgbm,900,0.9977777777777778,0.9977777530861452,0.9977777777777778,1.0,"{'learning_rate': 0.3, 'num_leaves': 7, 'min_child_samples': 50, 'subsample': 0.7, 'colsample_bytree': 0.5}",34.8
+durum_wheat,cv-r7-f4,cv,catboost,900,0.9933333333333333,0.9933313732334375,0.9933333333333333,0.9997259259259259,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",372.18
+durum_wheat,cv-r7-f4,cv,mlp,900,0.9966666666666667,0.9966665833312499,0.9966666666666667,0.9997259259259259,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",14.78
+durum_wheat,cv-r7-f5,cv,lr,900,0.9877777777777778,0.9877994411094696,0.9877777777777776,0.9987981481481482,{'C': np.float64(0.7196856730011522)},4.81
+durum_wheat,cv-r7-f5,cv,rf,900,0.9877777777777778,0.9877718200931724,0.9877777777777778,0.9992314814814814,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",763.28
+durum_wheat,cv-r7-f5,cv,xgb,900,0.9944444444444445,0.9944443055520833,0.9944444444444445,0.9999777777777777,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",95.79
+durum_wheat,cv-r7-f5,cv,lgbm,900,0.9922222222222222,0.9922238276504771,0.9922222222222222,0.9998870370370371,"{'learning_rate': 0.03, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 1.0}",42.82
+durum_wheat,cv-r7-f5,cv,catboost,900,0.9933333333333333,0.9933326665999934,0.9933333333333333,0.9996314814814814,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",371.15
+durum_wheat,cv-r7-f5,cv,mlp,900,0.9911111111111112,0.9911102221333244,0.991111111111111,0.9998796296296296,"{'hidden_layer_sizes': (128,), 'alpha': 0.0001, 'learning_rate_init': 0.003}",11.32
+durum_wheat,cv-r7-f6,cv,lr,900,0.9877777777777778,0.9877683859596175,0.9877777777777778,0.9992388888888888,{'C': np.float64(19.306977288832496)},6.71
+durum_wheat,cv-r7-f6,cv,rf,900,0.9888888888888889,0.9888851171496039,0.9888888888888889,0.9996481481481482,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",773.66
+durum_wheat,cv-r7-f6,cv,xgb,900,0.9955555555555555,0.995553697525703,0.9955555555555554,0.9999833333333333,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",99.67
+durum_wheat,cv-r7-f6,cv,lgbm,900,0.9955555555555555,0.995553697525703,0.9955555555555554,0.9999796296296296,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",35.43
+durum_wheat,cv-r7-f6,cv,catboost,900,0.9944444444444445,0.9944425585748019,0.9944444444444445,0.9998092592592592,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",369.07
+durum_wheat,cv-r7-f6,cv,mlp,900,0.9977777777777778,0.9977777746913494,0.9977777777777778,0.9999851851851851,"{'hidden_layer_sizes': (128,), 'alpha': 1e-05, 'learning_rate_init': 0.003}",17.94
+durum_wheat,cv-r7-f7,cv,lr,900,0.99,0.9899943794901475,0.9900000000000001,0.9996166666666667,{'C': np.float64(3.7275937203149416)},4.57
+durum_wheat,cv-r7-f7,cv,rf,900,0.9766666666666667,0.9766233537952672,0.9766666666666667,0.9985388888888888,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': 8}",495.83
+durum_wheat,cv-r7-f7,cv,xgb,900,0.9988888888888889,0.9988888858024606,0.9988888888888888,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",98.25
+durum_wheat,cv-r7-f7,cv,lgbm,900,0.9988888888888889,0.9988888858024606,0.9988888888888888,0.9999962962962963,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",35.82
+durum_wheat,cv-r7-f7,cv,catboost,900,0.9988888888888889,0.9988888858024606,0.9988888888888888,1.0,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",369.41
+durum_wheat,cv-r7-f7,cv,mlp,900,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (128, 64), 'alpha': 1e-05, 'learning_rate_init': 0.01}",16.76
+durum_wheat,cv-r7-f8,cv,lr,900,0.9855555555555555,0.9855701858704916,0.9855555555555555,0.9992796296296297,{'C': np.float64(0.7196856730011522)},4.34
+durum_wheat,cv-r7-f8,cv,rf,900,0.9822222222222222,0.9822210647344337,0.9822222222222222,0.9993129629629629,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",789.16
+durum_wheat,cv-r7-f8,cv,xgb,900,0.9966666666666667,0.9966666481171291,0.9966666666666666,0.9999851851851851,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",101.32
+durum_wheat,cv-r7-f8,cv,lgbm,900,0.9977777777777778,0.9977777746913494,0.9977777777777778,0.9999907407407407,"{'learning_rate': 0.3, 'num_leaves': 31, 'min_child_samples': 50, 'subsample': 1.0, 'colsample_bytree': 0.5}",36.85
+durum_wheat,cv-r7-f8,cv,catboost,900,0.9966666666666667,0.9966666481171291,0.9966666666666666,0.9998851851851852,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",373.3
+durum_wheat,cv-r7-f8,cv,mlp,900,0.9955555555555555,0.9955555462962705,0.9955555555555556,0.9996240740740742,"{'hidden_layer_sizes': (128,), 'alpha': 0.0001, 'learning_rate_init': 0.003}",17.77
+durum_wheat,cv-r7-f9,cv,lr,900,0.9822222222222222,0.9822142548970336,0.9822222222222221,0.9987351851851852,{'C': np.float64(19.306977288832496)},5.95
+durum_wheat,cv-r7-f9,cv,rf,900,0.9811111111111112,0.9810740770374421,0.9811111111111112,0.9970074074074075,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",747.66
+durum_wheat,cv-r7-f9,cv,xgb,900,0.9933333333333333,0.9933256653349757,0.9933333333333333,0.9995074074074074,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",103.65
+durum_wheat,cv-r7-f9,cv,lgbm,900,0.9944444444444445,0.9944367428627853,0.9944444444444445,0.9996240740740742,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",35.92
+durum_wheat,cv-r7-f9,cv,catboost,900,0.9877777777777778,0.987761399602293,0.9877777777777778,0.9986388888888889,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",375.47
+durum_wheat,cv-r7-f9,cv,mlp,900,0.9922222222222222,0.9922102439681696,0.9922222222222222,0.9993462962962963,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",12.17
+durum_wheat,cv-r8-f0,cv,lr,900,0.9866666666666667,0.9866719445763922,0.9866666666666667,0.9983611111111111,{'C': np.float64(19.306977288832496)},5.5
+durum_wheat,cv-r8-f0,cv,rf,900,0.9933333333333333,0.9933295306049649,0.9933333333333333,0.9982759259259261,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",746.15
+durum_wheat,cv-r8-f0,cv,xgb,900,0.9955555555555555,0.9955536449010669,0.9955555555555556,0.9993796296296296,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",100.13
+durum_wheat,cv-r8-f0,cv,lgbm,900,0.9955555555555555,0.9955536449010669,0.9955555555555556,0.9991796296296297,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",37.33
+durum_wheat,cv-r8-f0,cv,catboost,900,0.9966666666666667,0.9966629072416104,0.9966666666666667,0.9989814814814816,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",369.36
+durum_wheat,cv-r8-f0,cv,mlp,900,0.9877777777777778,0.987762888723455,0.9877777777777778,0.9979222222222223,"{'hidden_layer_sizes': (128, 64), 'alpha': 1e-05, 'learning_rate_init': 0.01}",18.37
+durum_wheat,cv-r8-f1,cv,lr,900,0.9888888888888889,0.9888831446412332,0.9888888888888889,0.9995537037037036,{'C': np.float64(3.7275937203149416)},5.08
+durum_wheat,cv-r8-f1,cv,rf,900,0.9822222222222222,0.9822348865421953,0.9822222222222221,0.9990018518518519,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",765.18
+durum_wheat,cv-r8-f1,cv,xgb,900,0.9933333333333333,0.9933277313730183,0.9933333333333333,0.9999277777777777,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",106.01
+durum_wheat,cv-r8-f1,cv,lgbm,900,0.9944444444444445,0.9944407036621395,0.9944444444444445,0.9999592592592593,"{'learning_rate': 0.3, 'num_leaves': 31, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",36.71
+durum_wheat,cv-r8-f1,cv,catboost,900,0.9911111111111112,0.9911017310519172,0.9911111111111112,0.999675925925926,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",368.61
+durum_wheat,cv-r8-f1,cv,mlp,900,0.9944444444444445,0.9944444290123028,0.9944444444444445,0.9996444444444444,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",19.15
+durum_wheat,cv-r8-f2,cv,lr,900,0.9833333333333333,0.9833478525967306,0.9833333333333334,0.9994055555555555,{'C': np.float64(3.7275937203149416)},5.26
+durum_wheat,cv-r8-f2,cv,rf,900,0.9888888888888889,0.9888757741273425,0.9888888888888889,0.999462962962963,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",770.55
+durum_wheat,cv-r8-f2,cv,xgb,900,0.9966666666666667,0.9966629072416104,0.9966666666666667,0.9999944444444444,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",104.15
+durum_wheat,cv-r8-f2,cv,lgbm,900,0.9955555555555555,0.9955554722201388,0.9955555555555556,0.999987037037037,"{'learning_rate': 0.03, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 1.0}",41.98
+durum_wheat,cv-r8-f2,cv,catboost,900,0.9966666666666667,0.9966666574073817,0.9966666666666666,0.9998722222222223,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",366.44
+durum_wheat,cv-r8-f2,cv,mlp,900,0.9977777777777778,0.9977777530861452,0.9977777777777778,0.9999722222222222,"{'hidden_layer_sizes': (128,), 'alpha': 0.0001, 'learning_rate_init': 0.003}",14.7
+durum_wheat,cv-r8-f3,cv,lr,900,0.9877777777777778,0.9877629197425758,0.9877777777777778,0.9974074074074073,{'C': np.float64(3.7275937203149416)},5.33
+durum_wheat,cv-r8-f3,cv,rf,900,0.9833333333333333,0.983299376102437,0.9833333333333334,0.9975388888888889,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",750.9
+durum_wheat,cv-r8-f3,cv,xgb,900,0.9888888888888889,0.9888756717442022,0.9888888888888889,0.9997555555555554,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",100.81
+durum_wheat,cv-r8-f3,cv,lgbm,900,0.9922222222222222,0.9922201229487676,0.9922222222222222,0.999024074074074,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",35.57
+durum_wheat,cv-r8-f3,cv,catboost,900,0.99,0.9899924687113737,0.9900000000000001,0.9978777777777778,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",365.97
+durum_wheat,cv-r8-f3,cv,mlp,900,0.9955555555555555,0.9955553580159119,0.9955555555555556,0.9983648148148149,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",19.91
+durum_wheat,cv-r8-f4,cv,lr,900,0.9911111111111112,0.9911166543363855,0.9911111111111112,0.9997722222222222,{'C': np.float64(19.306977288832496)},6.35
+durum_wheat,cv-r8-f4,cv,rf,900,0.9877777777777778,0.9877615697584216,0.9877777777777778,0.999098148148148,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",763.79
+durum_wheat,cv-r8-f4,cv,xgb,900,0.9944444444444445,0.9944387929455084,0.9944444444444445,0.9999629629629628,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",105.3
+durum_wheat,cv-r8-f4,cv,lgbm,900,0.9955555555555555,0.9955498575717007,0.9955555555555556,0.9998888888888889,"{'learning_rate': 0.3, 'num_leaves': 31, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 1.0}",36.41
+durum_wheat,cv-r8-f4,cv,catboost,900,0.9944444444444445,0.9944387929455084,0.9944444444444445,0.9996907407407406,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",369.23
+durum_wheat,cv-r8-f4,cv,mlp,900,0.9944444444444445,0.9944444290123028,0.9944444444444445,0.9997944444444444,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",17.21
+durum_wheat,cv-r8-f5,cv,lr,900,0.99,0.9899999722221451,0.9900000000000001,0.9998148148148148,{'C': np.float64(3.7275937203149416)},4.86
+durum_wheat,cv-r8-f5,cv,rf,900,0.9833333333333333,0.9833376369452606,0.9833333333333334,0.9992814814814815,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",772.59
+durum_wheat,cv-r8-f5,cv,xgb,900,0.9977777777777778,0.9977777777777778,0.9977777777777778,0.9999944444444444,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",96.91
+durum_wheat,cv-r8-f5,cv,lgbm,900,0.9966666666666667,0.9966685123508059,0.9966666666666667,0.999974074074074,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",35.5
+durum_wheat,cv-r8-f5,cv,catboost,900,0.9988888888888889,0.9988888858024606,0.9988888888888888,0.9999814814814815,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",370.06
+durum_wheat,cv-r8-f5,cv,mlp,900,0.9988888888888889,0.9988888858024606,0.9988888888888888,0.9999703703703703,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",16.19
+durum_wheat,cv-r8-f6,cv,lr,900,0.9855555555555555,0.985551716006721,0.9855555555555555,0.9993092592592593,{'C': np.float64(19.306977288832496)},5.66
+durum_wheat,cv-r8-f6,cv,rf,900,0.9911111111111112,0.9911055431944101,0.9911111111111112,0.9997796296296296,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",778.89
+durum_wheat,cv-r8-f6,cv,xgb,900,0.9988888888888889,0.9988888858024606,0.9988888888888888,0.9999370370370371,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",98.85
+durum_wheat,cv-r8-f6,cv,lgbm,900,0.9977777777777778,0.9977777530861455,0.9977777777777778,0.9999555555555556,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",35.27
+durum_wheat,cv-r8-f6,cv,catboost,900,0.9966666666666667,0.9966629072416104,0.9966666666666667,0.9997962962962963,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",369.97
+durum_wheat,cv-r8-f6,cv,mlp,900,0.9988888888888889,0.9988888858024606,0.9988888888888888,0.9999259259259259,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",14.81
+durum_wheat,cv-r8-f7,cv,lr,900,0.9933333333333333,0.9933351728446159,0.9933333333333333,0.9997833333333332,{'C': np.float64(19.306977288832496)},5.83
+durum_wheat,cv-r8-f7,cv,rf,900,0.9877777777777778,0.9877886733905689,0.9877777777777778,0.9998444444444444,"{'max_features': 'log2', 'min_samples_leaf': 5, 'max_depth': 16}",369.45
+durum_wheat,cv-r8-f7,cv,xgb,900,0.9988888888888889,0.9988888858024606,0.9988888888888888,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",102.53
+durum_wheat,cv-r8-f7,cv,lgbm,900,0.9988888888888889,0.9988888858024606,0.9988888888888888,1.0,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",37.37
+durum_wheat,cv-r8-f7,cv,catboost,900,0.9977777777777778,0.9977777530861452,0.9977777777777778,0.9999833333333333,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",368.81
+durum_wheat,cv-r8-f7,cv,mlp,900,0.9977777777777778,0.9977777530861455,0.9977777777777778,0.9999925925925925,"{'hidden_layer_sizes': (64,), 'alpha': 0.01, 'learning_rate_init': 0.01}",17.1
+durum_wheat,cv-r8-f8,cv,lr,900,0.9911111111111112,0.9911072589373352,0.9911111111111112,0.9988777777777779,{'C': np.float64(3.7275937203149416)},4.57
+durum_wheat,cv-r8-f8,cv,rf,900,0.9822222222222222,0.9821998333924441,0.9822222222222222,0.9992592592592593,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",759.67
+durum_wheat,cv-r8-f8,cv,xgb,900,0.9944444444444445,0.9944425585748019,0.9944444444444445,0.9999259259259259,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",97.15
+durum_wheat,cv-r8-f8,cv,lgbm,900,0.9933333333333333,0.9933296203600565,0.9933333333333333,0.9998611111111111,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",36.03
+durum_wheat,cv-r8-f8,cv,catboost,900,0.9922222222222222,0.9922201229487676,0.9922222222222222,0.9998962962962962,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",374.12
+durum_wheat,cv-r8-f8,cv,mlp,900,0.9911111111111112,0.9911105658833982,0.991111111111111,0.9995648148148147,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",20.88
+durum_wheat,cv-r8-f9,cv,lr,900,0.9866666666666667,0.9866721390578984,0.9866666666666667,0.9989277777777777,{'C': np.float64(3.7275937203149416)},5.42
+durum_wheat,cv-r8-f9,cv,rf,900,0.9922222222222222,0.99220703234297,0.9922222222222222,0.9984703703703705,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",765.47
+durum_wheat,cv-r8-f9,cv,xgb,900,0.9966666666666667,0.9966665833312499,0.9966666666666667,0.9998870370370371,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",99.3
+durum_wheat,cv-r8-f9,cv,lgbm,900,0.9977777777777778,0.9977777530861455,0.9977777777777778,0.9999814814814815,"{'learning_rate': 0.3, 'num_leaves': 31, 'min_child_samples': 50, 'subsample': 1.0, 'colsample_bytree': 0.5}",35.57
+durum_wheat,cv-r8-f9,cv,catboost,900,0.9966666666666667,0.9966665833312499,0.9966666666666667,0.9998444444444444,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",371.49
+durum_wheat,cv-r8-f9,cv,mlp,900,0.9988888888888889,0.9988888858024606,0.9988888888888888,0.9999407407407407,"{'hidden_layer_sizes': (64,), 'alpha': 0.01, 'learning_rate_init': 0.01}",11.66
+durum_wheat,cv-r9-f0,cv,lr,900,0.9866666666666667,0.9866660740477355,0.9866666666666667,0.9993833333333333,{'C': np.float64(3.7275937203149416)},5.68
+durum_wheat,cv-r9-f0,cv,rf,900,0.9866666666666667,0.9866494077286898,0.9866666666666667,0.9991574074074073,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",766.15
+durum_wheat,cv-r9-f0,cv,xgb,900,0.9955555555555555,0.9955518209153454,0.9955555555555556,0.9998407407407407,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",95.43
+durum_wheat,cv-r9-f0,cv,lgbm,900,0.9977777777777778,0.9977777746913494,0.9977777777777778,0.9999074074074074,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",33.24
+durum_wheat,cv-r9-f0,cv,catboost,900,0.9977777777777778,0.9977777530861455,0.9977777777777778,0.9999203703703704,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",377.97
+durum_wheat,cv-r9-f0,cv,mlp,900,0.9922222222222222,0.9922146786494062,0.9922222222222222,0.9998444444444443,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",15.61
+durum_wheat,cv-r9-f1,cv,lr,900,0.9911111111111112,0.9911166543363855,0.9911111111111112,0.9994277777777777,{'C': np.float64(3.7275937203149416)},5.65
+durum_wheat,cv-r9-f1,cv,rf,900,0.9866666666666667,0.9866688732260952,0.9866666666666667,0.9992148148148147,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",770.72
+durum_wheat,cv-r9-f1,cv,xgb,900,0.9933333333333333,0.9933330370238677,0.9933333333333333,0.9997814814814815,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",93.36
+durum_wheat,cv-r9-f1,cv,lgbm,900,0.9944444444444445,0.9944443055520833,0.9944444444444445,0.9992481481481481,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",32.84
+durum_wheat,cv-r9-f1,cv,catboost,900,0.9944444444444445,0.9944443055520833,0.9944444444444445,0.999137037037037,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",380.51
+durum_wheat,cv-r9-f1,cv,mlp,900,0.9877777777777778,0.9877777438270662,0.9877777777777778,0.9985685185185185,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",12.54
+durum_wheat,cv-r9-f2,cv,lr,900,0.9922222222222222,0.9922216820612543,0.9922222222222222,0.9995629629629631,{'C': np.float64(3.7275937203149416)},5.55
+durum_wheat,cv-r9-f2,cv,rf,900,0.9933333333333333,0.9933330370238677,0.9933333333333333,0.9998055555555556,"{'max_features': 'log2', 'min_samples_leaf': 5, 'max_depth': 16}",368.87
+durum_wheat,cv-r9-f2,cv,xgb,900,0.9977777777777778,0.9977777530861455,0.9977777777777778,1.0,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",103.97
+durum_wheat,cv-r9-f2,cv,lgbm,900,0.9977777777777778,0.9977777530861455,0.9977777777777778,1.0,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",37.15
+durum_wheat,cv-r9-f2,cv,catboost,900,0.9977777777777778,0.9977777530861455,0.9977777777777778,0.9999685185185186,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",372.59
+durum_wheat,cv-r9-f2,cv,mlp,900,0.9988888888888889,0.9988888858024606,0.9988888888888888,0.9999925925925925,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",19.09
+durum_wheat,cv-r9-f3,cv,lr,900,0.9866666666666667,0.9866603872874425,0.9866666666666667,0.9989833333333333,{'C': np.float64(3.7275937203149416)},4.84
+durum_wheat,cv-r9-f3,cv,rf,900,0.99,0.9899882314277303,0.9899999999999999,0.9984055555555557,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",748.33
+durum_wheat,cv-r9-f3,cv,xgb,900,0.9933333333333333,0.9933235445260857,0.9933333333333333,0.9999055555555555,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",107.09
+durum_wheat,cv-r9-f3,cv,lgbm,900,0.9944444444444445,0.9944443055520833,0.9944444444444445,0.9998388888888888,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",38.05
+durum_wheat,cv-r9-f3,cv,catboost,900,0.9922222222222222,0.9922106638524549,0.9922222222222222,0.9992648148148148,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",347.34
+durum_wheat,cv-r9-f3,cv,mlp,900,0.9944444444444445,0.9944443055520833,0.9944444444444445,0.9998277777777776,"{'hidden_layer_sizes': (128, 64), 'alpha': 1e-05, 'learning_rate_init': 0.01}",13.25
+durum_wheat,cv-r9-f4,cv,lr,900,0.9866666666666667,0.9866666327159551,0.9866666666666667,0.9994555555555555,{'C': np.float64(3.7275937203149416)},5.3
+durum_wheat,cv-r9-f4,cv,rf,900,0.9833333333333333,0.9833443335792212,0.9833333333333333,0.999311111111111,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",754.81
+durum_wheat,cv-r9-f4,cv,xgb,900,0.9933333333333333,0.9933332592584362,0.9933333333333333,0.9999055555555555,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",106.26
+durum_wheat,cv-r9-f4,cv,lgbm,900,0.9922222222222222,0.9922184690324748,0.9922222222222222,0.9998925925925927,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",37.79
+durum_wheat,cv-r9-f4,cv,catboost,900,0.9911111111111112,0.9911055431944101,0.9911111111111112,0.9996759259259259,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",339.68
+durum_wheat,cv-r9-f4,cv,mlp,900,0.9944444444444445,0.9944440586151817,0.9944444444444445,0.9999962962962963,"{'hidden_layer_sizes': (128, 64), 'alpha': 1e-05, 'learning_rate_init': 0.01}",12.32
+durum_wheat,cv-r9-f5,cv,lr,900,0.9833333333333333,0.9833037432191309,0.9833333333333334,0.998274074074074,{'C': np.float64(3.7275937203149416)},5.11
+durum_wheat,cv-r9-f5,cv,rf,900,0.9877777777777778,0.9877615697584216,0.9877777777777778,0.9984574074074074,"{'max_features': 'log2', 'min_samples_leaf': 5, 'max_depth': None}",363.25
+durum_wheat,cv-r9-f5,cv,xgb,900,0.9933333333333333,0.9933180714021619,0.9933333333333333,0.9995907407407407,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",103.7
+durum_wheat,cv-r9-f5,cv,lgbm,900,0.9944444444444445,0.9944367428627853,0.9944444444444445,0.999587037037037,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",34.85
+durum_wheat,cv-r9-f5,cv,catboost,900,0.9933333333333333,0.9933235445260857,0.9933333333333333,0.9988333333333334,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",374.97
+durum_wheat,cv-r9-f5,cv,mlp,900,0.9877777777777778,0.9877777777777778,0.9877777777777778,0.9990407407407408,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.01, 'learning_rate_init': 0.003}",15.71
+durum_wheat,cv-r9-f6,cv,lr,900,0.9922222222222222,0.9922312847094691,0.9922222222222222,0.999288888888889,{'C': np.float64(19.306977288832496)},6.85
+durum_wheat,cv-r9-f6,cv,rf,900,0.9955555555555555,0.9955554877764617,0.9955555555555556,0.9998703703703704,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",755.0
+durum_wheat,cv-r9-f6,cv,xgb,900,0.9977777777777778,0.9977777530861455,0.9977777777777778,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",107.76
+durum_wheat,cv-r9-f6,cv,lgbm,900,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",34.59
+durum_wheat,cv-r9-f6,cv,catboost,900,0.9966666666666667,0.9966665833312499,0.9966666666666667,0.9999925925925925,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",328.94
+durum_wheat,cv-r9-f6,cv,mlp,900,0.9966666666666667,0.9966666481788584,0.9966666666666667,0.9999870370370371,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",9.49
+durum_wheat,cv-r9-f7,cv,lr,900,0.9855555555555555,0.9855478011401221,0.9855555555555555,0.9994592592592593,{'C': np.float64(3.7275937203149416)},5.04
+durum_wheat,cv-r9-f7,cv,rf,900,0.9844444444444445,0.9844102294563647,0.9844444444444443,0.9974768518518519,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",749.28
+durum_wheat,cv-r9-f7,cv,xgb,900,0.9944444444444445,0.9944443611090277,0.9944444444444445,0.9999611111111112,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",107.61
+durum_wheat,cv-r9-f7,cv,lgbm,900,0.9944444444444445,0.9944443611090277,0.9944444444444445,0.9999777777777777,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",32.39
+durum_wheat,cv-r9-f7,cv,catboost,900,0.9911111111111112,0.9911050198449987,0.991111111111111,0.9995703703703703,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",320.4
+durum_wheat,cv-r9-f7,cv,mlp,900,0.9944444444444445,0.9944440586151817,0.9944444444444445,0.9999277777777777,"{'hidden_layer_sizes': (128,), 'alpha': 0.0001, 'learning_rate_init': 0.003}",9.19
+durum_wheat,cv-r9-f8,cv,lr,900,0.9911111111111112,0.9911110123445815,0.991111111111111,0.9996648148148148,{'C': np.float64(3.7275937203149416)},5.78
+durum_wheat,cv-r9-f8,cv,rf,900,0.9922222222222222,0.9922216820612543,0.9922222222222222,0.9998259259259258,"{'max_features': 'log2', 'min_samples_leaf': 5, 'max_depth': None}",362.8
+durum_wheat,cv-r9-f8,cv,xgb,900,0.9977777777777778,0.9977777777777778,0.9977777777777778,0.9998999999999999,"{'learning_rate': 0.1, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 1.0}",102.19
+durum_wheat,cv-r9-f8,cv,lgbm,900,0.9977777777777778,0.9977777777777778,0.9977777777777778,0.999962962962963,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",38.54
+durum_wheat,cv-r9-f8,cv,catboost,900,0.9966666666666667,0.9966666574073817,0.9966666666666666,0.9999185185185185,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",352.89
+durum_wheat,cv-r9-f8,cv,mlp,900,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",15.22
+durum_wheat,cv-r9-f9,cv,lr,900,0.9855555555555555,0.9855462004054929,0.9855555555555555,0.9994481481481482,{'C': np.float64(19.306977288832496)},6.42
+durum_wheat,cv-r9-f9,cv,rf,900,0.9866666666666667,0.9866442494395692,0.9866666666666667,0.999375925925926,"{'max_features': 1.0, 'min_samples_leaf': 5, 'max_depth': 16}",752.93
+durum_wheat,cv-r9-f9,cv,xgb,900,0.9966666666666667,0.9966648086368141,0.9966666666666666,0.999974074074074,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 1.0, 'colsample_bytree': 0.5, 'reg_lambda': 20.0}",78.26
+durum_wheat,cv-r9-f9,cv,lgbm,900,0.9955555555555555,0.995553697525703,0.9955555555555554,0.999961111111111,"{'learning_rate': 0.1, 'num_leaves': 7, 'min_child_samples': 20, 'subsample': 1.0, 'colsample_bytree': 0.5}",24.94
+durum_wheat,cv-r9-f9,cv,catboost,900,0.9944444444444445,0.9944443611090277,0.9944444444444445,0.9999074074074074,"{'depth': 4, 'learning_rate': 0.3, 'l2_leaf_reg': 3.0}",224.02
+durum_wheat,cv-r9-f9,cv,mlp,900,0.9966666666666667,0.9966629072416104,0.9966666666666667,0.9992777777777778,"{'hidden_layer_sizes': (128,), 'alpha': 0.01, 'learning_rate_init': 0.003}",7.3

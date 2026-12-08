@@ -1,0 +1,661 @@
+key,split_id,protocol,method,n_test,acc,macro_f1,bal_acc,auc,best_cfg,seconds
+dermatology,sss-r0,sss,lr,37,0.9459459459459459,0.938888888888889,0.938888888888889,0.9980622759856631,{'C': np.float64(3.7275937203149416)},0.15
+dermatology,sss-r0,sss,rf,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': None}",6.64
+dermatology,sss-r0,sss,xgb,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9980622759856631,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.39
+dermatology,sss-r0,sss,lgbm,37,0.972972972972973,0.9686609686609687,0.9666666666666667,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.3
+dermatology,sss-r0,sss,catboost,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9980622759856631,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.37
+dermatology,sss-r0,sss,mlp,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9970206093189965,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.71
+dermatology,sss-r1,sss,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(3.7275937203149416)},0.15
+dermatology,sss-r1,sss,rf,37,0.972972972972973,0.9515151515151515,0.9722222222222223,0.9982078853046595,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': None}",6.7
+dermatology,sss-r1,sss,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.36
+dermatology,sss-r1,sss,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.26
+dermatology,sss-r1,sss,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.39
+dermatology,sss-r1,sss,mlp,37,0.972972972972973,0.9515151515151515,0.9722222222222223,0.9973118279569894,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.73
+dermatology,sss-r2,sss,lr,37,0.972972972972973,0.9686609686609687,0.9666666666666667,1.0,{'C': np.float64(0.7196856730011522)},0.17
+dermatology,sss-r2,sss,rf,37,0.972972972972973,0.9781818181818182,0.9722222222222223,1.0,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.54
+dermatology,sss-r2,sss,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.34
+dermatology,sss-r2,sss,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.32
+dermatology,sss-r2,sss,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.3
+dermatology,sss-r2,sss,mlp,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9952284946236559,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.83
+dermatology,sss-r3,sss,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(0.7196856730011522)},0.15
+dermatology,sss-r3,sss,rf,37,1.0,1.0,1.0,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.55
+dermatology,sss-r3,sss,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.32
+dermatology,sss-r3,sss,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.32
+dermatology,sss-r3,sss,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.34
+dermatology,sss-r3,sss,mlp,37,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.66
+dermatology,sss-r4,sss,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(3.7275937203149416)},0.13
+dermatology,sss-r4,sss,rf,37,0.972972972972973,0.979933110367893,0.986111111111111,1.0,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.6
+dermatology,sss-r4,sss,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.39
+dermatology,sss-r4,sss,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.29
+dermatology,sss-r4,sss,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.45
+dermatology,sss-r4,sss,mlp,37,0.972972972972973,0.979933110367893,0.986111111111111,0.996415770609319,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.73
+dermatology,sss-r5,sss,lr,37,0.9459459459459459,0.9442501942501943,0.9484126984126985,0.9979166666666667,{'C': np.float64(3.7275937203149416)},0.15
+dermatology,sss-r5,sss,rf,37,0.9459459459459459,0.9406889406889407,0.942857142857143,0.9944164426523298,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': None}",6.66
+dermatology,sss-r5,sss,xgb,37,0.9459459459459459,0.9406889406889407,0.942857142857143,0.9967229902713773,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.41
+dermatology,sss-r5,sss,lgbm,37,0.918918918918919,0.913947163947164,0.915079365079365,0.9970206093189965,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.32
+dermatology,sss-r5,sss,catboost,37,0.9459459459459459,0.9410256410256411,0.942857142857143,0.9970206093189965,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.38
+dermatology,sss-r5,sss,mlp,37,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.69
+dermatology,sss-r6,sss,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(0.7196856730011522)},0.15
+dermatology,sss-r6,sss,rf,37,0.972972972972973,0.9377777777777778,0.9166666666666666,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.56
+dermatology,sss-r6,sss,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.34
+dermatology,sss-r6,sss,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.26
+dermatology,sss-r6,sss,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.36
+dermatology,sss-r6,sss,mlp,37,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.83
+dermatology,sss-r7,sss,lr,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,{'C': np.float64(3.7275937203149416)},0.16
+dermatology,sss-r7,sss,rf,37,0.972972972972973,0.9515151515151515,0.9722222222222223,0.9982078853046595,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': None}",6.53
+dermatology,sss-r7,sss,xgb,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.38
+dermatology,sss-r7,sss,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.3
+dermatology,sss-r7,sss,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.35
+dermatology,sss-r7,sss,mlp,37,0.9459459459459459,0.9385521885521886,0.938888888888889,0.9982078853046595,"{'hidden_layer_sizes': (128,), 'alpha': 0.01, 'learning_rate_init': 0.01}",0.82
+dermatology,sss-r8,sss,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(0.7196856730011522)},0.14
+dermatology,sss-r8,sss,rf,37,1.0,1.0,1.0,1.0,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.68
+dermatology,sss-r8,sss,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.03, 'max_depth': 3, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 1.0}",1.38
+dermatology,sss-r8,sss,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.28
+dermatology,sss-r8,sss,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.3
+dermatology,sss-r8,sss,mlp,37,0.9459459459459459,0.9345238095238096,0.9333333333333332,0.9910618279569893,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.71
+dermatology,sss-r9,sss,lr,37,0.9459459459459459,0.9388888888888888,0.9444444444444443,1.0,{'C': np.float64(3.7275937203149416)},0.16
+dermatology,sss-r9,sss,rf,37,0.972972972972973,0.9515151515151515,0.9722222222222223,1.0,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': None}",6.66
+dermatology,sss-r9,sss,xgb,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.4
+dermatology,sss-r9,sss,lgbm,37,0.9459459459459459,0.9388888888888888,0.9444444444444443,0.9980622759856631,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 20, 'subsample': 0.7, 'colsample_bytree': 1.0}",1.29
+dermatology,sss-r9,sss,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.4
+dermatology,sss-r9,sss,mlp,37,0.918918918918919,0.9047202797202797,0.9055555555555556,0.992831541218638,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.77
+dermatology,cv-r0-f0,cv,lr,37,0.972972972972973,0.9703703703703704,0.9666666666666667,1.0,{'C': np.float64(0.7196856730011522)},0.15
+dermatology,cv-r0-f0,cv,rf,37,0.972972972972973,0.9703703703703704,0.9666666666666667,0.9924107142857143,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.68
+dermatology,cv-r0-f0,cv,xgb,37,0.9459459459459459,0.9375,0.9333333333333332,1.0,"{'learning_rate': 0.03, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 1.0}",1.44
+dermatology,cv-r0-f0,cv,lgbm,37,0.972972972972973,0.9703703703703704,0.9666666666666667,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.26
+dermatology,cv-r0-f0,cv,catboost,37,0.9459459459459459,0.9375,0.9333333333333332,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.35
+dermatology,cv-r0-f0,cv,mlp,37,0.972972972972973,0.9703703703703704,0.9666666666666667,1.0,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.98
+dermatology,cv-r0-f1,cv,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(0.7196856730011522)},0.15
+dermatology,cv-r0-f1,cv,rf,37,1.0,1.0,1.0,1.0,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.63
+dermatology,cv-r0-f1,cv,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 3, 'subsample': 1.0, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.37
+dermatology,cv-r0-f1,cv,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.28
+dermatology,cv-r0-f1,cv,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 3.0}",6.32
+dermatology,cv-r0-f1,cv,mlp,37,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.79
+dermatology,cv-r0-f2,cv,lr,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,{'C': np.float64(0.7196856730011522)},0.15
+dermatology,cv-r0-f2,cv,rf,37,0.918918918918919,0.8929966329966329,0.9111111111111111,0.9973118279569894,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.47
+dermatology,cv-r0-f2,cv,xgb,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.39
+dermatology,cv-r0-f2,cv,lgbm,37,0.9459459459459459,0.9388888888888888,0.9444444444444443,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.3
+dermatology,cv-r0-f2,cv,catboost,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.35
+dermatology,cv-r0-f2,cv,mlp,37,0.9459459459459459,0.9448484848484848,0.9444444444444443,1.0,"{'hidden_layer_sizes': (128,), 'alpha': 0.01, 'learning_rate_init': 0.01}",0.72
+dermatology,cv-r0-f3,cv,lr,37,0.9459459459459459,0.945959595959596,0.951388888888889,0.9989583333333334,{'C': np.float64(3.7275937203149416)},0.16
+dermatology,cv-r0-f3,cv,rf,37,0.9459459459459459,0.9423983423983424,0.9458333333333333,0.9985103046594981,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.55
+dermatology,cv-r0-f3,cv,xgb,37,0.918918918918919,0.9156565656565657,0.9180555555555556,0.9970206093189965,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.34
+dermatology,cv-r0-f3,cv,lgbm,37,0.9459459459459459,0.9427350427350428,0.9458333333333333,0.9970206093189965,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.23
+dermatology,cv-r0-f3,cv,catboost,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9980622759856631,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.29
+dermatology,cv-r0-f3,cv,mlp,37,0.9459459459459459,0.9385521885521886,0.938888888888889,0.9952284946236559,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.8
+dermatology,cv-r0-f4,cv,lr,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,{'C': np.float64(0.7196856730011522)},0.16
+dermatology,cv-r0-f4,cv,rf,37,0.9459459459459459,0.90689503732982,0.888888888888889,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.48
+dermatology,cv-r0-f4,cv,xgb,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.41
+dermatology,cv-r0-f4,cv,lgbm,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.22
+dermatology,cv-r0-f4,cv,catboost,37,0.9459459459459459,0.9388888888888888,0.9444444444444443,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.46
+dermatology,cv-r0-f4,cv,mlp,37,0.8918918918918919,0.8260869565217392,0.8333333333333334,0.9858310931899642,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.7
+dermatology,cv-r0-f5,cv,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(3.7275937203149416)},0.16
+dermatology,cv-r0-f5,cv,rf,37,1.0,1.0,1.0,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.52
+dermatology,cv-r0-f5,cv,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.41
+dermatology,cv-r0-f5,cv,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.31
+dermatology,cv-r0-f5,cv,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.26
+dermatology,cv-r0-f5,cv,mlp,37,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.73
+dermatology,cv-r0-f6,cv,lr,36,0.9722222222222222,0.9633699633699635,0.9583333333333334,0.9955439814814815,{'C': np.float64(0.7196856730011522)},0.15
+dermatology,cv-r0-f6,cv,rf,36,0.9444444444444444,0.915079365079365,0.9305555555555557,0.9746238425925927,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': None}",6.48
+dermatology,cv-r0-f6,cv,xgb,36,0.9444444444444444,0.9206349206349206,0.9166666666666666,0.9968460648148149,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.35
+dermatology,cv-r0-f6,cv,lgbm,36,0.9722222222222222,0.9633699633699635,0.9583333333333334,0.9977719907407407,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.34
+dermatology,cv-r0-f6,cv,catboost,36,0.9722222222222222,0.9633699633699635,0.9583333333333334,0.9977719907407407,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.32
+dermatology,cv-r0-f6,cv,mlp,36,0.9722222222222222,0.9633699633699635,0.9583333333333334,0.9955439814814815,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.86
+dermatology,cv-r0-f7,cv,lr,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,1.0,{'C': np.float64(0.7196856730011522)},0.17
+dermatology,cv-r0-f7,cv,rf,36,0.9722222222222222,0.9776021080368906,0.9722222222222223,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.63
+dermatology,cv-r0-f7,cv,xgb,36,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.36
+dermatology,cv-r0-f7,cv,lgbm,36,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 31, 'min_child_samples': 20, 'subsample': 0.7, 'colsample_bytree': 1.0}",1.33
+dermatology,cv-r0-f7,cv,catboost,36,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.26
+dermatology,cv-r0-f7,cv,mlp,36,0.9444444444444444,0.9345238095238096,0.9333333333333332,0.9959976105137396,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.65
+dermatology,cv-r0-f8,cv,lr,36,1.0,1.0,1.0,1.0,{'C': np.float64(0.7196856730011522)},0.16
+dermatology,cv-r0-f8,cv,rf,36,1.0,1.0,1.0,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.56
+dermatology,cv-r0-f8,cv,xgb,36,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.36
+dermatology,cv-r0-f8,cv,lgbm,36,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.33
+dermatology,cv-r0-f8,cv,catboost,36,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.12
+dermatology,cv-r0-f8,cv,mlp,36,0.9166666666666666,0.905982905982906,0.9055555555555556,0.9930704898446834,"{'hidden_layer_sizes': (128,), 'alpha': 0.01, 'learning_rate_init': 0.01}",0.68
+dermatology,cv-r0-f9,cv,lr,36,1.0,1.0,1.0,1.0,{'C': np.float64(0.7196856730011522)},0.1
+dermatology,cv-r0-f9,cv,rf,36,1.0,1.0,1.0,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.49
+dermatology,cv-r0-f9,cv,xgb,36,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.37
+dermatology,cv-r0-f9,cv,lgbm,36,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.35
+dermatology,cv-r0-f9,cv,catboost,36,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.35
+dermatology,cv-r0-f9,cv,mlp,36,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.8
+dermatology,cv-r1-f0,cv,lr,37,0.972972972972973,0.9720279720279721,0.9761904761904763,1.0,{'C': np.float64(0.7196856730011522)},0.17
+dermatology,cv-r1-f0,cv,rf,37,0.972972972972973,0.9371980676328503,0.9166666666666666,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.56
+dermatology,cv-r1-f0,cv,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.36
+dermatology,cv-r1-f0,cv,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.29
+dermatology,cv-r1-f0,cv,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.2
+dermatology,cv-r1-f0,cv,mlp,37,0.918918918918919,0.9111111111111111,0.9095238095238095,0.9937003968253969,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.65
+dermatology,cv-r1-f1,cv,lr,37,0.918918918918919,0.9153846153846154,0.9206349206349206,1.0,{'C': np.float64(3.7275937203149416)},0.17
+dermatology,cv-r1-f1,cv,rf,37,0.972972972972973,0.9781818181818182,0.9722222222222223,0.9991039426523297,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.74
+dermatology,cv-r1-f1,cv,xgb,37,0.8918918918918919,0.8820279720279719,0.8928571428571429,0.9992063492063492,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.38
+dermatology,cv-r1-f1,cv,lgbm,37,0.918918918918919,0.9153846153846154,0.9206349206349206,0.9991039426523297,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.27
+dermatology,cv-r1-f1,cv,catboost,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.45
+dermatology,cv-r1-f1,cv,mlp,37,0.918918918918919,0.91,0.9166666666666666,0.9865815412186381,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.78
+dermatology,cv-r1-f2,cv,lr,37,0.972972972972973,0.9686609686609687,0.9666666666666667,1.0,{'C': np.float64(3.7275937203149416)},0.16
+dermatology,cv-r1-f2,cv,rf,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9950828853046595,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.63
+dermatology,cv-r1-f2,cv,xgb,37,0.972972972972973,0.9686609686609687,0.9666666666666667,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.41
+dermatology,cv-r1-f2,cv,lgbm,37,0.972972972972973,0.9686609686609687,0.9666666666666667,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.25
+dermatology,cv-r1-f2,cv,catboost,37,0.972972972972973,0.9686609686609687,0.9666666666666667,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.4
+dermatology,cv-r1-f2,cv,mlp,37,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (128,), 'alpha': 1e-05, 'learning_rate_init': 0.003}",0.77
+dermatology,cv-r1-f3,cv,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(3.7275937203149416)},0.16
+dermatology,cv-r1-f3,cv,rf,37,1.0,1.0,1.0,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.6
+dermatology,cv-r1-f3,cv,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 5, 'subsample': 1.0, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.34
+dermatology,cv-r1-f3,cv,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.26
+dermatology,cv-r1-f3,cv,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.29
+dermatology,cv-r1-f3,cv,mlp,37,0.972972972972973,0.9696969696969697,0.9722222222222223,0.996415770609319,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.71
+dermatology,cv-r1-f4,cv,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(3.7275937203149416)},0.17
+dermatology,cv-r1-f4,cv,rf,37,0.9459459459459459,0.9535094535094535,0.9515151515151515,0.9994172494172494,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.6
+dermatology,cv-r1-f4,cv,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.39
+dermatology,cv-r1-f4,cv,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.35
+dermatology,cv-r1-f4,cv,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.33
+dermatology,cv-r1-f4,cv,mlp,37,0.8918918918918919,0.8690476190476191,0.8722222222222222,0.9913530465949821,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.73
+dermatology,cv-r1-f5,cv,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(3.7275937203149416)},0.17
+dermatology,cv-r1-f5,cv,rf,37,1.0,1.0,1.0,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.43
+dermatology,cv-r1-f5,cv,xgb,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.39
+dermatology,cv-r1-f5,cv,lgbm,37,0.972972972972973,0.9720279720279721,0.9722222222222223,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.34
+dermatology,cv-r1-f5,cv,catboost,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.26
+dermatology,cv-r1-f5,cv,mlp,37,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.69
+dermatology,cv-r1-f6,cv,lr,36,0.9166666666666666,0.8901098901098901,0.888888888888889,0.9888599537037037,{'C': np.float64(3.7275937203149416)},0.14
+dermatology,cv-r1-f6,cv,rf,36,0.9444444444444444,0.9305555555555557,0.9305555555555557,0.9968460648148149,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': None}",6.49
+dermatology,cv-r1-f6,cv,xgb,36,0.9444444444444444,0.9305555555555557,0.9305555555555557,0.9977719907407407,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.4
+dermatology,cv-r1-f6,cv,lgbm,36,0.9444444444444444,0.9305555555555557,0.9305555555555557,0.9946180555555556,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.31
+dermatology,cv-r1-f6,cv,catboost,36,0.9444444444444444,0.9305555555555557,0.9305555555555557,0.9968460648148149,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.3
+dermatology,cv-r1-f6,cv,mlp,36,0.9722222222222222,0.9633699633699635,0.9583333333333334,0.9981481481481481,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.9
+dermatology,cv-r1-f7,cv,lr,36,1.0,1.0,1.0,1.0,{'C': np.float64(3.7275937203149416)},0.15
+dermatology,cv-r1-f7,cv,rf,36,0.9444444444444444,0.9203703703703704,0.938888888888889,0.9969235364396655,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.45
+dermatology,cv-r1-f7,cv,xgb,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,0.9990740740740741,"{'learning_rate': 0.3, 'max_depth': 3, 'subsample': 1.0, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.35
+dermatology,cv-r1-f7,cv,lgbm,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,0.9970728793309439,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.29
+dermatology,cv-r1-f7,cv,catboost,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,0.9990740740740741,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.32
+dermatology,cv-r1-f7,cv,mlp,36,0.9722222222222222,0.9776021080368906,0.9722222222222223,0.9952210274790919,"{'hidden_layer_sizes': (128,), 'alpha': 1e-05, 'learning_rate_init': 0.003}",0.95
+dermatology,cv-r1-f8,cv,lr,36,1.0,1.0,1.0,1.0,{'C': np.float64(100.0)},0.15
+dermatology,cv-r1-f8,cv,rf,36,1.0,1.0,1.0,1.0,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.63
+dermatology,cv-r1-f8,cv,xgb,36,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.38
+dermatology,cv-r1-f8,cv,lgbm,36,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.33
+dermatology,cv-r1-f8,cv,catboost,36,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.39
+dermatology,cv-r1-f8,cv,mlp,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,0.9949223416965353,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.75
+dermatology,cv-r1-f9,cv,lr,36,0.9444444444444444,0.938888888888889,0.938888888888889,0.9919952210274792,{'C': np.float64(3.7275937203149416)},0.15
+dermatology,cv-r1-f9,cv,rf,36,0.9722222222222222,0.9696969696969697,0.9722222222222223,0.9949223416965353,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.51
+dermatology,cv-r1-f9,cv,xgb,36,0.9166666666666666,0.905982905982906,0.9055555555555556,0.9919952210274792,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.36
+dermatology,cv-r1-f9,cv,lgbm,36,0.9444444444444444,0.938888888888889,0.938888888888889,0.9929211469534049,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.33
+dermatology,cv-r1-f9,cv,catboost,36,0.9166666666666666,0.905982905982906,0.9055555555555556,0.9939964157706093,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.44
+dermatology,cv-r1-f9,cv,mlp,36,0.9166666666666666,0.9090909090909092,0.9111111111111111,0.9919952210274792,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.61
+dermatology,cv-r2-f0,cv,lr,37,0.972972972972973,0.9720279720279721,0.9761904761904763,0.9973710317460318,{'C': np.float64(0.7196856730011522)},0.17
+dermatology,cv-r2-f0,cv,rf,37,0.9459459459459459,0.942857142857143,0.942857142857143,0.9971230158730159,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.31
+dermatology,cv-r2-f0,cv,xgb,37,0.9459459459459459,0.942857142857143,0.942857142857143,0.9981646825396826,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.42
+dermatology,cv-r2-f0,cv,lgbm,37,0.9459459459459459,0.942857142857143,0.942857142857143,0.9981646825396826,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.32
+dermatology,cv-r2-f0,cv,catboost,37,0.9459459459459459,0.942857142857143,0.942857142857143,0.9981646825396826,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.4
+dermatology,cv-r2-f0,cv,mlp,37,0.9459459459459459,0.9444444444444445,0.9523809523809524,0.9947916666666666,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.8
+dermatology,cv-r2-f1,cv,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(3.7275937203149416)},0.16
+dermatology,cv-r2-f1,cv,rf,37,1.0,1.0,1.0,1.0,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.59
+dermatology,cv-r2-f1,cv,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.31
+dermatology,cv-r2-f1,cv,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.27
+dermatology,cv-r2-f1,cv,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.3
+dermatology,cv-r2-f1,cv,mlp,37,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.87
+dermatology,cv-r2-f2,cv,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(0.7196856730011522)},0.16
+dermatology,cv-r2-f2,cv,rf,37,1.0,1.0,1.0,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.44
+dermatology,cv-r2-f2,cv,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.35
+dermatology,cv-r2-f2,cv,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.31
+dermatology,cv-r2-f2,cv,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.31
+dermatology,cv-r2-f2,cv,mlp,37,0.9459459459459459,0.9388888888888888,0.9444444444444443,1.0,"{'hidden_layer_sizes': (128,), 'alpha': 1e-05, 'learning_rate_init': 0.003}",0.78
+dermatology,cv-r2-f3,cv,lr,37,0.9459459459459459,0.945959595959596,0.951388888888889,0.9980622759856631,{'C': np.float64(3.7275937203149416)},0.15
+dermatology,cv-r2-f3,cv,rf,37,0.9459459459459459,0.9439320743668569,0.938888888888889,0.9971662186379927,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.46
+dermatology,cv-r2-f3,cv,xgb,37,0.9459459459459459,0.9434343434343435,0.951388888888889,0.9968031609195402,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.34
+dermatology,cv-r2-f3,cv,lgbm,37,0.9459459459459459,0.9434343434343435,0.951388888888889,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.36
+dermatology,cv-r2-f3,cv,catboost,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.28
+dermatology,cv-r2-f3,cv,mlp,37,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.83
+dermatology,cv-r2-f4,cv,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(3.7275937203149416)},0.15
+dermatology,cv-r2-f4,cv,rf,37,0.972972972972973,0.9515151515151515,0.9722222222222223,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.37
+dermatology,cv-r2-f4,cv,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.37
+dermatology,cv-r2-f4,cv,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.34
+dermatology,cv-r2-f4,cv,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.46
+dermatology,cv-r2-f4,cv,mlp,37,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.64
+dermatology,cv-r2-f5,cv,lr,37,0.972972972972973,0.9686609686609687,0.9666666666666667,1.0,{'C': np.float64(3.7275937203149416)},0.16
+dermatology,cv-r2-f5,cv,rf,37,1.0,1.0,1.0,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.48
+dermatology,cv-r2-f5,cv,xgb,37,0.972972972972973,0.9686609686609687,0.9666666666666667,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.36
+dermatology,cv-r2-f5,cv,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.3
+dermatology,cv-r2-f5,cv,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.33
+dermatology,cv-r2-f5,cv,mlp,37,0.972972972972973,0.9686609686609687,0.9666666666666667,1.0,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.78
+dermatology,cv-r2-f6,cv,lr,36,0.9722222222222222,0.9663299663299663,0.9722222222222223,0.9977719907407407,{'C': np.float64(0.7196856730011522)},0.14
+dermatology,cv-r2-f6,cv,rf,36,0.9722222222222222,0.9737373737373738,0.9722222222222223,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.5
+dermatology,cv-r2-f6,cv,xgb,36,0.9166666666666666,0.9017676767676767,0.9027777777777777,0.9936921296296296,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.36
+dermatology,cv-r2-f6,cv,lgbm,36,0.9722222222222222,0.9663299663299663,0.9722222222222223,0.9977719907407407,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.3
+dermatology,cv-r2-f6,cv,catboost,36,0.9444444444444444,0.9305555555555557,0.9305555555555557,0.9955439814814815,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.36
+dermatology,cv-r2-f6,cv,mlp,36,0.8888888888888888,0.861111111111111,0.861111111111111,0.9842303240740741,"{'hidden_layer_sizes': (128,), 'alpha': 0.01, 'learning_rate_init': 0.01}",0.86
+dermatology,cv-r2-f7,cv,lr,36,1.0,1.0,1.0,1.0,{'C': np.float64(3.7275937203149416)},0.15
+dermatology,cv-r2-f7,cv,rf,36,0.9722222222222222,0.9776021080368906,0.9722222222222223,0.9990740740740741,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': None}",6.51
+dermatology,cv-r2-f7,cv,xgb,36,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 5, 'subsample': 1.0, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.34
+dermatology,cv-r2-f7,cv,lgbm,36,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.24
+dermatology,cv-r2-f7,cv,catboost,36,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.39
+dermatology,cv-r2-f7,cv,mlp,36,0.9444444444444444,0.9464573268921095,0.938888888888889,0.9961469534050179,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.88
+dermatology,cv-r2-f8,cv,lr,36,0.9444444444444444,0.9388888888888888,0.9444444444444443,0.9979988052568697,{'C': np.float64(3.7275937203149416)},0.14
+dermatology,cv-r2-f8,cv,rf,36,0.9444444444444444,0.9203703703703704,0.938888888888889,0.9930704898446834,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.54
+dermatology,cv-r2-f8,cv,xgb,36,0.9166666666666666,0.9090909090909092,0.9111111111111111,0.9930704898446834,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.29
+dermatology,cv-r2-f8,cv,lgbm,36,0.9166666666666666,0.9060606060606061,0.9111111111111111,0.9950716845878137,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.23
+dermatology,cv-r2-f8,cv,catboost,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,0.9919952210274792,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.45
+dermatology,cv-r2-f8,cv,mlp,36,0.9166666666666666,0.9060606060606061,0.9111111111111111,0.9847670250896057,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.76
+dermatology,cv-r2-f9,cv,lr,36,1.0,1.0,1.0,1.0,{'C': np.float64(3.7275937203149416)},0.14
+dermatology,cv-r2-f9,cv,rf,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,0.9917712066905615,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.62
+dermatology,cv-r2-f9,cv,xgb,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,1.0,"{'learning_rate': 0.3, 'max_depth': 3, 'subsample': 1.0, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.32
+dermatology,cv-r2-f9,cv,lgbm,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.31
+dermatology,cv-r2-f9,cv,catboost,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.28
+dermatology,cv-r2-f9,cv,mlp,36,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.7
+dermatology,cv-r3-f0,cv,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(0.7196856730011522)},0.13
+dermatology,cv-r3-f0,cv,rf,37,0.972972972972973,0.9538461538461539,0.9761904761904763,0.9992063492063492,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': None}",6.52
+dermatology,cv-r3-f0,cv,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 3, 'subsample': 1.0, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.33
+dermatology,cv-r3-f0,cv,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.31
+dermatology,cv-r3-f0,cv,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 3.0}",6.19
+dermatology,cv-r3-f0,cv,mlp,37,0.972972972972973,0.9703703703703704,0.9666666666666667,0.9937003968253969,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.7
+dermatology,cv-r3-f1,cv,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(3.7275937203149416)},0.17
+dermatology,cv-r3-f1,cv,rf,37,1.0,1.0,1.0,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.47
+dermatology,cv-r3-f1,cv,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.35
+dermatology,cv-r3-f1,cv,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.3
+dermatology,cv-r3-f1,cv,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.27
+dermatology,cv-r3-f1,cv,mlp,37,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.68
+dermatology,cv-r3-f2,cv,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(0.7196856730011522)},0.14
+dermatology,cv-r3-f2,cv,rf,37,1.0,1.0,1.0,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.46
+dermatology,cv-r3-f2,cv,xgb,37,0.972972972972973,0.9696969696969697,0.9722222222222223,0.9991039426523297,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.34
+dermatology,cv-r3-f2,cv,lgbm,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.24
+dermatology,cv-r3-f2,cv,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.35
+dermatology,cv-r3-f2,cv,mlp,37,0.972972972972973,0.9696969696969697,0.9722222222222223,0.996415770609319,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.83
+dermatology,cv-r3-f3,cv,lr,37,0.9459459459459459,0.9345238095238096,0.9333333333333332,0.9909162186379928,{'C': np.float64(3.7275937203149416)},0.14
+dermatology,cv-r3-f3,cv,rf,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9980622759856631,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.48
+dermatology,cv-r3-f3,cv,xgb,37,0.9459459459459459,0.9345238095238096,0.9333333333333332,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.33
+dermatology,cv-r3-f3,cv,lgbm,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9989583333333334,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.22
+dermatology,cv-r3-f3,cv,catboost,37,0.972972972972973,0.9686609686609687,0.9666666666666667,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.29
+dermatology,cv-r3-f3,cv,mlp,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9989583333333334,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.64
+dermatology,cv-r3-f4,cv,lr,37,0.9459459459459459,0.9388888888888888,0.9444444444444443,1.0,{'C': np.float64(3.7275937203149416)},0.16
+dermatology,cv-r3-f4,cv,rf,37,0.9459459459459459,0.8942687747035573,0.888888888888889,0.9976190476190476,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': None}",6.48
+dermatology,cv-r3-f4,cv,xgb,37,0.9459459459459459,0.9388888888888888,0.9444444444444443,1.0,"{'learning_rate': 0.3, 'max_depth': 5, 'subsample': 1.0, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.34
+dermatology,cv-r3-f4,cv,lgbm,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.27
+dermatology,cv-r3-f4,cv,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.35
+dermatology,cv-r3-f4,cv,mlp,37,0.9459459459459459,0.9388888888888888,0.9444444444444443,0.9989583333333334,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.84
+dermatology,cv-r3-f5,cv,lr,37,0.918918918918919,0.913053613053613,0.9166666666666666,0.9943324372759856,{'C': np.float64(100.0)},0.16
+dermatology,cv-r3-f5,cv,rf,37,0.9459459459459459,0.9404040404040405,0.9444444444444443,0.981714829749104,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.49
+dermatology,cv-r3-f5,cv,xgb,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.33
+dermatology,cv-r3-f5,cv,lgbm,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.23
+dermatology,cv-r3-f5,cv,catboost,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.26
+dermatology,cv-r3-f5,cv,mlp,37,0.9459459459459459,0.9497354497354497,0.9515151515151515,0.9971662186379927,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.81
+dermatology,cv-r3-f6,cv,lr,36,0.9166666666666666,0.8901098901098901,0.888888888888889,0.9955439814814815,{'C': np.float64(0.7196856730011522)},0.16
+dermatology,cv-r3-f6,cv,rf,36,0.9722222222222222,0.9663299663299663,0.9722222222222223,1.0,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': None}",6.61
+dermatology,cv-r3-f6,cv,xgb,36,0.9444444444444444,0.9305555555555557,0.9305555555555557,0.9977719907407407,"{'learning_rate': 0.03, 'max_depth': 3, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 1.0}",1.36
+dermatology,cv-r3-f6,cv,lgbm,36,0.9444444444444444,0.9305555555555557,0.9305555555555557,0.9977719907407407,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.25
+dermatology,cv-r3-f6,cv,catboost,36,0.9444444444444444,0.9305555555555557,0.9305555555555557,0.9955439814814815,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.27
+dermatology,cv-r3-f6,cv,mlp,36,0.9166666666666666,0.8901098901098901,0.888888888888889,0.9946180555555556,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.7
+dermatology,cv-r3-f7,cv,lr,36,0.9444444444444444,0.938888888888889,0.938888888888889,0.9979988052568697,{'C': np.float64(3.7275937203149416)},0.15
+dermatology,cv-r3-f7,cv,rf,36,0.9444444444444444,0.9497354497354497,0.9515151515151515,0.9949223416965353,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.55
+dermatology,cv-r3-f7,cv,xgb,36,0.9444444444444444,0.938888888888889,0.938888888888889,0.9979988052568697,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.28
+dermatology,cv-r3-f7,cv,lgbm,36,0.9444444444444444,0.938888888888889,0.938888888888889,0.9979988052568697,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.26
+dermatology,cv-r3-f7,cv,catboost,36,0.9444444444444444,0.938888888888889,0.938888888888889,0.9979988052568697,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.32
+dermatology,cv-r3-f7,cv,mlp,36,0.9444444444444444,0.938888888888889,0.938888888888889,0.9979988052568697,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.84
+dermatology,cv-r3-f8,cv,lr,36,0.9444444444444444,0.9442501942501943,0.9484126984126985,1.0,{'C': np.float64(3.7275937203149416)},0.16
+dermatology,cv-r3-f8,cv,rf,36,0.9444444444444444,0.9496300800648627,0.9484126984126985,1.0,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.76
+dermatology,cv-r3-f8,cv,xgb,36,0.9444444444444444,0.9417249417249418,0.9484126984126985,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.37
+dermatology,cv-r3-f8,cv,lgbm,36,0.9722222222222222,0.9720279720279721,0.9761904761904763,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.32
+dermatology,cv-r3-f8,cv,catboost,36,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.42
+dermatology,cv-r3-f8,cv,mlp,36,0.9722222222222222,0.9776021080368906,0.9722222222222223,1.0,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.7
+dermatology,cv-r3-f9,cv,lr,36,0.9722222222222222,0.9696969696969697,0.9722222222222223,0.9979988052568697,{'C': np.float64(0.7196856730011522)},0.15
+dermatology,cv-r3-f9,cv,rf,36,0.8888888888888888,0.8833260137607963,0.8777777777777778,0.9918458781362007,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': None}",6.75
+dermatology,cv-r3-f9,cv,xgb,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,0.9979988052568697,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.41
+dermatology,cv-r3-f9,cv,lgbm,36,0.9166666666666666,0.9090909090909092,0.9111111111111111,0.9959976105137396,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.3
+dermatology,cv-r3-f9,cv,catboost,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,0.9939964157706093,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.34
+dermatology,cv-r3-f9,cv,mlp,36,0.9166666666666666,0.905982905982906,0.9166666666666666,0.9941457586618877,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.63
+dermatology,cv-r4-f0,cv,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(3.7275937203149416)},0.17
+dermatology,cv-r4-f0,cv,rf,37,1.0,1.0,1.0,1.0,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': None}",6.69
+dermatology,cv-r4-f0,cv,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.41
+dermatology,cv-r4-f0,cv,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.32
+dermatology,cv-r4-f0,cv,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.37
+dermatology,cv-r4-f0,cv,mlp,37,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (128,), 'alpha': 0.01, 'learning_rate_init': 0.01}",0.84
+dermatology,cv-r4-f1,cv,lr,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9980622759856631,{'C': np.float64(0.7196856730011522)},0.16
+dermatology,cv-r4-f1,cv,rf,37,1.0,1.0,1.0,1.0,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': None}",6.81
+dermatology,cv-r4-f1,cv,xgb,37,0.9459459459459459,0.938888888888889,0.938888888888889,0.9980622759856631,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.36
+dermatology,cv-r4-f1,cv,lgbm,37,0.972972972972973,0.9686609686609687,0.9666666666666667,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.29
+dermatology,cv-r4-f1,cv,catboost,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9989583333333334,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.45
+dermatology,cv-r4-f1,cv,mlp,37,0.9459459459459459,0.938888888888889,0.938888888888889,0.9934363799283155,"{'hidden_layer_sizes': (128,), 'alpha': 0.01, 'learning_rate_init': 0.01}",0.73
+dermatology,cv-r4-f2,cv,lr,37,0.972972972972973,0.9686609686609687,0.9666666666666667,1.0,{'C': np.float64(3.7275937203149416)},0.15
+dermatology,cv-r4-f2,cv,rf,37,0.972972972972973,0.9686609686609687,0.9666666666666667,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.61
+dermatology,cv-r4-f2,cv,xgb,37,0.972972972972973,0.9686609686609687,0.9666666666666667,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.36
+dermatology,cv-r4-f2,cv,lgbm,37,0.972972972972973,0.9686609686609687,0.9666666666666667,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.23
+dermatology,cv-r4-f2,cv,catboost,37,0.972972972972973,0.9686609686609687,0.9666666666666667,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.44
+dermatology,cv-r4-f2,cv,mlp,37,0.9459459459459459,0.9455128205128206,0.9333333333333332,0.9927083333333333,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.76
+dermatology,cv-r4-f3,cv,lr,37,0.972972972972973,0.9696969696969697,0.9722222222222223,0.9991039426523297,{'C': np.float64(0.7196856730011522)},0.15
+dermatology,cv-r4-f3,cv,rf,37,0.972972972972973,0.9776021080368906,0.9722222222222223,1.0,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.74
+dermatology,cv-r4-f3,cv,xgb,37,0.9459459459459459,0.9442687747035574,0.9444444444444443,1.0,"{'learning_rate': 0.03, 'max_depth': 3, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 1.0}",1.41
+dermatology,cv-r4-f3,cv,lgbm,37,0.9459459459459459,0.9442687747035574,0.9444444444444443,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.31
+dermatology,cv-r4-f3,cv,catboost,37,0.9459459459459459,0.9442687747035574,0.9444444444444443,1.0,"{'depth': 6, 'learning_rate': 0.3, 'l2_leaf_reg': 10.0}",6.41
+dermatology,cv-r4-f3,cv,mlp,37,0.918918918918919,0.9094202898550726,0.9166666666666666,0.9979166666666667,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.73
+dermatology,cv-r4-f4,cv,lr,37,0.9459459459459459,0.9427350427350428,0.9458333333333333,0.9989583333333334,{'C': np.float64(3.7275937203149416)},0.12
+dermatology,cv-r4-f4,cv,rf,37,0.972972972972973,0.9737373737373738,0.9791666666666666,1.0,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.75
+dermatology,cv-r4-f4,cv,xgb,37,0.9459459459459459,0.9423983423983424,0.9458333333333333,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.38
+dermatology,cv-r4-f4,cv,lgbm,37,0.9459459459459459,0.9427350427350428,0.9458333333333333,0.9989583333333334,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.28
+dermatology,cv-r4-f4,cv,catboost,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9989583333333334,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.22
+dermatology,cv-r4-f4,cv,mlp,37,0.918918918918919,0.8952380952380952,0.9,0.9940412186379929,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.64
+dermatology,cv-r4-f5,cv,lr,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,{'C': np.float64(0.7196856730011522)},0.16
+dermatology,cv-r4-f5,cv,rf,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9980622759856631,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.6
+dermatology,cv-r4-f5,cv,xgb,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9980622759856631,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.39
+dermatology,cv-r4-f5,cv,lgbm,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9980622759856631,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.29
+dermatology,cv-r4-f5,cv,catboost,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9961245519713261,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.33
+dermatology,cv-r4-f5,cv,mlp,37,0.9459459459459459,0.9345238095238096,0.9333333333333332,0.9980622759856631,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.76
+dermatology,cv-r4-f6,cv,lr,36,0.9722222222222222,0.9663299663299663,0.9722222222222223,1.0,{'C': np.float64(3.7275937203149416)},0.16
+dermatology,cv-r4-f6,cv,rf,36,0.9166666666666666,0.8862914862914862,0.9027777777777777,0.9862557870370371,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.6
+dermatology,cv-r4-f6,cv,xgb,36,0.9444444444444444,0.9355921855921857,0.9305555555555557,0.9981481481481481,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.34
+dermatology,cv-r4-f6,cv,lgbm,36,0.9444444444444444,0.9355921855921857,0.9305555555555557,0.9946180555555556,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.32
+dermatology,cv-r4-f6,cv,catboost,36,0.9722222222222222,0.9633699633699635,0.9583333333333334,0.9959201388888889,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.24
+dermatology,cv-r4-f6,cv,mlp,36,0.8888888888888888,0.882070707070707,0.8888888888888888,0.994994212962963,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.81
+dermatology,cv-r4-f7,cv,lr,36,1.0,1.0,1.0,1.0,{'C': np.float64(3.7275937203149416)},0.16
+dermatology,cv-r4-f7,cv,rf,36,0.9722222222222222,0.9742351046698872,0.9666666666666667,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.65
+dermatology,cv-r4-f7,cv,xgb,36,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.39
+dermatology,cv-r4-f7,cv,lgbm,36,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.33
+dermatology,cv-r4-f7,cv,catboost,36,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.43
+dermatology,cv-r4-f7,cv,mlp,36,0.9722222222222222,0.9696969696969697,0.9722222222222223,0.9930704898446834,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.61
+dermatology,cv-r4-f8,cv,lr,36,0.9444444444444444,0.9388888888888888,0.9444444444444443,0.9961469534050179,{'C': np.float64(100.0)},0.15
+dermatology,cv-r4-f8,cv,rf,36,0.9722222222222222,0.9696969696969697,0.9722222222222223,0.9970728793309438,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.65
+dermatology,cv-r4-f8,cv,xgb,36,0.9722222222222222,0.9696969696969697,0.9722222222222223,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.35
+dermatology,cv-r4-f8,cv,lgbm,36,0.9444444444444444,0.9388888888888888,0.9444444444444443,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.27
+dermatology,cv-r4-f8,cv,catboost,36,0.9722222222222222,0.9696969696969697,0.9722222222222223,0.9979988052568697,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.42
+dermatology,cv-r4-f8,cv,mlp,36,0.9444444444444444,0.938888888888889,0.938888888888889,0.9919952210274792,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.7
+dermatology,cv-r4-f9,cv,lr,36,1.0,1.0,1.0,1.0,{'C': np.float64(3.7275937203149416)},0.15
+dermatology,cv-r4-f9,cv,rf,36,1.0,1.0,1.0,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.65
+dermatology,cv-r4-f9,cv,xgb,36,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.32
+dermatology,cv-r4-f9,cv,lgbm,36,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.32
+dermatology,cv-r4-f9,cv,catboost,36,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.38
+dermatology,cv-r4-f9,cv,mlp,36,0.9166666666666666,0.8952380952380952,0.9,0.9919952210274792,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.62
+dermatology,cv-r5-f0,cv,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(0.7196856730011522)},0.17
+dermatology,cv-r5-f0,cv,rf,37,1.0,1.0,1.0,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.49
+dermatology,cv-r5-f0,cv,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.03, 'max_depth': 3, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 1.0}",1.37
+dermatology,cv-r5-f0,cv,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.34
+dermatology,cv-r5-f0,cv,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",5.97
+dermatology,cv-r5-f0,cv,mlp,37,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.7
+dermatology,cv-r5-f1,cv,lr,37,0.9459459459459459,0.938888888888889,0.938888888888889,0.9980622759856631,{'C': np.float64(0.7196856730011522)},0.15
+dermatology,cv-r5-f1,cv,rf,37,0.918918918918919,0.8766666666666668,0.8555555555555556,0.9971662186379927,"{'max_features': 'log2', 'min_samples_leaf': 1, 'max_depth': None}",6.38
+dermatology,cv-r5-f1,cv,xgb,37,0.9459459459459459,0.938888888888889,0.938888888888889,0.9961245519713261,"{'learning_rate': 0.03, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 1.0}",1.37
+dermatology,cv-r5-f1,cv,lgbm,37,0.9459459459459459,0.938888888888889,0.938888888888889,0.9952284946236559,"{'learning_rate': 0.03, 'num_leaves': 7, 'min_child_samples': 50, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.26
+dermatology,cv-r5-f1,cv,catboost,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9980622759856631,"{'depth': 6, 'learning_rate': 0.03, 'l2_leaf_reg': 1.0}",5.95
+dermatology,cv-r5-f1,cv,mlp,37,0.918918918918919,0.9090909090909092,0.9111111111111111,0.9925403225806452,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.57
+dermatology,cv-r5-f2,cv,lr,37,0.972972972972973,0.9720279720279721,0.9761904761904763,1.0,{'C': np.float64(3.7275937203149416)},0.16
+dermatology,cv-r5-f2,cv,rf,37,0.972972972972973,0.9720279720279721,0.9761904761904763,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.33
+dermatology,cv-r5-f2,cv,xgb,37,0.972972972972973,0.9720279720279721,0.9761904761904763,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.37
+dermatology,cv-r5-f2,cv,lgbm,37,0.972972972972973,0.9720279720279721,0.9761904761904763,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.34
+dermatology,cv-r5-f2,cv,catboost,37,0.972972972972973,0.9720279720279721,0.9761904761904763,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",5.83
+dermatology,cv-r5-f2,cv,mlp,37,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.74
+dermatology,cv-r5-f3,cv,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(0.7196856730011522)},0.16
+dermatology,cv-r5-f3,cv,rf,37,0.9459459459459459,0.9257502561850388,0.938888888888889,0.9991039426523297,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.47
+dermatology,cv-r5-f3,cv,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 3, 'subsample': 1.0, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.34
+dermatology,cv-r5-f3,cv,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.34
+dermatology,cv-r5-f3,cv,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.03
+dermatology,cv-r5-f3,cv,mlp,37,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.76
+dermatology,cv-r5-f4,cv,lr,37,0.9459459459459459,0.938888888888889,0.938888888888889,0.9980622759856631,{'C': np.float64(3.7275937203149416)},0.15
+dermatology,cv-r5-f4,cv,rf,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9950828853046595,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': None}",6.54
+dermatology,cv-r5-f4,cv,xgb,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9971662186379927,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.3
+dermatology,cv-r5-f4,cv,lgbm,37,0.9459459459459459,0.938888888888889,0.938888888888889,0.9912074372759857,"{'learning_rate': 0.1, 'num_leaves': 31, 'min_child_samples': 20, 'subsample': 0.7, 'colsample_bytree': 1.0}",1.28
+dermatology,cv-r5-f4,cv,catboost,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9952284946236559,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",5.94
+dermatology,cv-r5-f4,cv,mlp,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.71
+dermatology,cv-r5-f5,cv,lr,37,0.8918918918918919,0.8777777777777778,0.8777777777777778,0.9922491039426523,{'C': np.float64(0.7196856730011522)},0.15
+dermatology,cv-r5-f5,cv,rf,37,0.918918918918919,0.923972323972324,0.9237373737373736,0.98896729390681,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': None}",6.53
+dermatology,cv-r5-f5,cv,xgb,37,0.9459459459459459,0.938888888888889,0.938888888888889,0.993290770609319,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.37
+dermatology,cv-r5-f5,cv,lgbm,37,0.918918918918919,0.9101010101010102,0.9111111111111111,0.993290770609319,"{'learning_rate': 0.1, 'num_leaves': 31, 'min_child_samples': 20, 'subsample': 0.7, 'colsample_bytree': 1.0}",1.27
+dermatology,cv-r5-f5,cv,catboost,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9941868279569892,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.1
+dermatology,cv-r5-f5,cv,mlp,37,0.8648648648648649,0.8466497270845097,0.8444444444444444,0.9824148745519713,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.74
+dermatology,cv-r5-f6,cv,lr,36,0.9722222222222222,0.9663299663299663,0.9722222222222223,1.0,{'C': np.float64(3.7275937203149416)},0.14
+dermatology,cv-r5-f6,cv,rf,36,0.9722222222222222,0.9663299663299663,0.9722222222222223,0.9963831018518517,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.66
+dermatology,cv-r5-f6,cv,xgb,36,0.9722222222222222,0.9663299663299663,0.9722222222222223,0.9986979166666666,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.4
+dermatology,cv-r5-f6,cv,lgbm,36,0.9722222222222222,0.9663299663299663,0.9722222222222223,0.9986979166666666,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.31
+dermatology,cv-r5-f6,cv,catboost,36,0.9722222222222222,0.9663299663299663,0.9722222222222223,0.9986979166666666,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",5.83
+dermatology,cv-r5-f6,cv,mlp,36,0.9722222222222222,0.9663299663299663,0.9722222222222223,1.0,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.57
+dermatology,cv-r5-f7,cv,lr,36,1.0,1.0,1.0,1.0,{'C': np.float64(3.7275937203149416)},0.16
+dermatology,cv-r5-f7,cv,rf,36,0.9444444444444444,0.9442687747035574,0.9444444444444443,1.0,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.52
+dermatology,cv-r5-f7,cv,xgb,36,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.34
+dermatology,cv-r5-f7,cv,lgbm,36,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.33
+dermatology,cv-r5-f7,cv,catboost,36,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",5.98
+dermatology,cv-r5-f7,cv,mlp,36,0.9444444444444444,0.9464573268921095,0.938888888888889,0.986281633539698,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.72
+dermatology,cv-r5-f8,cv,lr,36,0.9166666666666666,0.905982905982906,0.9055555555555556,0.9929211469534049,{'C': np.float64(3.7275937203149416)},0.14
+dermatology,cv-r5-f8,cv,rf,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,0.9959976105137396,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.48
+dermatology,cv-r5-f8,cv,xgb,36,0.9444444444444444,0.9345238095238096,0.9333333333333332,1.0,"{'learning_rate': 0.03, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 1.0}",1.4
+dermatology,cv-r5-f8,cv,lgbm,36,0.9444444444444444,0.9345238095238096,0.9333333333333332,0.9959976105137396,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.3
+dermatology,cv-r5-f8,cv,catboost,36,0.9444444444444444,0.9345238095238096,0.9333333333333332,0.9959976105137396,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",5.87
+dermatology,cv-r5-f8,cv,mlp,36,0.9166666666666666,0.9081576635924461,0.9055555555555556,0.9916965352449223,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.68
+dermatology,cv-r5-f9,cv,lr,36,1.0,1.0,1.0,1.0,{'C': np.float64(3.7275937203149416)},0.14
+dermatology,cv-r5-f9,cv,rf,36,1.0,1.0,1.0,1.0,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.47
+dermatology,cv-r5-f9,cv,xgb,36,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.34
+dermatology,cv-r5-f9,cv,lgbm,36,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.26
+dermatology,cv-r5-f9,cv,catboost,36,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",5.96
+dermatology,cv-r5-f9,cv,mlp,36,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.58
+dermatology,cv-r6-f0,cv,lr,37,0.9459459459459459,0.9427350427350428,0.942857142857143,0.9979166666666667,{'C': np.float64(3.7275937203149416)},0.15
+dermatology,cv-r6-f0,cv,rf,37,0.918918918918919,0.9095279720279721,0.9095238095238095,0.9728422619047619,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': None}",6.57
+dermatology,cv-r6-f0,cv,xgb,37,0.918918918918919,0.9095279720279721,0.9095238095238095,0.9881448412698414,"{'learning_rate': 0.3, 'max_depth': 5, 'subsample': 1.0, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.32
+dermatology,cv-r6-f0,cv,lgbm,37,0.918918918918919,0.9095279720279721,0.9095238095238095,0.9866071428571429,"{'learning_rate': 0.1, 'num_leaves': 31, 'min_child_samples': 20, 'subsample': 0.7, 'colsample_bytree': 1.0}",1.27
+dermatology,cv-r6-f0,cv,catboost,37,0.9459459459459459,0.9375,0.9333333333333332,0.9942460317460317,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.03
+dermatology,cv-r6-f0,cv,mlp,37,0.918918918918919,0.9095279720279721,0.9095238095238095,0.9889384920634922,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.58
+dermatology,cv-r6-f1,cv,lr,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9980622759856631,{'C': np.float64(3.7275937203149416)},0.16
+dermatology,cv-r6-f1,cv,rf,37,0.972972972972973,0.9748148148148147,0.9666666666666667,1.0,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.56
+dermatology,cv-r6-f1,cv,xgb,37,0.972972972972973,0.9686609686609687,0.9666666666666667,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.39
+dermatology,cv-r6-f1,cv,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.29
+dermatology,cv-r6-f1,cv,catboost,37,0.972972972972973,0.9686609686609687,0.9666666666666667,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",5.93
+dermatology,cv-r6-f1,cv,mlp,37,0.972972972972973,0.9686609686609687,0.9666666666666667,1.0,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.7
+dermatology,cv-r6-f2,cv,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(100.0)},0.14
+dermatology,cv-r6-f2,cv,rf,37,0.972972972972973,0.979933110367893,0.986111111111111,1.0,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.33
+dermatology,cv-r6-f2,cv,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 5, 'subsample': 1.0, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.26
+dermatology,cv-r6-f2,cv,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.2
+dermatology,cv-r6-f2,cv,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.14
+dermatology,cv-r6-f2,cv,mlp,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.66
+dermatology,cv-r6-f3,cv,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(3.7275937203149416)},0.15
+dermatology,cv-r6-f3,cv,rf,37,1.0,1.0,1.0,1.0,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': None}",6.45
+dermatology,cv-r6-f3,cv,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.2
+dermatology,cv-r6-f3,cv,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.17
+dermatology,cv-r6-f3,cv,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.03
+dermatology,cv-r6-f3,cv,mlp,37,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.68
+dermatology,cv-r6-f4,cv,lr,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9980622759856631,{'C': np.float64(0.7196856730011522)},0.14
+dermatology,cv-r6-f4,cv,rf,37,0.9459459459459459,0.9464573268921095,0.938888888888889,0.9982078853046595,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.32
+dermatology,cv-r6-f4,cv,xgb,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9971662186379927,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.23
+dermatology,cv-r6-f4,cv,lgbm,37,0.918918918918919,0.9068627450980392,0.9055555555555556,0.9961245519713261,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.14
+dermatology,cv-r6-f4,cv,catboost,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9971662186379927,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 3.0}",6.06
+dermatology,cv-r6-f4,cv,mlp,37,0.9459459459459459,0.9442687747035574,0.9444444444444443,0.9883512544802867,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.52
+dermatology,cv-r6-f5,cv,lr,37,0.918918918918919,0.9188311688311689,0.9292929292929294,0.9917898745519714,{'C': np.float64(19.306977288832496)},0.12
+dermatology,cv-r6-f5,cv,rf,37,0.918918918918919,0.8848484848484848,0.9166666666666666,0.9944780465949821,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': None}",6.49
+dermatology,cv-r6-f5,cv,xgb,37,0.9459459459459459,0.9388888888888888,0.9444444444444443,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.18
+dermatology,cv-r6-f5,cv,lgbm,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.18
+dermatology,cv-r6-f5,cv,catboost,37,0.972972972972973,0.9696969696969697,0.9722222222222223,0.9991039426523297,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.07
+dermatology,cv-r6-f5,cv,mlp,37,0.9459459459459459,0.90689503732982,0.888888888888889,0.9982078853046595,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.003}",0.73
+dermatology,cv-r6-f6,cv,lr,36,0.9722222222222222,0.9663299663299663,0.9722222222222223,1.0,{'C': np.float64(3.7275937203149416)},0.14
+dermatology,cv-r6-f6,cv,rf,36,0.9722222222222222,0.9515151515151515,0.9722222222222223,0.9990740740740741,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.45
+dermatology,cv-r6-f6,cv,xgb,36,0.9722222222222222,0.9663299663299663,0.9722222222222223,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.22
+dermatology,cv-r6-f6,cv,lgbm,36,0.9722222222222222,0.9663299663299663,0.9722222222222223,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.13
+dermatology,cv-r6-f6,cv,catboost,36,0.9722222222222222,0.9663299663299663,0.9722222222222223,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.0
+dermatology,cv-r6-f6,cv,mlp,36,0.8333333333333334,0.7833333333333333,0.8194444444444443,0.9820023148148148,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.66
+dermatology,cv-r6-f7,cv,lr,36,0.9722222222222222,0.9696969696969697,0.9722222222222223,1.0,{'C': np.float64(3.7275937203149416)},0.16
+dermatology,cv-r6-f7,cv,rf,36,0.9722222222222222,0.9371980676328503,0.9166666666666666,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.34
+dermatology,cv-r6-f7,cv,xgb,36,0.9722222222222222,0.9696969696969697,0.9722222222222223,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.24
+dermatology,cv-r6-f7,cv,lgbm,36,0.9722222222222222,0.9696969696969697,0.9722222222222223,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.19
+dermatology,cv-r6-f7,cv,catboost,36,0.9722222222222222,0.9696969696969697,0.9722222222222223,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 3.0}",5.98
+dermatology,cv-r6-f7,cv,mlp,36,0.9444444444444444,0.9388888888888888,0.9444444444444443,1.0,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.71
+dermatology,cv-r6-f8,cv,lr,36,1.0,1.0,1.0,1.0,{'C': np.float64(0.7196856730011522)},0.14
+dermatology,cv-r6-f8,cv,rf,36,0.9722222222222222,0.9696969696969697,0.9722222222222223,1.0,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': None}",6.46
+dermatology,cv-r6-f8,cv,xgb,36,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.26
+dermatology,cv-r6-f8,cv,lgbm,36,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.2
+dermatology,cv-r6-f8,cv,catboost,36,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.08
+dermatology,cv-r6-f8,cv,mlp,36,0.9722222222222222,0.9696969696969697,0.9722222222222223,1.0,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.85
+dermatology,cv-r6-f9,cv,lr,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,1.0,{'C': np.float64(3.7275937203149416)},0.13
+dermatology,cv-r6-f9,cv,rf,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,1.0,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': None}",6.45
+dermatology,cv-r6-f9,cv,xgb,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.24
+dermatology,cv-r6-f9,cv,lgbm,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.18
+dermatology,cv-r6-f9,cv,catboost,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,0.9989247311827958,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",5.99
+dermatology,cv-r6-f9,cv,mlp,36,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.82
+dermatology,cv-r7-f0,cv,lr,37,0.9459459459459459,0.9444444444444445,0.9523809523809524,1.0,{'C': np.float64(0.7196856730011522)},0.14
+dermatology,cv-r7-f0,cv,rf,37,1.0,1.0,1.0,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.18
+dermatology,cv-r7-f0,cv,xgb,37,0.9459459459459459,0.9419191919191919,0.9523809523809524,0.9947420634920635,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.25
+dermatology,cv-r7-f0,cv,lgbm,37,0.918918918918919,0.9116161616161617,0.9285714285714285,0.9971230158730159,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.17
+dermatology,cv-r7-f0,cv,catboost,37,0.972972972972973,0.9720279720279721,0.9761904761904763,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",5.99
+dermatology,cv-r7-f0,cv,mlp,37,0.9459459459459459,0.942857142857143,0.942857142857143,0.9981646825396826,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.58
+dermatology,cv-r7-f1,cv,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(3.7275937203149416)},0.16
+dermatology,cv-r7-f1,cv,rf,37,1.0,1.0,1.0,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.27
+dermatology,cv-r7-f1,cv,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.26
+dermatology,cv-r7-f1,cv,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.27
+dermatology,cv-r7-f1,cv,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",5.95
+dermatology,cv-r7-f1,cv,mlp,37,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.67
+dermatology,cv-r7-f2,cv,lr,37,0.972972972972973,0.9686609686609687,0.9666666666666667,1.0,{'C': np.float64(3.7275937203149416)},0.15
+dermatology,cv-r7-f2,cv,rf,37,0.918918918918919,0.9132051282051282,0.9055555555555556,0.9512410394265234,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': None}",6.24
+dermatology,cv-r7-f2,cv,xgb,37,0.9459459459459459,0.9345238095238096,0.9333333333333332,0.9943324372759856,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.25
+dermatology,cv-r7-f2,cv,lgbm,37,0.9459459459459459,0.9345238095238096,0.9333333333333332,0.9962701612903225,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.16
+dermatology,cv-r7-f2,cv,catboost,37,0.9459459459459459,0.9345238095238096,0.9333333333333332,0.9962701612903225,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.05
+dermatology,cv-r7-f2,cv,mlp,37,0.918918918918919,0.9132051282051282,0.9055555555555556,0.9937275985663083,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.78
+dermatology,cv-r7-f3,cv,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(0.7196856730011522)},0.13
+dermatology,cv-r7-f3,cv,rf,37,0.972972972972973,0.9750445632798574,0.9722222222222223,1.0,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.4
+dermatology,cv-r7-f3,cv,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.26
+dermatology,cv-r7-f3,cv,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.2
+dermatology,cv-r7-f3,cv,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.01
+dermatology,cv-r7-f3,cv,mlp,37,0.918918918918919,0.9131239935587763,0.9055555555555556,0.9940412186379929,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.67
+dermatology,cv-r7-f4,cv,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(0.7196856730011522)},0.13
+dermatology,cv-r7-f4,cv,rf,37,0.9459459459459459,0.8942687747035573,0.888888888888889,0.9967229902713773,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': None}",6.06
+dermatology,cv-r7-f4,cv,xgb,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.24
+dermatology,cv-r7-f4,cv,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.16
+dermatology,cv-r7-f4,cv,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",5.81
+dermatology,cv-r7-f4,cv,mlp,37,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.6
+dermatology,cv-r7-f5,cv,lr,37,0.918918918918919,0.913947163947164,0.915079365079365,0.9940412186379929,{'C': np.float64(0.7196856730011522)},0.12
+dermatology,cv-r7-f5,cv,rf,37,0.8918918918918919,0.8910442214790041,0.8928571428571428,0.9794018817204302,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",5.93
+dermatology,cv-r7-f5,cv,xgb,37,0.918918918918919,0.913947163947164,0.915079365079365,0.9970206093189965,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.21
+dermatology,cv-r7-f5,cv,lgbm,37,0.9459459459459459,0.9442501942501943,0.9484126984126985,0.9980622759856631,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.19
+dermatology,cv-r7-f5,cv,catboost,37,0.972972972972973,0.9696969696969697,0.9722222222222223,0.9971662186379927,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 3.0}",5.85
+dermatology,cv-r7-f5,cv,mlp,37,0.8378378378378378,0.7824361628709456,0.7817460317460316,0.9950396825396824,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.001}",0.72
+dermatology,cv-r7-f6,cv,lr,36,0.9722222222222222,0.9633699633699635,0.9583333333333334,1.0,{'C': np.float64(0.7196856730011522)},0.16
+dermatology,cv-r7-f6,cv,rf,36,0.9444444444444444,0.9005680310028136,0.875,0.9956971677559913,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",5.91
+dermatology,cv-r7-f6,cv,xgb,36,0.9722222222222222,0.9633699633699635,0.9583333333333334,1.0,"{'learning_rate': 0.03, 'max_depth': 3, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 1.0}",1.25
+dermatology,cv-r7-f6,cv,lgbm,36,0.9722222222222222,0.9633699633699635,0.9583333333333334,0.9990740740740741,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.19
+dermatology,cv-r7-f6,cv,catboost,36,0.9722222222222222,0.9633699633699635,0.9583333333333334,0.9990740740740741,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",5.95
+dermatology,cv-r7-f6,cv,mlp,36,0.9444444444444444,0.9204592508940334,0.9305555555555555,0.9977719907407407,"{'hidden_layer_sizes': (128,), 'alpha': 0.0001, 'learning_rate_init': 0.003}",0.87
+dermatology,cv-r7-f7,cv,lr,36,0.9722222222222222,0.9696969696969697,0.9722222222222223,0.9990740740740741,{'C': np.float64(3.7275937203149416)},0.14
+dermatology,cv-r7-f7,cv,rf,36,0.9722222222222222,0.9696969696969697,0.9722222222222223,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",5.93
+dermatology,cv-r7-f7,cv,xgb,36,0.9722222222222222,0.9696969696969697,0.9722222222222223,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.28
+dermatology,cv-r7-f7,cv,lgbm,36,0.9722222222222222,0.9696969696969697,0.9722222222222223,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.14
+dermatology,cv-r7-f7,cv,catboost,36,0.9722222222222222,0.9696969696969697,0.9722222222222223,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",5.97
+dermatology,cv-r7-f7,cv,mlp,36,0.9722222222222222,0.9696969696969697,0.9722222222222223,1.0,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.77
+dermatology,cv-r7-f8,cv,lr,36,1.0,1.0,1.0,1.0,{'C': np.float64(19.306977288832496)},0.13
+dermatology,cv-r7-f8,cv,rf,36,1.0,1.0,1.0,1.0,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': None}",5.9
+dermatology,cv-r7-f8,cv,xgb,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,0.9950716845878137,"{'learning_rate': 0.3, 'max_depth': 3, 'subsample': 1.0, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.24
+dermatology,cv-r7-f8,cv,lgbm,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,1.0,"{'learning_rate': 0.1, 'num_leaves': 31, 'min_child_samples': 20, 'subsample': 0.7, 'colsample_bytree': 1.0}",1.24
+dermatology,cv-r7-f8,cv,catboost,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",5.98
+dermatology,cv-r7-f8,cv,mlp,36,0.9444444444444444,0.9388888888888888,0.9444444444444443,0.994295101553166,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.68
+dermatology,cv-r7-f9,cv,lr,36,1.0,1.0,1.0,1.0,{'C': np.float64(3.7275937203149416)},0.14
+dermatology,cv-r7-f9,cv,rf,36,1.0,1.0,1.0,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",5.87
+dermatology,cv-r7-f9,cv,xgb,36,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.2
+dermatology,cv-r7-f9,cv,lgbm,36,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.17
+dermatology,cv-r7-f9,cv,catboost,36,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.08
+dermatology,cv-r7-f9,cv,mlp,36,0.9722222222222222,0.9792429792429793,0.9848484848484849,0.9990740740740741,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.64
+dermatology,cv-r8-f0,cv,lr,37,0.9459459459459459,0.9465811965811967,0.9523809523809524,1.0,{'C': np.float64(3.7275937203149416)},0.16
+dermatology,cv-r8-f0,cv,rf,37,0.918918918918919,0.9186277490625318,0.919047619047619,0.9981646825396826,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",5.81
+dermatology,cv-r8-f0,cv,xgb,37,0.9459459459459459,0.9440559440559441,0.9523809523809524,0.9973710317460318,"{'learning_rate': 0.3, 'max_depth': 3, 'subsample': 1.0, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.2
+dermatology,cv-r8-f0,cv,lgbm,37,0.918918918918919,0.9164724164724164,0.9285714285714285,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.19
+dermatology,cv-r8-f0,cv,catboost,37,0.972972972972973,0.9720279720279721,0.9761904761904763,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.03
+dermatology,cv-r8-f0,cv,mlp,37,0.918918918918919,0.9209401709401709,0.9285714285714285,1.0,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.88
+dermatology,cv-r8-f1,cv,lr,37,0.918918918918919,0.9090909090909092,0.9111111111111111,0.9961245519713261,{'C': np.float64(3.7275937203149416)},0.15
+dermatology,cv-r8-f1,cv,rf,37,0.9459459459459459,0.947037037037037,0.938888888888889,0.9962701612903225,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",5.92
+dermatology,cv-r8-f1,cv,xgb,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9952284946236559,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.23
+dermatology,cv-r8-f1,cv,lgbm,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9952284946236559,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.12
+dermatology,cv-r8-f1,cv,catboost,37,0.9459459459459459,0.947037037037037,0.938888888888889,0.9941868279569892,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.13
+dermatology,cv-r8-f1,cv,mlp,37,0.972972972972973,0.9781818181818182,0.9722222222222223,0.9910394265232975,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.62
+dermatology,cv-r8-f2,cv,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(3.7275937203149416)},0.15
+dermatology,cv-r8-f2,cv,rf,37,1.0,1.0,1.0,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",5.86
+dermatology,cv-r8-f2,cv,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.23
+dermatology,cv-r8-f2,cv,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.15
+dermatology,cv-r8-f2,cv,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",5.87
+dermatology,cv-r8-f2,cv,mlp,37,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.53
+dermatology,cv-r8-f3,cv,lr,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,{'C': np.float64(0.7196856730011522)},0.14
+dermatology,cv-r8-f3,cv,rf,37,1.0,1.0,1.0,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",5.94
+dermatology,cv-r8-f3,cv,xgb,37,0.9459459459459459,0.9388888888888888,0.9444444444444443,0.9991039426523297,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.22
+dermatology,cv-r8-f3,cv,lgbm,37,0.9459459459459459,0.9388888888888888,0.9444444444444443,0.9971662186379927,"{'learning_rate': 0.1, 'num_leaves': 31, 'min_child_samples': 20, 'subsample': 0.7, 'colsample_bytree': 1.0}",1.13
+dermatology,cv-r8-f3,cv,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.07
+dermatology,cv-r8-f3,cv,mlp,37,0.972972972972973,0.9696969696969697,0.9722222222222223,0.9989583333333334,"{'hidden_layer_sizes': (128,), 'alpha': 1e-05, 'learning_rate_init': 0.003}",0.66
+dermatology,cv-r8-f4,cv,lr,37,0.9459459459459459,0.9345238095238096,0.9333333333333332,0.9880824372759857,{'C': np.float64(3.7275937203149416)},0.14
+dermatology,cv-r8-f4,cv,rf,37,1.0,1.0,1.0,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",5.89
+dermatology,cv-r8-f4,cv,xgb,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9971662186379927,"{'learning_rate': 0.3, 'max_depth': 5, 'subsample': 1.0, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.21
+dermatology,cv-r8-f4,cv,lgbm,37,0.972972972972973,0.9686609686609687,0.9666666666666667,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.15
+dermatology,cv-r8-f4,cv,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.07
+dermatology,cv-r8-f4,cv,mlp,37,0.9459459459459459,0.9345238095238096,0.9333333333333332,0.9870407706093189,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.85
+dermatology,cv-r8-f5,cv,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(3.7275937203149416)},0.13
+dermatology,cv-r8-f5,cv,rf,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9985103046594981,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",5.87
+dermatology,cv-r8-f5,cv,xgb,37,0.972972972972973,0.9686609686609687,0.9666666666666667,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.21
+dermatology,cv-r8-f5,cv,lgbm,37,0.972972972972973,0.9686609686609687,0.9666666666666667,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.19
+dermatology,cv-r8-f5,cv,catboost,37,0.972972972972973,0.9686609686609687,0.9666666666666667,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.08
+dermatology,cv-r8-f5,cv,mlp,37,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.63
+dermatology,cv-r8-f6,cv,lr,36,1.0,1.0,1.0,1.0,{'C': np.float64(0.7196856730011522)},0.13
+dermatology,cv-r8-f6,cv,rf,36,0.9722222222222222,0.9371980676328503,0.9166666666666666,1.0,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.08
+dermatology,cv-r8-f6,cv,xgb,36,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.31
+dermatology,cv-r8-f6,cv,lgbm,36,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.21
+dermatology,cv-r8-f6,cv,catboost,36,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.2
+dermatology,cv-r8-f6,cv,mlp,36,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.6
+dermatology,cv-r8-f7,cv,lr,36,0.9444444444444444,0.938888888888889,0.938888888888889,0.9959976105137396,{'C': np.float64(0.7196856730011522)},0.16
+dermatology,cv-r8-f7,cv,rf,36,0.9444444444444444,0.9203703703703704,0.938888888888889,0.9939217443249703,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",5.93
+dermatology,cv-r8-f7,cv,xgb,36,0.9166666666666666,0.905982905982906,0.9055555555555556,0.9941457586618877,"{'learning_rate': 0.3, 'max_depth': 3, 'subsample': 1.0, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.16
+dermatology,cv-r8-f7,cv,lgbm,36,0.9166666666666666,0.905982905982906,0.9055555555555556,0.9939964157706093,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 20, 'subsample': 0.7, 'colsample_bytree': 1.0}",1.12
+dermatology,cv-r8-f7,cv,catboost,36,0.9166666666666666,0.905982905982906,0.9055555555555556,0.9941457586618877,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.16
+dermatology,cv-r8-f7,cv,mlp,36,0.8888888888888888,0.8806324110671936,0.8833333333333333,0.9873655913978494,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.6
+dermatology,cv-r8-f8,cv,lr,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,1.0,{'C': np.float64(0.7196856730011522)},0.15
+dermatology,cv-r8-f8,cv,rf,36,1.0,1.0,1.0,1.0,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.03
+dermatology,cv-r8-f8,cv,xgb,36,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.24
+dermatology,cv-r8-f8,cv,lgbm,36,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.2
+dermatology,cv-r8-f8,cv,catboost,36,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.0
+dermatology,cv-r8-f8,cv,mlp,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,0.9950716845878137,"{'hidden_layer_sizes': (128,), 'alpha': 0.01, 'learning_rate_init': 0.01}",0.79
+dermatology,cv-r8-f9,cv,lr,36,1.0,1.0,1.0,1.0,{'C': np.float64(3.7275937203149416)},0.12
+dermatology,cv-r8-f9,cv,rf,36,1.0,1.0,1.0,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",5.79
+dermatology,cv-r8-f9,cv,xgb,36,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 3, 'subsample': 1.0, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.24
+dermatology,cv-r8-f9,cv,lgbm,36,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.2
+dermatology,cv-r8-f9,cv,catboost,36,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.0
+dermatology,cv-r8-f9,cv,mlp,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,1.0,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.59
+dermatology,cv-r9-f0,cv,lr,37,0.972972972972973,0.9720279720279721,0.9761904761904763,0.9979166666666667,{'C': np.float64(3.7275937203149416)},0.15
+dermatology,cv-r9-f0,cv,rf,37,0.9459459459459459,0.9423983423983424,0.942857142857143,0.9963293650793651,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.08
+dermatology,cv-r9-f0,cv,xgb,37,0.918918918918919,0.9148851148851148,0.919047619047619,0.9947420634920635,"{'learning_rate': 0.3, 'max_depth': 5, 'subsample': 1.0, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.19
+dermatology,cv-r9-f0,cv,lgbm,37,0.918918918918919,0.9148851148851148,0.919047619047619,0.9971230158730159,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.15
+dermatology,cv-r9-f0,cv,catboost,37,0.972972972972973,0.9703703703703704,0.9666666666666667,0.9971230158730159,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.03
+dermatology,cv-r9-f0,cv,mlp,37,0.9459459459459459,0.9427350427350428,0.942857142857143,0.9979166666666667,"{'hidden_layer_sizes': (128,), 'alpha': 0.0001, 'learning_rate_init': 0.003}",0.68
+dermatology,cv-r9-f1,cv,lr,37,0.972972972972973,0.9686609686609687,0.9666666666666667,1.0,{'C': np.float64(3.7275937203149416)},0.12
+dermatology,cv-r9-f1,cv,rf,37,0.972972972972973,0.9515151515151515,0.9722222222222223,0.9991039426523297,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.07
+dermatology,cv-r9-f1,cv,xgb,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9991039426523297,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.25
+dermatology,cv-r9-f1,cv,lgbm,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9991039426523297,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.13
+dermatology,cv-r9-f1,cv,catboost,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9991039426523297,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",5.94
+dermatology,cv-r9-f1,cv,mlp,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9953741039426524,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.6
+dermatology,cv-r9-f2,cv,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(3.7275937203149416)},0.16
+dermatology,cv-r9-f2,cv,rf,37,1.0,1.0,1.0,1.0,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.1
+dermatology,cv-r9-f2,cv,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 1.0, 'reg_lambda': 20.0}",1.28
+dermatology,cv-r9-f2,cv,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.14
+dermatology,cv-r9-f2,cv,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",5.99
+dermatology,cv-r9-f2,cv,mlp,37,0.918918918918919,0.9015151515151515,0.9166666666666666,0.9858310931899642,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.73
+dermatology,cv-r9-f3,cv,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(0.7196856730011522)},0.15
+dermatology,cv-r9-f3,cv,rf,37,0.972972972972973,0.9776021080368906,0.9722222222222223,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.03
+dermatology,cv-r9-f3,cv,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.26
+dermatology,cv-r9-f3,cv,lgbm,37,0.972972972972973,0.9776021080368906,0.9722222222222223,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.18
+dermatology,cv-r9-f3,cv,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.0
+dermatology,cv-r9-f3,cv,mlp,37,0.972972972972973,0.9776021080368906,0.9722222222222223,0.9946236559139785,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.56
+dermatology,cv-r9-f4,cv,lr,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,{'C': np.float64(0.7196856730011522)},0.13
+dermatology,cv-r9-f4,cv,rf,37,1.0,1.0,1.0,1.0,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.09
+dermatology,cv-r9-f4,cv,xgb,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.25
+dermatology,cv-r9-f4,cv,lgbm,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.2
+dermatology,cv-r9-f4,cv,catboost,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",5.99
+dermatology,cv-r9-f4,cv,mlp,37,0.972972972972973,0.9696969696969697,0.9722222222222223,1.0,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.53
+dermatology,cv-r9-f5,cv,lr,37,1.0,1.0,1.0,1.0,{'C': np.float64(3.7275937203149416)},0.14
+dermatology,cv-r9-f5,cv,rf,37,1.0,1.0,1.0,1.0,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': 8}",6.03
+dermatology,cv-r9-f5,cv,xgb,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.22
+dermatology,cv-r9-f5,cv,lgbm,37,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.21
+dermatology,cv-r9-f5,cv,catboost,37,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",6.1
+dermatology,cv-r9-f5,cv,mlp,37,1.0,1.0,1.0,1.0,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.64
+dermatology,cv-r9-f6,cv,lr,36,0.9722222222222222,0.9663299663299663,0.9722222222222223,1.0,{'C': np.float64(3.7275937203149416)},0.14
+dermatology,cv-r9-f6,cv,rf,36,1.0,1.0,1.0,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",6.03
+dermatology,cv-r9-f6,cv,xgb,36,0.9722222222222222,0.9663299663299663,0.9722222222222223,0.9977719907407407,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.23
+dermatology,cv-r9-f6,cv,lgbm,36,0.9722222222222222,0.9663299663299663,0.9722222222222223,0.9977719907407407,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.19
+dermatology,cv-r9-f6,cv,catboost,36,0.9722222222222222,0.9663299663299663,0.9722222222222223,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 3.0}",6.14
+dermatology,cv-r9-f6,cv,mlp,36,0.9722222222222222,0.9663299663299663,0.9722222222222223,1.0,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.5
+dermatology,cv-r9-f7,cv,lr,36,1.0,1.0,1.0,1.0,{'C': np.float64(0.7196856730011522)},0.14
+dermatology,cv-r9-f7,cv,rf,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,0.9930089957129806,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': None}",6.06
+dermatology,cv-r9-f7,cv,xgb,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,1.0,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",1.25
+dermatology,cv-r9-f7,cv,lgbm,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,0.9979988052568697,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",1.18
+dermatology,cv-r9-f7,cv,catboost,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",5.89
+dermatology,cv-r9-f7,cv,mlp,36,0.9444444444444444,0.938888888888889,0.938888888888889,0.9979988052568697,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.58
+dermatology,cv-r9-f8,cv,lr,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,0.9959976105137396,{'C': np.float64(19.306977288832496)},0.14
+dermatology,cv-r9-f8,cv,rf,36,0.9722222222222222,0.9742351046698872,0.9666666666666667,1.0,"{'max_features': 0.5, 'min_samples_leaf': 1, 'max_depth': None}",3.39
+dermatology,cv-r9-f8,cv,xgb,36,0.9722222222222222,0.9686609686609687,0.9666666666666667,0.9979988052568697,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",0.66
+dermatology,cv-r9-f8,cv,lgbm,36,1.0,1.0,1.0,1.0,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",0.61
+dermatology,cv-r9-f8,cv,catboost,36,1.0,1.0,1.0,1.0,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",3.34
+dermatology,cv-r9-f8,cv,mlp,36,0.9444444444444444,0.9345238095238096,0.9333333333333332,0.9949223416965353,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.33
+dermatology,cv-r9-f9,cv,lr,36,0.9444444444444444,0.938888888888889,0.938888888888889,0.9959976105137396,{'C': np.float64(19.306977288832496)},0.13
+dermatology,cv-r9-f9,cv,rf,36,0.9166666666666666,0.9090909090909092,0.9111111111111111,0.9719534050179212,"{'max_features': 1.0, 'min_samples_leaf': 1, 'max_depth': None}",3.36
+dermatology,cv-r9-f9,cv,xgb,36,0.9444444444444444,0.938888888888889,0.938888888888889,0.9969235364396655,"{'learning_rate': 0.3, 'max_depth': 7, 'subsample': 0.7, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",0.67
+dermatology,cv-r9-f9,cv,lgbm,36,0.9166666666666666,0.9055555555555556,0.9055555555555556,0.993847072879331,"{'learning_rate': 0.1, 'num_leaves': 15, 'min_child_samples': 5, 'subsample': 1.0, 'colsample_bytree': 0.5}",0.6
+dermatology,cv-r9-f9,cv,catboost,36,0.9444444444444444,0.938888888888889,0.938888888888889,0.9909199522102748,"{'depth': 6, 'learning_rate': 0.1, 'l2_leaf_reg': 1.0}",3.4
+dermatology,cv-r9-f9,cv,mlp,36,0.9166666666666666,0.905982905982906,0.9055555555555556,0.9896953405017922,"{'hidden_layer_sizes': (128,), 'alpha': 0.001, 'learning_rate_init': 0.01}",0.32
