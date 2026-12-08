@@ -1,0 +1,11 @@
+key,split_id,protocol,method,n_test,acc,macro_f1,bal_acc,auc,best_cfg,seconds,not
+human_stress,cv-r0-f0,cv,tabpfn_v2,201,0.9950248756218906,0.9946032339082965,0.9934640522875817,1.0,varsayilan,1.47,
+human_stress,cv-r0-f1,cv,tabpfn_v2,200,1.0,1.0,1.0,1.0,varsayilan,2.62,
+human_stress,cv-r0-f2,cv,tabpfn_v2,200,1.0,1.0,1.0,1.0,varsayilan,1.78,
+human_stress,cv-r0-f3,cv,tabpfn_v2,200,1.0,1.0,1.0,1.0,varsayilan,1.76,
+human_stress,cv-r0-f4,cv,tabpfn_v2,200,1.0,1.0,1.0,1.0,varsayilan,2.09,
+human_stress,cv-r0-f5,cv,tabpfn_v2,200,1.0,1.0,1.0,1.0,varsayilan,2.3,
+human_stress,cv-r0-f6,cv,tabpfn_v2,200,0.995,0.9945765277164659,0.9957805907172995,1.0,varsayilan,2.27,
+human_stress,cv-r0-f7,cv,tabpfn_v2,200,1.0,1.0,1.0,1.0,varsayilan,1.76,
+human_stress,cv-r0-f8,cv,tabpfn_v2,200,1.0,1.0,1.0,1.0,varsayilan,1.7,
+human_stress,cv-r0-f9,cv,tabpfn_v2,200,1.0,1.0,1.0,1.0,varsayilan,1.91,

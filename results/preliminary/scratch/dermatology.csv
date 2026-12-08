@@ -1,0 +1,16 @@
+split_id,n_test,acc,macro_f1,bal_acc,auc,key,protocol,variant,arch,aug,val_ce,epochs,size,seconds
+sss-r0,37,0.9459459459459459,0.938888888888889,0.938888888888889,0.9980622759856631,dermatology,sss,bar_multi,cnn_d3_w32,none,0.12029393762350082,31,64,10.9
+sss-r0,37,0.972972972972973,0.9686609686609687,0.9666666666666667,0.9980622759856631,dermatology,sss,bar_multi,cnn_d4_w16,none,0.0839957520365715,24,64,3.4
+sss-r0,37,0.9459459459459459,0.938888888888889,0.938888888888889,0.9980622759856631,dermatology,sss,bar_multi,cnn_d4_w32,none,0.09646053612232208,18,64,7.1
+sss-r1,37,1.0,1.0,1.0,1.0,dermatology,sss,bar_multi,cnn_d3_w32,none,0.04621610417962074,40,64,13.8
+sss-r1,37,1.0,1.0,1.0,1.0,dermatology,sss,bar_multi,cnn_d4_w16,none,0.026863163337111473,37,64,5.2
+sss-r1,37,1.0,1.0,1.0,1.0,dermatology,sss,bar_multi,cnn_d4_w32,none,0.019841959699988365,28,64,10.8
+sss-r2,37,1.0,1.0,1.0,1.0,dermatology,sss,bar_multi,cnn_d3_w32,none,0.0602630190551281,35,64,12.0
+sss-r2,37,1.0,1.0,1.0,1.0,dermatology,sss,bar_multi,cnn_d4_w16,none,0.10294697433710098,21,64,2.6
+sss-r2,37,1.0,1.0,1.0,1.0,dermatology,sss,bar_multi,cnn_d4_w32,none,0.05769498273730278,18,64,6.6
+sss-r3,37,1.0,1.0,1.0,1.0,dermatology,sss,bar_multi,cnn_d3_w32,none,0.03578753024339676,36,64,13.2
+sss-r3,37,1.0,1.0,1.0,1.0,dermatology,sss,bar_multi,cnn_d4_w16,none,0.012728482484817505,30,64,5.2
+sss-r3,37,1.0,1.0,1.0,1.0,dermatology,sss,bar_multi,cnn_d4_w32,none,0.011339020915329456,27,64,9.5
+sss-r4,37,1.0,1.0,1.0,1.0,dermatology,sss,bar_multi,cnn_d3_w32,none,0.1327742636203766,20,64,7.1
+sss-r4,37,1.0,1.0,1.0,1.0,dermatology,sss,bar_multi,cnn_d4_w16,none,0.11085790395736694,14,64,2.2
+sss-r4,37,1.0,1.0,1.0,1.0,dermatology,sss,bar_multi,cnn_d4_w32,none,0.11942871659994125,13,64,4.5

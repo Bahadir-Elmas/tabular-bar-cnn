@@ -1,0 +1,11 @@
+key,split_id,protocol,method,n_test,acc,macro_f1,bal_acc,auc,best_cfg,seconds,not
+dermatology,cv-r0-f0,cv,tabpfn_v2,37,0.972972972972973,0.9703703703703704,0.9666666666666667,1.0,varsayilan,1.16,
+dermatology,cv-r0-f1,cv,tabpfn_v2,37,1.0,1.0,1.0,1.0,varsayilan,1.06,
+dermatology,cv-r0-f2,cv,tabpfn_v2,37,0.9459459459459459,0.9181818181818181,0.9444444444444443,1.0,varsayilan,0.68,
+dermatology,cv-r0-f3,cv,tabpfn_v2,37,0.972972972972973,0.9686609686609687,0.9666666666666667,1.0,varsayilan,0.92,
+dermatology,cv-r0-f4,cv,tabpfn_v2,37,1.0,1.0,1.0,1.0,varsayilan,1.59,
+dermatology,cv-r0-f5,cv,tabpfn_v2,37,1.0,1.0,1.0,1.0,varsayilan,0.92,
+dermatology,cv-r0-f6,cv,tabpfn_v2,36,0.9722222222222222,0.9633699633699635,0.9583333333333334,1.0,varsayilan,1.08,
+dermatology,cv-r0-f7,cv,tabpfn_v2,36,0.9722222222222222,0.9776021080368906,0.9722222222222223,0.9990740740740741,varsayilan,1.38,
+dermatology,cv-r0-f8,cv,tabpfn_v2,36,1.0,1.0,1.0,1.0,varsayilan,0.75,
+dermatology,cv-r0-f9,cv,tabpfn_v2,36,1.0,1.0,1.0,1.0,varsayilan,1.15,

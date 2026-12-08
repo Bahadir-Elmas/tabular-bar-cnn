@@ -1,0 +1,11 @@
+key,split_id,protocol,method,n_test,acc,macro_f1,bal_acc,auc,best_cfg,seconds,not
+early_diabetes,cv-r0-f0,cv,tabpfn_v2,52,1.0,1.0,1.0,1.0,varsayilan,0.74,
+early_diabetes,cv-r0-f1,cv,tabpfn_v2,52,0.9807692307692307,0.9794871794871796,0.975,1.0,varsayilan,0.73,
+early_diabetes,cv-r0-f2,cv,tabpfn_v2,52,1.0,1.0,1.0,1.0,varsayilan,1.05,
+early_diabetes,cv-r0-f3,cv,tabpfn_v2,52,0.9615384615384616,0.959375,0.959375,0.9984375,varsayilan,0.95,
+early_diabetes,cv-r0-f4,cv,tabpfn_v2,52,0.9423076923076923,0.9384615384615385,0.934375,0.990625,varsayilan,0.7,
+early_diabetes,cv-r0-f5,cv,tabpfn_v2,52,0.9807692307692307,0.9798683701122726,0.984375,1.0,varsayilan,1.19,
+early_diabetes,cv-r0-f6,cv,tabpfn_v2,52,0.9807692307692307,0.9794871794871796,0.975,0.9984375,varsayilan,1.12,
+early_diabetes,cv-r0-f7,cv,tabpfn_v2,52,0.9807692307692307,0.9794871794871796,0.975,0.9984375,varsayilan,0.84,
+early_diabetes,cv-r0-f8,cv,tabpfn_v2,52,1.0,1.0,1.0,1.0,varsayilan,0.6,
+early_diabetes,cv-r0-f9,cv,tabpfn_v2,52,1.0,1.0,1.0,1.0,varsayilan,0.66,

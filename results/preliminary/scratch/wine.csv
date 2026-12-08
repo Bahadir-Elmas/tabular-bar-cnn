@@ -1,0 +1,16 @@
+split_id,n_test,acc,macro_f1,bal_acc,auc,key,protocol,variant,arch,aug,val_ce,epochs,size,seconds
+sss-r0,18,1.0,1.0,1.0,1.0,wine,sss,bar_multi,cnn_d3_w32,none,0.08700700849294662,34,64,6.3
+sss-r0,18,1.0,1.0,1.0,1.0,wine,sss,bar_multi,cnn_d4_w16,none,0.06542662531137466,22,64,1.7
+sss-r0,18,0.9444444444444444,0.9440559440559441,0.9523809523809524,1.0,wine,sss,bar_multi,cnn_d4_w32,none,0.017586102709174156,31,64,6.1
+sss-r1,18,1.0,1.0,1.0,1.0,wine,sss,bar_multi,cnn_d3_w32,none,0.10917428880929947,28,64,5.1
+sss-r1,18,1.0,1.0,1.0,1.0,wine,sss,bar_multi,cnn_d4_w16,none,0.05500773340463638,22,64,1.8
+sss-r1,18,0.8888888888888888,0.875,0.8666666666666667,1.0,wine,sss,bar_multi,cnn_d4_w32,none,0.06399134546518326,16,64,3.5
+sss-r2,18,0.8888888888888888,0.8885003885003885,0.9047619047619048,1.0,wine,sss,bar_multi,cnn_d3_w32,none,0.11571069061756134,18,64,3.1
+sss-r2,18,1.0,1.0,1.0,1.0,wine,sss,bar_multi,cnn_d4_w16,none,0.02559000253677368,22,64,2.0
+sss-r2,18,1.0,1.0,1.0,1.0,wine,sss,bar_multi,cnn_d4_w32,none,0.013860931620001793,28,64,5.0
+sss-r3,18,1.0,1.0,1.0,1.0,wine,sss,bar_multi,cnn_d3_w32,none,0.0603189654648304,21,64,4.4
+sss-r3,18,1.0,1.0,1.0,1.0,wine,sss,bar_multi,cnn_d4_w16,none,0.028305387124419212,23,64,2.4
+sss-r3,18,1.0,1.0,1.0,1.0,wine,sss,bar_multi,cnn_d4_w32,none,0.006544160656630993,24,64,4.9
+sss-r4,18,1.0,1.0,1.0,1.0,wine,sss,bar_multi,cnn_d3_w32,none,0.07589390128850937,40,64,6.7
+sss-r4,18,1.0,1.0,1.0,1.0,wine,sss,bar_multi,cnn_d4_w16,none,0.0236044954508543,40,64,3.5
+sss-r4,18,1.0,1.0,1.0,1.0,wine,sss,bar_multi,cnn_d4_w32,none,0.03316905349493027,18,64,3.3

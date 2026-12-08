@@ -1,0 +1,11 @@
+key,split_id,protocol,method,n_test,acc,macro_f1,bal_acc,auc,best_cfg,seconds,not
+mushroom,cv-r0-f0,cv,tabpfn_v2,813,1.0,1.0,1.0,1.0,varsayilan,61.82,
+mushroom,cv-r0-f1,cv,tabpfn_v2,813,1.0,1.0,1.0,1.0,varsayilan,55.49,
+mushroom,cv-r0-f2,cv,tabpfn_v2,813,1.0,1.0,1.0,1.0,varsayilan,54.45,
+mushroom,cv-r0-f3,cv,tabpfn_v2,813,1.0,1.0,1.0,1.0,varsayilan,63.04,
+mushroom,cv-r0-f4,cv,tabpfn_v2,812,1.0,1.0,1.0,1.0,varsayilan,58.34,
+mushroom,cv-r0-f5,cv,tabpfn_v2,812,1.0,1.0,1.0,1.0,varsayilan,67.8,
+mushroom,cv-r0-f6,cv,tabpfn_v2,812,1.0,1.0,1.0,1.0,varsayilan,73.17,
+mushroom,cv-r0-f7,cv,tabpfn_v2,812,1.0,1.0,1.0,1.0,varsayilan,59.35,
+mushroom,cv-r0-f8,cv,tabpfn_v2,812,1.0,1.0,1.0,1.0,varsayilan,61.2,
+mushroom,cv-r0-f9,cv,tabpfn_v2,812,1.0,1.0,1.0,1.0,varsayilan,57.51,
