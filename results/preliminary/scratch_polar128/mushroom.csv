@@ -1,0 +1,16 @@
+split_id,n_test,acc,macro_f1,bal_acc,auc,key,protocol,variant,arch,aug,val_ce,epochs,size,seconds
+sss-r0,813,1.0,1.0,1.0,1.0,mushroom,sss,polar_bar_multi,cnn_d3_w32,none,0.0017107686726376414,17,128,690.9
+sss-r0,813,1.0,1.0,1.0,1.0,mushroom,sss,polar_bar_multi,cnn_d4_w16,none,0.00010124802793143317,14,128,266.1
+sss-r0,813,1.0,1.0,1.0,1.0,mushroom,sss,polar_bar_multi,cnn_d4_w32,none,9.286215208703652e-05,11,128,487.3
+sss-r1,813,0.8400984009840098,0.8342273668360625,0.8344472587134616,0.9888688254399146,mushroom,sss,polar_bar_multi,cnn_d3_w32,none,0.4454960227012634,7,128,286.4
+sss-r1,813,1.0,1.0,1.0,1.0,mushroom,sss,polar_bar_multi,cnn_d4_w16,none,0.00013385401689447463,12,128,228.8
+sss-r1,813,1.0,1.0,1.0,1.0,mushroom,sss,polar_bar_multi,cnn_d4_w32,none,4.888155308435671e-05,13,128,565.2
+sss-r2,813,1.0,1.0,1.0,1.0,mushroom,sss,polar_bar_multi,cnn_d3_w32,none,0.0003072151157539338,20,128,821.1
+sss-r2,813,1.0,1.0,1.0,1.0,mushroom,sss,polar_bar_multi,cnn_d4_w16,none,0.00011361517681507394,12,128,229.1
+sss-r2,813,1.0,1.0,1.0,0.9999999999999999,mushroom,sss,polar_bar_multi,cnn_d4_w32,none,7.870302215451375e-05,11,128,484.4
+sss-r3,813,1.0,1.0,1.0,1.0,mushroom,sss,polar_bar_multi,cnn_d3_w32,none,0.0004637029196601361,19,128,802.1
+sss-r3,813,1.0,1.0,1.0,1.0,mushroom,sss,polar_bar_multi,cnn_d4_w16,none,7.390418613795191e-05,12,128,246.5
+sss-r3,813,1.0,1.0,1.0,1.0,mushroom,sss,polar_bar_multi,cnn_d4_w32,none,3.4532498830230907e-05,15,128,696.4
+sss-r4,813,1.0,1.0,1.0,1.0,mushroom,sss,polar_bar_multi,cnn_d3_w32,none,0.0001187179223052226,26,128,1006.1
+sss-r4,813,1.0,1.0,1.0,1.0,mushroom,sss,polar_bar_multi,cnn_d4_w16,none,8.374532626476139e-05,14,128,244.9
+sss-r4,813,1.0,1.0,1.0,1.0,mushroom,sss,polar_bar_multi,cnn_d4_w32,none,5.163906462257728e-05,13,128,541.8
