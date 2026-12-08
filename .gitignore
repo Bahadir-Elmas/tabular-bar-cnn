@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+cache/
+data_raw/
+rival_img64/
+rival_tmp/
+rival_tmp_selftest/
+g2d_img64/
+tabpfn_girdi/
+logs/
+results/probs/
